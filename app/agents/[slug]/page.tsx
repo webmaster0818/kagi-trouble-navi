@@ -52,7 +52,7 @@ export default async function AgentPage({ params }: Props) {
     ["price", `${a.name}の料金体系と相場`],
     ["reviews", a.goodReviews.length > 0 ? "利用者の口コミ・評判" : "口コミ・評判の調査結果"],
     ["merit", "メリットと注意点"],
-    ["recommend", `${a.name}をおすすめする方`],
+    ...(a.recommend.length > 0 ? [["recommend", `${a.name}をおすすめする方`] as [string, string]] : []),
     ["compare", "他社と比較するときのチェックポイント"],
     ["faq", "よくある質問"],
     ["summary", "まとめ"],
@@ -286,6 +286,7 @@ export default async function AgentPage({ params }: Props) {
             </div>
           </section>
 
+{a.recommend.length > 0 && (
           <section id="recommend" className="scroll-mt-20 mb-14">
             <h2 className="text-2xl md:text-3xl font-bold border-l-4 border-amber-500 pl-4 mb-5">{a.name}をおすすめする方</h2>
             <ul className="space-y-3 text-slate-700">
@@ -294,6 +295,7 @@ export default async function AgentPage({ params }: Props) {
               ))}
             </ul>
           </section>
+          )}
 
           <section id="compare" className="scroll-mt-20 mb-14">
             <h2 className="text-2xl md:text-3xl font-bold border-l-4 border-amber-500 pl-4 mb-5">他社と比較するときのチェックポイント</h2>
