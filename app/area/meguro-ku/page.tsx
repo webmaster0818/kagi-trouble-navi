@@ -6,8 +6,8 @@ import { AffBanner, AffText, hasAff } from "@/components/AffLink";
 
 const SITE = "https://kagi-trouble-navi.com";
 const PATH = "/area/meguro-ku/";
-const UPDATED = "2026年11月4日";
-const UPDATED_ISO = "2026-11-04";
+const UPDATED = "2026年11月29日";
+const UPDATED_ISO = "2026-11-29";
 
 export const metadata: Metadata = {
   title: {
@@ -408,6 +408,21 @@ export default function AreaMeguroKuPage() {
 
           {/* 導入文 */}
           <div className="mt-6 leading-loose text-foreground">
+            <p className="mb-4">
+              目黒区で玄関の鍵交換を考えている場合は、区の「目黒区防犯機器等購入緊急補助事業」が使えるかを先に確認してください。
+              目黒区によると、令和8年4月1日以降に購入・設置した錠（補助錠も含む）やサムターンカバー・ロックカバーなどの防犯機器等は、購入・施工費用の4分の3（上限3万円・1,000円未満切り捨て）が補助されます。
+              対象は申請日時点で目黒区内に住民登録をしている方で、令和7年度に同種の補助金の交付を受けていないことが要件です。受付期間は令和8年5月1日から令和9年1月29日までで、同日までに購入・設置が完了している必要があります。
+            </p>
+            <p className="mb-4">
+              業者に鍵交換を頼んだ場合は、申請に領収書（請求書・見積書などでは受付できない）と、施工内容や施工業者の名称が書かれた工事完了報告書が必要です。
+              賃貸住宅では所有者の同意書が必要で、1世帯につき申請は1回までです。東京都補助事業の状況により年度途中で終了する場合があると区は案内しています。
+              目黒区内から依頼できる業者4社は、下の比較表にまとめています。
+            </p>
+            <p className="mb-4 text-xs text-text-muted leading-relaxed">
+              出典：
+              <a href="https://www.city.meguro.tokyo.jp/seikatsuanzen/bousaianzen/bouhan/tatemonobouhankinkyu.html" className="underline" target="_blank" rel="noopener noreferrer">目黒区「防犯機器等購入費用の一部を補助します」</a>
+              （2026年11月29日確認）。
+            </p>
             <p className="mb-4">
               落ち着いた住宅街に戸建てが並ぶ目黒区では、鍵のトラブル対応だけでなく、「現在の玄関の鍵で防犯上問題ないか」「防犯性をさらに高めたい」といった相談も多く見られます。高価な錠前へ交換する前に、現状の弱点の見つけ方と、CPマークやディンプルキーといった部品選びの判断基準を把握しておくことで、費用対効果の高い防犯対策を行うことができます。
             </p>
