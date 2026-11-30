@@ -6,7 +6,7 @@ import type { Metadata } from "next";
 
 const SITE = "https://kagi-trouble-navi.com";
 const PATH = "/agents/jbr/";
-const UPDATED = "2026年11月20日";
+const UPDATED = "2026年12月1日";
 
 export const metadata: Metadata = {
   title: { absolute: "ジャパンベストレスキュー（JBR）の口コミ・評判｜鍵の「生活救急車」は今どこが運営？【2026年10月】｜鍵トラブルナビ" },
@@ -33,10 +33,16 @@ const toc = [
 ];
 
 const timeline = [
-  ["1997年2月", "ジャパンベストレスキューシステム株式会社（JBR）創業（名古屋市）", "https://www.jbr.co.jp/company/"],
+  ["1997年2月", "名古屋市で前身の日本二輪車ロードサービス株式会社を設立（1994年に個人でバイクのロードサービスとして創業）", "https://www.jbr.co.jp/corporate/policy/"],
+  ["1999年8月", "商号をジャパンベストレスキューシステム株式会社に変更", "https://www.jbr.co.jp/corporate/policy/"],
+  ["2004年6月", "株式会社INAX（現LIXIL）との共同出資で株式会社水の救急車を設立し、水まわりサービスを拡充", "https://www.jbr.co.jp/corporate/policy/"],
+  ["2005年2月", "全国大学生活協同組合連合会との提携で、大学生協の組合員向け「学生生活110番」を開始", "https://www.jbr.co.jp/corporate/policy/"],
+  ["2005年8月", "東京証券取引所マザーズに上場（2007年に東証・名証の市場第一部）", "https://www.jbr.co.jp/corporate/policy/"],
+  ["2022年2月", "水まわり修理の株式会社アクアラインの株式を取得し、持分法適用関連会社に", "https://www.jbr.co.jp/corporate/policy/"],
   ["2022年10月3日", "株式会社アクアライン（6173）が、JBRの完全子会社「駆けつけ事業準備株式会社」の株式51％を取得すると発表（両社の駆けつけBtoC事業の統合が目的）", "https://www.nihon-ma.co.jp/news/20221003_6173-2/"],
-  ["2022年11月", "JBRの生活緊急サービス事業（生活救急車）を事業承継", "https://www.seikatu-rescue.jp/company/"],
+  ["2022年11月", "駆けつけ事業を駆けつけ事業準備株式会社へ吸収分割し、同社株式の一部をアクアラインへ譲渡（JBRの連結子会社から外れる）", "https://www.jbr.co.jp/corporate/policy/"],
   ["2022年12月2日", "駆けつけ事業準備株式会社が「株式会社生活救急車」に商号変更", "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=8180001153391"],
+  ["2023年11月", "MBO（経営陣による買収）のための公開買付けが成立", "https://www.jbr.co.jp/corporate/policy/"],
   ["2024年3月25日", "JBRが東証で上場廃止（株式併合による）", "https://www.jpx.co.jp/news/1023/20240222-11.html"],
   ["現在", "株式会社生活救急車は公式サイトで「ジャパンベストレスキューシステム株式会社とは資本関係を含め一切関係ございません」と表明", "https://www.seikatu-rescue.jp/company/"],
 ];
@@ -44,7 +50,9 @@ const timeline = [
 const reviewSources = [
   { kind: "鍵（承継前のJBR時代の投稿を含む）", site: "みん評「JBRカギの生活救急車」", url: "https://minhyo.jp/jbr-kagi", note: "鍵サービスの口コミ。現在の運営は株式会社生活救急車" },
   { kind: "水まわり", site: "みん評「JBR生活救急車（水トラブル）」", url: "https://minhyo.jp/jbr-water", note: "水まわりサービスの口コミ" },
-  { kind: "社員の会社評価（サービスの評価ではない）", site: "転職会議・就活会議など", url: "https://jobtalk.jp/companies/476/answers", note: "「ジャパンベストレスキュー 評判」で上位に出るのは主にこの種類" },
+  { kind: "社員の会社評価（サービスの評価ではない）", site: "OpenWork", url: "https://www.openwork.jp/company.php?m_id=a0910000000Fqkw", note: "会社評価スコア2.78（回答者60人・社員クチコミ329件）。掲載先は「存続状況が確認できないためデータの更新を停止」と表示" },
+  { kind: "社員の会社評価（サービスの評価ではない）", site: "エン カイシャの評判", url: "https://en-hyouban.com/company/10006015180/", note: "総合評価3.0（回答者 正社員28名・口コミ288件）" },
+  { kind: "社員の会社評価（サービスの評価ではない）", site: "転職会議", url: "https://jobtalk.jp/companies/476/answers", note: "評価3.20（口コミ135件）。「ジャパンベストレスキュー 評判」で上位に出るのは主にこの種類" },
 ];
 
 const faqs = [
@@ -62,7 +70,7 @@ export default function JbrPage() {
     description: "JBRの口コミ・評判を鍵・水まわり・社員評価に分けて整理し、鍵サービスの運営移管の経緯と現在の依頼先を一次情報で解説した記事です。",
     image: `${SITE}/images/kv-top.jpg`,
     datePublished: "2026-06-20T00:00:00+09:00",
-    dateModified: "2026-11-20T00:00:00+09:00",
+    dateModified: "2026-12-01T00:00:00+09:00",
     author: { "@type": "Organization", name: "鍵トラブルナビ編集部", url: SITE },
     publisher: { "@type": "Organization", name: "鍵トラブルナビ", url: SITE },
     mainEntityOfPage: { "@type": "WebPage", "@id": `${SITE}${PATH}` },
@@ -108,7 +116,7 @@ export default function JbrPage() {
               <span className="inline-flex items-center rounded border border-border bg-white px-3 py-1.5 text-sm font-bold text-foreground">鍵の生活救急車＝現在は株式会社生活救急車</span>
               <span className="inline-flex items-center rounded border border-border bg-white px-3 py-1.5 text-sm font-bold text-foreground">JBRは2024年3月上場廃止</span>
               <span className="inline-flex items-center rounded border border-border bg-white px-3 py-1.5 text-sm font-bold text-foreground">JBRの駆けつけは会員制</span>
-              <span className="inline-flex items-center rounded border border-border bg-white px-3 py-1.5 text-sm font-bold text-foreground">2026年11月20日 一次確認</span>
+              <span className="inline-flex items-center rounded border border-border bg-white px-3 py-1.5 text-sm font-bold text-foreground">2026年12月1日 一次確認</span>
             </div>
             <AgentShot slug="jbr" name="JBR（ジャパンベストレスキュー）" priority className="mt-8 md:max-w-[640px]" sizes="(min-width: 768px) 640px, 100vw" />
           </div>
@@ -150,7 +158,7 @@ export default function JbrPage() {
                   <tr><th className="bg-slate-50">上場</th><td>2024年3月25日に上場廃止（現在は非上場）</td></tr>
                 </tbody>
               </table>
-              <p className="text-xs text-slate-500 mt-2">出典：<a href="https://www.jbr.co.jp/company/" target="_blank" rel="noopener nofollow" className="underline">JBR 企業概要</a>（2026年11月20日確認）・<a href="https://www.jpx.co.jp/news/1023/20240222-11.html" target="_blank" rel="noopener nofollow" className="underline">JPX 上場廃止等の決定</a></p>
+              <p className="text-xs text-slate-500 mt-2">出典：<a href="https://www.jbr.co.jp/company/" target="_blank" rel="noopener nofollow" className="underline">JBR 企業概要</a>（2026年12月1日確認）・<a href="https://www.jpx.co.jp/news/1023/20240222-11.html" target="_blank" rel="noopener nofollow" className="underline">JPX 上場廃止等の決定</a></p>
             </div>
           </section>
 
@@ -176,7 +184,7 @@ export default function JbrPage() {
               <li className="rounded-xl border border-slate-200 p-4"><strong>アクト安心ライフ24（年額）／緊急サポート24（月額）</strong>：水まわり・鍵・ガス・電気設備などのトラブルに24時間365日対応する駆けつけサービス</li>
             </ul>
             <p className="leading-loose text-slate-700">現在「JBR」の名称を目にするのは、こうした会員サービスに加入している場合がほとんどです。会員の方は、まず契約書や会員証に記載された番号にお問い合わせください（対象のトラブル・費用負担は契約ごとに異なります）。</p>
-            <p className="text-xs text-slate-500 mt-2">出典：<a href="https://www.jbr.co.jp/emergency/" target="_blank" rel="noopener nofollow" className="underline">JBR 緊急駆け付けサービス</a>（2026年11月20日確認）</p>
+            <p className="text-xs text-slate-500 mt-2">出典：<a href="https://www.jbr.co.jp/emergency/" target="_blank" rel="noopener nofollow" className="underline">JBR 緊急駆け付けサービス</a>（2026年12月1日確認）</p>
           </section>
 
           <section id="reviews" className="scroll-mt-20 mb-14">
@@ -199,6 +207,7 @@ export default function JbrPage() {
             <div className="rounded-2xl bg-amber-50 border border-amber-200 p-6">
               <p className="text-slate-700 text-sm leading-relaxed">鍵サービスの口コミ（みん評）を編集部が確認した傾向では、<strong>好意的な声</strong>は「明細・料金を作業前に示してくれた」「全国対応で依頼しやすい」、<strong>否定的な声</strong>は「サイトの表示額と実際の見積もりに差があった」「料金・品質にばらつきがある」です。いずれも承継前のJBR時代の投稿を含みます。</p>
               <p className="text-slate-500 text-xs leading-relaxed mt-3">※ 個別の口コミの引用ではなく、編集部の要約です（2026年7月時点の閲覧に基づく）。件数・平均点は、掲載先で最新の値をご確認ください。</p>
+              <p className="text-slate-500 text-xs leading-relaxed mt-2">※ 表の社員評価（OpenWork・エン カイシャの評判・転職会議）の点数と件数は、2026年12月1日に各掲載ページで確認した値です。働く人から見た会社の評価で、鍵開けなどのサービスの評価ではありません。</p>
             </div>
           </section>
 
@@ -230,12 +239,16 @@ export default function JbrPage() {
             <ul className="space-y-2 text-sm">
               {[
                 ["JBR 企業概要", "https://www.jbr.co.jp/company/"],
+                ["JBR 経営理念・沿革", "https://www.jbr.co.jp/corporate/policy/"],
                 ["JBR 緊急駆け付けサービス", "https://www.jbr.co.jp/emergency/"],
                 ["JPX 上場廃止等の決定（ジャパンベストレスキューシステム）", "https://www.jpx.co.jp/news/1023/20240222-11.html"],
                 ["国税庁法人番号公表サイト（株式会社生活救急車の変更履歴）", "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=8180001153391"],
                 ["日本M&Aセンター M&Aニュース（アクアラインによる株式取得・2022年10月3日）", "https://www.nihon-ma.co.jp/news/20221003_6173-2/"],
                 ["株式会社生活救急車 運営企業", "https://www.seikatu-rescue.jp/company/"],
                 ["みん評（JBRカギの生活救急車）", "https://minhyo.jp/jbr-kagi"],
+                ["OpenWork（ジャパンベストレスキューシステム）", "https://www.openwork.jp/company.php?m_id=a0910000000Fqkw"],
+                ["エン カイシャの評判（ジャパンベストレスキューシステム）", "https://en-hyouban.com/company/10006015180/"],
+                ["転職会議（ジャパンベストレスキューシステム）", "https://jobtalk.jp/companies/476/answers"],
               ].map(([l, u]) => (
                 <li key={u}><a href={u} target="_blank" rel="noopener nofollow" className="text-amber-700 underline break-all">{l}</a></li>
               ))}
@@ -243,7 +256,7 @@ export default function JbrPage() {
           </section>
 
           <AgentCompareTable current="jbr" />
-          <VerificationNote officialUrl="https://www.jbr.co.jp/" officialLabel="JBR 公式サイト" checkedNote="2026年11月20日確認" />
+          <VerificationNote officialUrl="https://www.jbr.co.jp/" officialLabel="JBR 公式サイト" checkedNote="2026年12月1日確認" />
 
           <section id="summary" className="scroll-mt-20">
             <h2 className="text-2xl md:text-3xl font-bold border-l-4 border-amber-500 pl-4 mb-5">まとめ</h2>
