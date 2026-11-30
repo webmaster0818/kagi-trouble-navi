@@ -15,7 +15,7 @@ export const metadata: Metadata = {
       "【2026年最新】広島市中区の鍵開け・鍵交換業者おすすめ4選｜終電後の帰宅で起きる締め出しと到着を待つ場所の選び方も解説する鍵屋比較｜鍵トラブルナビ",
   },
   description:
-    "広島市中区で鍵開け・鍵交換を依頼できる鍵業者4社を一次確認値で比較しています。カギ110番（鍵開け11,000円〜）・鍵の生活救急車（最短15分）・鍵のレスキュー・カギの救急車の料金と受付時間、深夜営業の店からの帰宅途中に起きる締め出しと紛失の見分け方、業者の到着を待つ場所の選び方を解説します。",
+    "広島市中区で鍵開け・鍵交換を依頼できる鍵業者4社を一次確認値で比較しています。カギ110番（鍵開け11,000円〜）・鍵の生活救急車・鍵のレスキュー・カギの救急車の料金と受付時間、深夜営業の店からの帰宅途中に起きる締め出しと紛失の見分け方、業者の到着を待つ場所の選び方を解説します。",
   alternates: { canonical: `${SITE}${PATH}` },
   openGraph: {
     title:
@@ -85,33 +85,32 @@ const agents: AreaAgent[] = [
     id: "seikatsu-kyukyusha",
     slug: "seikatsu-kyukyusha",
     num: "1-2",
-    catch: "最短15分・全国約2,270店",
+    catch: "24時間受付・料金表を公開",
     name: "鍵の生活救急車",
     intro: (
       <>
         鍵の生活救急車は、株式会社生活救急車が運営する鍵トラブル解決サービスです。
-        <Hl>最短15分の駆けつけ</Hl>と<Hl>全国約2,270店の拠点網</Hl>
-        が特徴で、鍵開けは8,800円〜（税込・刻みキーの場合）が目安です。
+        <Hl>24時間・年中無休の受付</Hl>と<Hl>作業ごとの料金表の公開</Hl>
+        が特徴で、鍵開けは8,800円〜（ハイセキュリティの鍵は29,700円〜）です。
         <Hl>出張・見積もり・キャンセルが無料</Hl>
         のため、金額を確認したうえで依頼するかどうかを判断できます。作業前に料金を説明し、同意のうえで作業する方式です。
       </>
     ),
     recommend: [
-      "できるだけ早い駆けつけを希望する方",
+      "夜間・休日も電話で受け付けてほしい方",
       "見積もりを見てから依頼を決めたい方",
-      "拠点数の多いサービスに依頼したい方",
+      "鍵の種類・作業ごとの料金表を見てから依頼したい方",
       "作業前の料金説明と同意を重視する方",
     ],
     table: [
-      { k: "鍵開け料金", v: "8,800円〜（税込）", note: "刻みキーの場合。ディンプルキーは33,000円〜（公式料金ページ）" },
-      { k: "駆けつけ", v: "最短15分", note: "拠点からの距離・繁忙状況で変動" },
-      { k: "拠点数", v: "全国約2,270店" },
+      { k: "鍵開け料金", v: "8,800円〜", note: "ハイセキュリティの鍵は29,700円〜（公式料金ページ）" },
+      { k: "受付", v: "24時間・年中無休", note: "対応できる業者がいない地域は断る場合あり（公式の対応エリア）" },
       { k: "見積もり", v: "出張・見積もり・キャンセル無料" },
       { k: "運営会社", v: "株式会社生活救急車" },
     ],
     memo:
-      "公式の料金ページで鍵開け8,800円〜（税込）、出張・見積もり・キャンセル無料の記載を確認。運営の株式会社生活救急車は2022年11月にJBR（ジャパンベストレスキューシステム）から事業を承継し、現在はJBRと資本関係がないと公式に表明しています。",
-    memoDate: "2026年10月14日確認",
+      "公式サイト（kagi-help.com）の料金ページで鍵開け8,800円〜、公式サイトで出張見積り無料・キャンセル料無料の記載を確認。運営の株式会社生活救急車は2022年11月にJBR（ジャパンベストレスキューシステム）から事業を承継し、現在はJBRと資本関係がないと公式に表明しています。",
+    memoDate: "2026年11月30日確認",
   },
   {
     id: "kagi-rescue",
@@ -186,11 +185,11 @@ const compareRows = agents.map((a) => ({
         : a.id === "kagi-kyukyusha"
           ? "11,000〜44,000円（税込・目安）"
           : a.id === "seikatsu-kyukyusha"
-            ? "8,800円〜（税込・刻みキー）"
+            ? "8,800円〜"
             : "8,800円〜（税込）",
   time:
     a.id === "seikatsu-kyukyusha"
-      ? "最短15分駆けつけ"
+      ? "24時間受付"
       : a.id === "kagi-kyukyusha"
         ? "店舗により異なる"
         : "24時間365日",
@@ -198,7 +197,7 @@ const compareRows = agents.map((a) => ({
     a.id === "kagi110ban"
       ? "最短5分手配・全国47都道府県"
       : a.id === "seikatsu-kyukyusha"
-        ? "全国約2,270店・見積キャンセル無料"
+        ? "料金表を公開・見積キャンセル無料"
           : a.id === "kagi-rescue"
             ? "料金表を公式公開・出張料4,400〜8,800円"
             : "作業前に総額見積もり（公式明記）",
@@ -226,7 +225,7 @@ const steps = [
 const faqs: AreaFaq[] = [
   {
     q: "中区の鍵開け料金の相場はいくらですか？",
-    a: "当サイトが一次確認した各社の公式表示では、鍵開けの基本料金はカギ110番11,000円〜、鍵のレスキュー6,600円〜（別途出張料4,400〜8,800円）、鍵の生活救急車8,800円〜（いずれも税込）、カギの救急車は公式目安11,000〜44,000円です。ただし、これらは最低価格または目安であり、鍵の種類（ディンプルキー等）・時間帯・出張距離で総額は変わります。終電後の時間帯は割増料金が加わることもあるため、電話の段階で深夜料金の有無を確認し、作業前に総額の見積もりを取ることをおすすめします。",
+    a: "当サイトが一次確認した各社の公式表示では、鍵開けの基本料金はカギ110番11,000円〜、鍵のレスキュー6,600円〜（別途出張料4,400〜8,800円）（いずれも税込）、鍵の生活救急車8,800円〜、カギの救急車は公式目安11,000〜44,000円です。ただし、これらは最低価格または目安であり、鍵の種類（ディンプルキー等）・時間帯・出張距離で総額は変わります。終電後の時間帯は割増料金が加わることもあるため、電話の段階で深夜料金の有無を確認し、作業前に総額の見積もりを取ることをおすすめします。",
     link: { href: "/ryokin/", label: "料金相場の詳細はこちら" },
   },
   {
@@ -417,12 +416,12 @@ export default function AreaPageHiroshimaNaka() {
             <ul className="leading-loose list-disc pl-5 space-y-2 mb-4 text-sm md:text-base">
               <li><Hl>カギ110番</Hl>：公式サイトで「24時間365日・全国受付対応」を掲げています。</li>
               <li><Hl>鍵のレスキュー</Hl>：公式サイトで「24時間365日対応・日本全国どこでも出張」を掲げ、対応地域の一覧に広島を載せています（出張料4,400〜8,800円は別）。</li>
-              <li><Hl>鍵の生活救急車</Hl>：公式サイトは「年中無休」の受付と最短15分の駆けつけを掲げています。深夜の時間帯に受け付けているかは、電話で確認してください。</li>
+              <li><Hl>鍵の生活救急車</Hl>：公式サイトは24時間受付・年中無休を掲げています。</li>
               <li><Hl>カギの救急車</Hl>：公式の店舗案内には広島県内の店舗が見当たらないため、中区に来てもらえるかと受付時間は電話で確認してください。</li>
             </ul>
             <p className="leading-loose mb-3 text-sm md:text-base">24時間受付の業者でも、深夜は到着までの時間や総額が昼間と変わることがあります。電話の時点で<Hl>到着の目安と、深夜の割増を含めた総額</Hl>を確認してから依頼してください。</p>
             <p className="leading-loose mb-3 text-sm md:text-base">広島市消費生活センターは、「鍵開け5,800円〜」の広告を見て連絡したところ、内容や料金の説明がないまま鍵を取り換えられ、15万円を請求された相談例を紹介しています。作業前に内容と料金を確認し、想定と違えば作業を断ること、納得できない請求はその場で支払わずに相談することを呼びかけています（相談専用 082-225-3300）。</p>
-            <p className="text-xs text-text-muted">出典：<a href="https://www.kagi110ban.jp/" target="_blank" rel="noopener noreferrer" className="text-primary underline">カギ110番</a>・<a href="https://www.kagi110qq.co.jp/" target="_blank" rel="noopener noreferrer" className="text-primary underline">鍵のレスキュー</a>・<a href="https://www.kagi110qq.co.jp/about/transaction.html" target="_blank" rel="noopener noreferrer" className="text-primary underline">同 特定商取引法上の表記</a>・<a href="https://kagi-seikatsukyukyusya.com/" target="_blank" rel="noopener noreferrer" className="text-primary underline">鍵の生活救急車</a>・<a href="https://www.kagi1109948.com/shop/" target="_blank" rel="noopener noreferrer" className="text-primary underline">カギの救急車 店舗案内</a>・<a href="https://www.city.hiroshima.lg.jp/living/shouhi/1025695/1025701/1006754.html" target="_blank" rel="noopener noreferrer" className="text-primary underline">広島市「鍵開けなど緊急対応での料金トラブルに注意！」</a>（いずれも2026年10月30日確認）</p>
+            <p className="text-xs text-text-muted">出典：<a href="https://www.kagi110ban.jp/" target="_blank" rel="noopener noreferrer" className="text-primary underline">カギ110番</a>・<a href="https://www.kagi110qq.co.jp/" target="_blank" rel="noopener noreferrer" className="text-primary underline">鍵のレスキュー</a>・<a href="https://www.kagi110qq.co.jp/about/transaction.html" target="_blank" rel="noopener noreferrer" className="text-primary underline">同 特定商取引法上の表記</a>・<a href="https://kagi-help.com/" target="_blank" rel="noopener noreferrer" className="text-primary underline">鍵の生活救急車</a>・<a href="https://www.kagi1109948.com/shop/" target="_blank" rel="noopener noreferrer" className="text-primary underline">カギの救急車 店舗案内</a>・<a href="https://www.city.hiroshima.lg.jp/living/shouhi/1025695/1025701/1006754.html" target="_blank" rel="noopener noreferrer" className="text-primary underline">広島市「鍵開けなど緊急対応での料金トラブルに注意！」</a>（いずれも2026年10月30日確認）</p>
           </section>
 
           {/* Contents 目次ボックス */}
@@ -576,7 +575,7 @@ export default function AreaPageHiroshimaNaka() {
           {/* 2｜急ぎ */}
           <H2 id="isogi" num="2">中区で急いで鍵開けを依頼したい場合</H2>
           <p className="leading-loose mb-4">
-            深夜に部屋の前で立ち往生している状況では、業者の到着までの時間がそのまま屋外で過ごす時間になります。駆けつけスピードの目安を公表している業者としては、<Hl>鍵の生活救急車が最短15分の駆けつけと全国約2,270店の拠点網</Hl>を掲げています。拠点数が多いことは、到着までの時間を短くする要素の一つです。また、<Hl>カギ110番は電話一本で最短5分の手配</Hl>（全国47都道府県の加盟店ネットワークから近隣の業者を手配する仕組み）を掲げています。
+            深夜に部屋の前で立ち往生している状況では、業者の到着までの時間がそのまま屋外で過ごす時間になります。駆けつけスピードの目安を公表している業者としては、<Hl>カギ110番が電話一本で最短5分の手配</Hl>（全国47都道府県の加盟店ネットワークから近隣の業者を手配する仕組み）を掲げています。
           </p>
           <p className="leading-loose mb-4 text-sm text-text-muted">
             ※いずれも「最短」の目安であり、拠点からの距離・交通状況・繁忙状況で到着時間は変わります。急ぎの場合も、電話の際に到着目安を確認してから依頼することをおすすめします。
@@ -667,7 +666,7 @@ export default function AreaPageHiroshimaNaka() {
           {/* 9｜まとめ */}
           <H2 id="matome" num="9">まとめ</H2>
           <p className="leading-loose mb-4">
-            本記事では、広島市中区で鍵開け・鍵交換を依頼できる主要4社を、一次確認した料金・受付時間・運営会社の情報で比較しました。駆けつけの速さを重視する場合は鍵の生活救急車やカギ110番、深夜・早朝の受付を重視する場合はカギ110番・鍵のレスキュー、料金の明確さを重視する場合は鍵のレスキューというように、目的によって適した業者は異なります。
+            本記事では、広島市中区で鍵開け・鍵交換を依頼できる主要4社を、一次確認した料金・受付時間・運営会社の情報で比較しました。駆けつけの速さを重視する場合はカギ110番、深夜・早朝の受付を重視する場合はカギ110番・鍵のレスキュー、料金の明確さを重視する場合は鍵のレスキューというように、目的によって適した業者は異なります。
           </p>
           <p className="leading-loose mb-8">
             終電後の帰宅途中にトラブルが起きやすい中区では、まず締め出しか紛失かを見分けることが重要です。そのうえで、契約に付帯した窓口の有無を確認し、安全に待てる場所を決め、総額を確認してから契約するという順番を守ることで、深夜でも適切に判断しやすくなります。本記事の一次確認値を参考に、時間帯と予算に合った業者をお選びください。

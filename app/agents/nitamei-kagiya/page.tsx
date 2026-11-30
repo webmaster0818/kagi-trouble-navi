@@ -45,8 +45,8 @@ const kyukyusha: Row[] = [
   {
     name: "鍵の生活救急車（カギの生活救急車）",
     operator: "株式会社生活救急車（名古屋市）。2022年11月にJBRから事業を承継",
-    site: "kagi-seikatsukyukyusya.com",
-    siteUrl: "https://kagi-seikatsukyukyusya.com/",
+    site: "kagi-help.com",
+    siteUrl: "https://kagi-help.com/",
     note: "パートナー店方式。現在はJBR（ジャパンベストレスキューシステム）の運営ではない",
     review: "/agents/seikatsu-kyukyusha/",
   },

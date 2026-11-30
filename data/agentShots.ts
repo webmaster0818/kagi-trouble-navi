@@ -12,7 +12,7 @@ const CAPTURED = "2026年10月12日";
 export const agentShots: Record<string, AgentShot> = {
   kagi110ban: { src: "/images/agents/kagi110ban.webp", site: "カギ110番 公式サイト", url: "https://kagi110ban.jp/", capturedOn: CAPTURED },
   jbr: { src: "/images/agents/jbr.webp", site: "JBR（ジャパンベストレスキューシステム）公式サイト", url: "https://www.jbr.co.jp/", capturedOn: CAPTURED },
-  "seikatsu-kyukyusha": { src: "/images/agents/seikatsu-kyukyusha.webp", site: "カギの生活救急車 公式サイト", url: "https://kagi-seikatsukyukyusya.com/", capturedOn: CAPTURED },
+  "seikatsu-kyukyusha": { src: "/images/agents/seikatsu-kyukyusha.webp", site: "カギの生活救急車 公式サイト", url: "https://kagi-help.com/", capturedOn: CAPTURED },
   "kagi-rescue": { src: "/images/agents/kagi-rescue.webp", site: "鍵のレスキュー（鍵の110番救急車）公式サイト", url: "https://www.kagi110qq.co.jp/", capturedOn: CAPTURED },
   kagizaru: { src: "/images/agents/kagizaru.webp", site: "鍵屋の鍵猿 公式サイト", url: "https://sls.co.jp/kagizaru/", capturedOn: CAPTURED },
   "kagi-kyukyusha": { src: "/images/agents/kagi-kyukyusha.webp", site: "カギの110番・カギの救急車 公式サイト", url: "https://www.kagi1109948.com/", capturedOn: CAPTURED },

@@ -65,7 +65,7 @@ export default function Page() {
             空き巣の対策というと錠の性能に目が向きがちですが、合鍵が玄関の近くにあれば、どれほど防犯性の高い錠でも意味がありません。また、ディンプルキーなどの登録制の鍵でも、刻印された番号から合鍵を作られるおそれがあると、山梨県の資料は注意を促しています。
           </p>
           <p className="text-xs text-text-muted">
-            出典：<Ext href={SRC.kurayoshi}>倉吉警察署「侵入窃盗防止４箇条」</Ext>、<Ext href={SRC.wakayanagi}>若柳警察署「地域安全ニュース」</Ext>、<Ext href={SRC.yamanashi}>山梨県「「鍵」の管理を徹底しましょう！」</Ext>、<Ext href={SRC.mpdCar}>警視庁「自動車盗難等の防止対策」</Ext>（いずれも{CHECKED}）
+            出典：<Ext href={SRC.kurayoshi}>倉吉警察署「侵入窃盗防止４箇条」</Ext>、<Ext href={SRC.wakayanagi}>若柳警察署「地域安全ニュース」</Ext>、<Ext href={SRC.yamanashi}>山梨県の鍵の管理についての注意喚起（PDF）</Ext>、<Ext href={SRC.mpdCar}>警視庁「自動車盗難等の防止対策」</Ext>（いずれも{CHECKED}）
           </p>
         </>
       }
@@ -134,7 +134,7 @@ export default function Page() {
                 管理会社や業者を名乗る人に鍵を求められたときは、その場で渡さず、管理会社の代表番号などに自分で電話して確かめてください。鍵番号と合鍵の関係は<a href="/key-number-aikagi/" className="text-primary underline">キーナンバー（鍵番号）で合鍵は作れるか</a>で詳しく説明しています。
               </p>
               <p className="text-xs text-text-muted">
-                出典：<Ext href={SRC.yamanashi}>山梨県「「鍵」の管理を徹底しましょう！」</Ext>（{CHECKED}）
+                出典：<Ext href={SRC.yamanashi}>山梨県の鍵の管理についての注意喚起（PDF）</Ext>（{CHECKED}）
               </p>
             </>
           ),

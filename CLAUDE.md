@@ -55,3 +55,9 @@
 - 期限の早い順: 世田谷・大田・杉並 R8/12/28 → 千代田・目黒・中野 R9/1/29 → 豊島 1/31 → 台東 2/15 … 葛飾・江戸川 3/31。墨田は終了日なし（先着・予算到達まで、10/29時点 申請割合35.2%）
 - メーカー: /maker/（ハブ）、/maker/west/aikagi/（FAQの頭文字表は画像を書き写し）、/maker/alpha/fb-lock/（1本3,000円税別・セキュリティカード必須・MIWA錠対応表）。ミネベアショウワのページに旧社名（株式会社ユーシン・ショウワ→令和5年4月2日に社名変更、公式お知らせPDF）を追記しtitleにも反映
 - 長沢製作所（キーレックス）は未着手（公式未確認）
+
+## 2026-11-30 生活救急車の表記を新しい公式（kagi-help.com）に揃えた（okina 11/29 承認）
+- 旧公式 kagi-seikatsukyukyusya.com は kagi-help.com へ 301。現行公式で確認できない「最短15分」「全国約2,270店」「価格表記は全て税込」「ディンプルキー33,000円〜」をエリア188ページ・TOP・/agents/（一覧）・/ryokin-index/・/agents/kagi110ban-vs-seikatsu9/・companies.json から削除・置換
+- 置換後：鍵開け8,800円〜（ハイセキュリティ29,700円〜）・24時間受付・年中無休・出張見積り無料・キャンセル料無料・対応エリア一覧39都道府県（kagi-help.com /price・/area・/contact 11/30 確認）
+- /agents/seikatsu-kyukyusha/・/agents/kagizaru/ は 11/24 変更のため触っていない（10日ルール）。業者画像 public/images/agents/seikatsu-kyukyusha.webp は旧公式の 10/12 キャプチャ（最短15分・税込の表示あり）のまま
+- 一括置換スクリプト：/tmp/j2-1130-kagi/bin/fix.py（作業用・リポ外）

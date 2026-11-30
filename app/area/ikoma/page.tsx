@@ -23,7 +23,7 @@ const SRC = {
   k110Ikoma: "https://www.kagi110ban.jp/nara/ikoma/",
   k110Price: "https://www.kagi110ban.jp/price/",
   seikatsuArea: "https://kagi-help.com/area",
-  seikatsuPrice: "https://kagi-seikatsukyukyusya.com/price/",
+  seikatsuPrice: "https://kagi-help.com/price",
   rescueFaq: "https://www.kagi110qq.co.jp/faq/q022.html",
   rescuePrice: "https://www.kagi110qq.co.jp/price/price.html",
   rescueTokusho: "https://www.kagi110qq.co.jp/about/transaction.html",
