@@ -3,26 +3,26 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   title: "ディンプルキーとは？防犯性の仕組みと交換の考え方をわかりやすく解説 | 鍵トラブルナビ",
   description:
-    "ディンプルキーとは、鍵の表面に複数の丸いくぼみ（ディンプル）を持つピッキングに強い鍵のことです。構造の仕組み、従来の刻みキーとの防犯性の違い、合鍵が作りにくい理由（登録制・セキュリティカード式）、交換するときの選び方の基準を一般知識としてわかりやすく解説します。",
+    "ディンプルキーとは、鍵の表面に複数の丸いくぼみ（ディンプル）を持つピッキングに強い鍵のことです。構造の仕組み、従来の刻みキーとの防犯性の違い、合鍵が作りにくい理由（セキュリティカード式）、交換するときの選び方の基準を一般知識としてわかりやすく解説します。",
   alternates: { canonical: "https://kagi-trouble-navi.com/dimple-key/" },
 };
 
 const features = [
   {
-    title: "ピンの数が多く、配列が複雑",
-    desc: "従来の刻みキー（ギザギザの鍵）は、鍵の上下の刻みに合わせて一列に並んだピンを押し上げる構造です。これに対しディンプルキーは、表面のくぼみの深さ・位置に対応するピンが上下・左右・斜めなど複数方向から配置されており、ピンの本数も配列パターンも大幅に多くなっています。理論上の鍵違い数（同じ形の鍵が存在しにくい組み合わせの数）が、刻みキーよりも格段に多いことが特徴です。",
+    title: "ピンの配列が複雑",
+    desc: "ウエストは、従来のピンシリンダーを鍵穴の上部にピンが配置されたシンプルな構造、ディンプルシリンダーを内部のピンが水平方向に配置された構造と説明しています。同社には3方向・5方向のピンを持つ製品もあります。美和ロックのJNシリンダーは4方向から多数のピンタンブラーを備え、理論鍵違い数は約172億通りです。ピンの方向や鍵違い数は製品によって異なります。",
   },
   {
-    title: "ピッキングに時間がかかる構造",
-    desc: "ピッキングは、鍵穴に特殊な工具を入れてピンを一本ずつ正しい位置に揃える不正解錠の手口です。ディンプルキーは複数方向のピンを同時に揃える必要があるため、ピッキングによる解錠には高度な技術と長い時間が必要とされ、事実上侵入を諦めさせる効果が期待できます。侵入に時間がかかるほど犯行は断念されやすいと警察や防犯機関が広く案内しており、「開けるのに時間がかかる鍵」であること自体が防犯性能といえます。",
+    title: "不正解錠に強い構造",
+    desc: "ピッキングは、警視庁の説明では、鍵穴に特殊な工具を差し込み、錠シリンダー部分を操作して解錠する手口です。ウエストは、ディンプルシリンダーについて、構造がピンシリンダーより複雑で不正解錠に強いとしています。製品ごとの強さは、試験で解錠するまでにかかった時間のうち最も短い時間を示す「耐ピッキング性能表示」で確かめられます。",
   },
   {
-    title: "鍵の表裏がなく使いやすい",
-    desc: "多くのディンプルキーはリバーシブル仕様で、鍵の裏表を気にせず挿し込めます。暗い場所や急いでいる時でも向きを確かめる必要がないため、防犯性だけでなく日常の使い勝手にも優れています。また、刻みキーに比べてギザギザが少なく、ポケットや鞄の中で他の物を傷つけにくいという実用面の利点もあります。",
+    title: "裏表を気にせず挿し込める製品がある",
+    desc: "美和ロックのJNシリンダーはリバーシブルのキーで、挿し込むときに鍵を持ち替える必要がありません。リバーシブルかどうかは製品によって異なるため、購入前にメーカーの製品ページで確認してください。",
   },
   {
     title: "合鍵が簡単には作れない",
-    desc: "ディンプルキーのくぼみは深さ・位置の精度要求が高く、一般的な合鍵作製機では正確に複製できないことが多い鍵です。対応設備のある店が限られるうえ、メーカーによっては所有者登録制を採用しており、登録者本人がセキュリティカードや鍵番号で申請しないと純正の合鍵を取り寄せられない仕組みになっています。第三者が勝手に合鍵を作りにくいことも、防犯性能の重要な一部です。",
+    desc: "ウエストは、ディンプルキーは特殊な設備がないと複製できないため、ギザギザの山鍵よりも複製しにくいとしています。また、美和ロックのセキュリティ認証IDシステム付きのキーは、セキュリティカードの認証ID番号と鍵に刻印された鍵番号の2つが揃わないと、複製を注文できません。",
   },
 ];
 
@@ -33,11 +33,11 @@ const selfChecks = [
   },
   {
     title: "シリンダーの使用年数を調べる",
-    desc: "錠前の耐用年数は一般に10年程度が目安とされています。10年以上使っている古い刻みキーの場合、防犯性の面でも部品の摩耗の面でも、ディンプルキーへの交換を検討する適切な時期です。入居時から付いていた鍵で年数が不明な場合は、シリンダーの型番から製造時期の見当がつくこともあります。交換時期の考え方は関連記事で詳しく解説しています。",
+    desc: "日本ロック工業会は、錠の耐用年数を一般錠10年・電気錠7年と定めています。建物の引き渡し後または購入後から数える、取り替えまでの目安の期間です。入居時から付いていた鍵で年数が分からない場合は、管理会社やメーカーに型番を伝えて確認してください。交換時期の考え方は関連記事で詳しく解説しています。",
   },
   {
     title: "ドアの錠前の規格を確認する",
-    desc: "シリンダー交換は、今付いている錠前（錠ケース）の規格に合うシリンダーを選ぶ必要があります。ドア側面の金属プレート（フロントプレート）に刻印された型番をメモしておくと、適合するディンプルシリンダーを探しやすくなります。規格が合えばシリンダー部分だけの交換で済むため、扉ごと替えるような大掛かりな工事は不要です。",
+    desc: "シリンダー交換は、今付いている錠前（錠ケース）の規格に合うシリンダーを選ぶ必要があります。ドア側面の金属プレート（フロントプレート）に刻印された型番をメモしておくと、適合するディンプルシリンダーを探しやすくなります。交換できるかどうかは製品によって分かれるため、メーカーや業者に型番を伝えて確認してください。",
   },
   {
     title: "賃貸の場合は管理会社の承諾を取る",
@@ -48,38 +48,38 @@ const selfChecks = [
 const ngActions = [
   {
     title: "「ディンプル＝絶対安全」と過信する",
-    desc: "ディンプルキーはピッキングに強い鍵ですが、侵入手口はピッキングだけではありません。無施錠・ガラス破り・サムターン回しなど他の手口への対策（補助錠・ワンドアツーロックなど）と組み合わせることで、効果が高まります。",
+    desc: "侵入の手口はピッキングだけではありません。警視庁は、ドアの対策として補助錠・ガードプレート・CP部品への交換を、窓の対策として補助錠・防犯フィルム・CP部品への交換を挙げています。鍵の交換とあわせて確認してください。",
   },
   {
     title: "価格の安さだけでシリンダーを選ぶ",
-    desc: "同じ「ディンプルキー」でも、メーカーや型番によって耐ピッキング性能・鍵違い数・登録制の有無は異なります。性能表示や公的な防犯性能試験（CP認定など）の有無を確認せず、安さだけで選ぶのはおすすめできません。",
+    desc: "同じ「ディンプルキー」でも、耐ピッキング性能や合鍵の注文方法は製品によって異なります。建物の出入口用に製造されたシリンダー錠には防犯性能の表示が義務づけられているため、価格とあわせて性能表示を確認してください。",
   },
   {
     title: "鍵穴に油（潤滑油）を注す",
-    desc: "ディンプルキーのシリンダーは精密なため、一般的な油系潤滑剤はホコリを吸着して動作不良の原因になります。メンテナンスには、鍵穴専用のパウダー系・フッ素系潤滑剤を使用してください。",
+    desc: "美和ロックは、油や市販の合成潤滑油（CRC、シリコンスプレーなど）を鍵穴にさすと、油に埃がついて内部で粘着し、故障の原因になるとしています。手入れは、鍵穴のゴミを掃除機で吸い出し、鍵を歯ブラシ等で掃除したうえで、錠前メーカー指定の潤滑剤を使う手順です。ディンプルキーはくぼみに汚れがたまりやすいため、定期的なブラッシングが案内されています。",
   },
   {
     title: "セキュリティカードや鍵番号を放置・公開する",
-    desc: "登録制の鍵に付属するセキュリティカードは、合鍵作製の「権利証」にあたる重要品です。紛失すると正規の合鍵が作れなくなる場合があり、逆に第三者に渡ると勝手に複製されるリスクがあります。鍵とは別の場所で厳重に保管してください。",
+    desc: "美和ロックは、セキュリティ認証IDシステム付きではないキーの場合、他人に鍵番号を見られると、鍵番号だけで不正に複製されるおそれがあるとしています。セキュリティカード付きの鍵では、カードが合鍵の注文に必要です。カードは鍵とは別の場所に保管し、鍵番号が写った写真を公開しないでください。",
   },
 ];
 
 const faqs = [
   {
     q: "ディンプルキーと普通の鍵（刻みキー）の違いは何ですか？",
-    a: "刻みキーは鍵の縁のギザギザでピンを押し上げる構造で、ピンが一列に並んでいます。ディンプルキーは表面の丸いくぼみ（ディンプル）でピンを動かす構造で、ピンが上下・左右・斜めなど複数方向に多数配置されています。このためピッキングにかかる時間が大幅に長く、鍵違い数も多いため、防犯性が高いとされています。鍵の表面に丸いくぼみが並んでいれば、ディンプルキーと判断できます。",
+    a: "刻みキー（山鍵）は、鍵穴の上部に並んだピンの形状に合わせてギザギザの鍵山がついた鍵です。ディンプルキーは、水平方向に配置されたピンの形状に合わせて、鍵の側面に丸いくぼみ（ディンプル）がついた鍵です。ウエストは、ディンプルシリンダーについて、構造がピンシリンダーより複雑で不正解錠に強いとしています。",
   },
   {
     q: "ディンプルキーの合鍵はどこで作れますか？",
-    a: "一般的な合鍵店やホームセンターでは対応できないことが多く、対応設備のある店舗でも精度の面で純正キーに劣る場合があります。確実なのはメーカーから純正キーを取り寄せる方法で、登録制の鍵ではセキュリティカードや鍵番号による本人申請が必要です。取り寄せには日数がかかるのが一般的なため、スペアが少なくなったら早めに手配してください。詳しくは合鍵の作り方の記事で解説しています。",
+    a: "メーカーの純正キーは、メーカーの窓口や代理店から注文します。注文先は鍵の種類によって異なり、美和ロックのセキュリティカード付きの鍵では、カードの認証ID番号と鍵番号の両方が必要です。純正キーの作製には日数がかかり、即日の対応はできないと案内されています。店舗で作る複製キーは即日対応も可能ですが、若干の誤差が生じ、メーカー保証の対象外です。詳しくは合鍵の作り方の記事で解説しています。",
   },
   {
     q: "ディンプルキーへの交換費用はどのくらいですか？",
-    a: "交換費用は、選ぶシリンダーのメーカー・型番・性能グレード、依頼する業者、時間帯（深夜・早朝の割増）によって大きく変わるため、一概には言えません。一般的に、防犯性能の高いディンプルシリンダーは従来の刻みキー用シリンダーより部品代が高くなる傾向があります。作業前に「部品代＋作業費＋出張料の総額」の見積もりを必ずご確認ください。料金の目安は料金相場のページで解説しています。",
+    a: "交換費用は、選ぶシリンダーのメーカー・型番・性能グレード、依頼する業者、時間帯（深夜・早朝の割増）によって大きく変わるため、一概には言えません。作業前に「部品代＋作業費＋出張料の総額」の見積もりを必ずご確認ください。料金の目安は料金相場のページで解説しています。",
   },
   {
     q: "ディンプルキーにすれば空き巣対策は万全ですか？",
-    a: "ピッキング対策としては非常に有効ですが、万全ではありません。侵入手口にはガラス破り・無施錠の狙い撃ち・サムターン回しなどもあり、鍵の性能だけでは防げないものがあります。ワンドアツーロック（補助錠の追加）、サムターンカバー、窓の補助錠や防犯フィルムなどと組み合わせ、「侵入に時間がかかる家」にすることが空き巣対策の基本です。",
+    a: "万全ではありません。警視庁は、ドアには補助錠・ガードプレート・CP部品、窓には補助錠・防犯フィルム・CP部品を対策として挙げています。1つのドアに錠が2つ以上ついていると侵入に時間を要するともしており、鍵の交換だけでなく、補助錠や窓の対策と組み合わせて考えてください。",
   },
 ];
 
@@ -111,8 +111,57 @@ const articleLd = {
   author: { "@type": "Organization", name: "鍵トラブルナビ編集部" },
   publisher: { "@type": "Organization", name: "鍵トラブルナビ" },
   datePublished: "2026-08-09",
-  dateModified: "2026-08-09",
+  dateModified: "2026-12-03",
 };
+
+const SRC_FEATURES = (
+  <>
+    出典：
+    <a href="https://www.west-lock.co.jp/faq" target="_blank" rel="noopener noreferrer" className="underline">ウエスト「よくあるご質問」</a>／
+    <a href="https://www.miwa-lock.co.jp/tec/products/miwa_cylinder.html" target="_blank" rel="noopener noreferrer" className="underline">美和ロック「シリンダーの種類」</a>／
+    <a href="https://www.miwa-lock.co.jp/tec/products/performance.html" target="_blank" rel="noopener noreferrer" className="underline">美和ロック「指定建物錠の性能表示」</a>／
+    <a href="https://www.miwa-lock.co.jp/tec/support/duplicatekey.html" target="_blank" rel="noopener noreferrer" className="underline">美和ロック「合鍵を希望されるお客様へ」</a>／
+    <a href="https://www.keishicho.metro.tokyo.lg.jp/kurashi/higai/akisu/akisu.html" target="_blank" rel="noopener noreferrer" className="underline">警視庁「侵入窃盗の防犯対策」</a>（いずれも2026年12月3日確認）
+  </>
+);
+const SRC_KEYS = (
+  <>
+    出典：
+    <a href="https://www.miwa-lock.co.jp/tec/support/duplicatekey.html" target="_blank" rel="noopener noreferrer" className="underline">美和ロック「合鍵を希望されるお客様へ」</a>／
+    <a href="https://www.west-lock.co.jp/faq" target="_blank" rel="noopener noreferrer" className="underline">ウエスト「よくあるご質問」</a>（いずれも2026年12月3日確認）
+  </>
+);
+const SRC_CHECK = (
+  <>
+    出典：
+    <a href="https://www.miwa-lock.co.jp/tec/support/maintenance.html" target="_blank" rel="noopener noreferrer" className="underline">美和ロック「錠の耐用年数と保守点検制度について」</a>／
+    <a href="https://www.west-lock.co.jp/faq" target="_blank" rel="noopener noreferrer" className="underline">ウエスト「よくあるご質問」</a>（いずれも2026年12月3日確認）
+  </>
+);
+const SRC_NG = (
+  <>
+    出典：
+    <a href="https://www.keishicho.metro.tokyo.lg.jp/kurashi/higai/akisu/akisu.html" target="_blank" rel="noopener noreferrer" className="underline">警視庁「侵入窃盗の防犯対策」</a>／
+    <a href="https://www.miwa-lock.co.jp/tec/products/performance.html" target="_blank" rel="noopener noreferrer" className="underline">美和ロック「指定建物錠の性能表示」</a>／
+    <a href="https://www.miwa-lock.co.jp/tec/support/safe.html" target="_blank" rel="noopener noreferrer" className="underline">美和ロック「製品のご注意・お手入れ方法」</a>／
+    <a href="https://www.miwa-lock.co.jp/tec/support/duplicatekey.html" target="_blank" rel="noopener noreferrer" className="underline">美和ロック「合鍵を希望されるお客様へ」</a>（いずれも2026年12月3日確認）
+  </>
+);
+const SRC_BUY = (
+  <>
+    出典：
+    <a href="https://jlma.org/knowledge/cp/" target="_blank" rel="noopener noreferrer" className="underline">日本ロック工業会「防犯建物部品CP錠とは」</a>／
+    <a href="https://www.miwa-lock.co.jp/tec/products/performance.html" target="_blank" rel="noopener noreferrer" className="underline">美和ロック「指定建物錠の性能表示」</a>（いずれも2026年12月3日確認）
+  </>
+);
+const SRC_FAQ = (
+  <>
+    出典：
+    <a href="https://www.west-lock.co.jp/faq" target="_blank" rel="noopener noreferrer" className="underline">ウエスト「よくあるご質問」</a>／
+    <a href="https://www.miwa-lock.co.jp/tec/support/duplicatekey.html" target="_blank" rel="noopener noreferrer" className="underline">美和ロック「合鍵を希望されるお客様へ」</a>／
+    <a href="https://www.keishicho.metro.tokyo.lg.jp/kurashi/higai/akisu/akisu.html" target="_blank" rel="noopener noreferrer" className="underline">警視庁「侵入窃盗の防犯対策」</a>（いずれも2026年12月3日確認）
+  </>
+);
 
 export default function DimpleKeyPage() {
   return (
@@ -136,20 +185,20 @@ export default function DimpleKeyPage() {
           <h1 className="text-2xl sm:text-3xl font-bold text-text-primary mb-4 leading-snug">
             ディンプルキーとは？防犯性の仕組みと交換の考え方をわかりやすく解説
           </h1>
-          <p className="text-sm text-text-muted mb-6">最終更新日：2026年8月9日</p>
+          <p className="text-sm text-text-muted mb-6">最終更新日：2026年12月3日</p>
 
           {/* AEO 即答 */}
           <div className="bg-primary/5 border border-primary/20 rounded-2xl p-5 sm:p-6 mb-10">
             <p className="font-bold text-primary mb-2">ディンプルキーの要点</p>
             <p className="text-text-secondary leading-relaxed text-sm sm:text-base">
-              ディンプルキーとは、鍵の表面に<strong>丸いくぼみ（ディンプル）が複数並んだタイプの鍵</strong>のことです。内部のピンが複数方向に多数配置されているため<strong>ピッキングによる不正解錠に強く</strong>、一般の店では複製が難しいうえ<strong>所有者登録制（セキュリティカード式）を採用したメーカーもある</strong>ため、合鍵を無断で作られにくいことが特徴です。10年以上前の刻みキーを使用している場合は、交換を検討する価値があります。
+              ディンプルキーとは、鍵の表面に<strong>丸いくぼみ（ディンプル）が複数並んだタイプの鍵</strong>のことです。ウエストは、ピンシリンダーより構造が複雑で<strong>不正解錠に強く</strong>、特殊な設備がないと複製できないと説明しています。合鍵の注文に<strong>セキュリティカードが必要な製品</strong>もあります。日本ロック工業会は、錠の耐用年数を一般錠10年と定めています。
             </p>
           </div>
 
           {/* 構造と特徴 */}
           <h2 className="text-xl font-bold text-text-primary mb-4">ディンプルキーの構造と4つの特徴</h2>
           <p className="text-sm text-text-secondary leading-relaxed mb-4">
-            ディンプルキーは、ピンシリンダー錠の一種です。鍵の縁がギザギザに刻まれた従来の「刻みキー」と違い、鍵の表面に彫られたくぼみの深さ・位置で内部のピンを正しい高さに揃える構造になっています。この構造の違いが、防犯性の差につながっています。
+            ディンプルキーは、ピンシリンダー錠の一種です。鍵の縁がギザギザに刻まれた従来の「刻みキー」と違い、鍵の表面に彫られたくぼみの深さ・位置で内部のピンを正しい高さに揃える構造になっています。
           </p>
           <div className="space-y-3 mb-10">
             {features.map((f, i) => (
@@ -163,14 +212,18 @@ export default function DimpleKeyPage() {
             ))}
           </div>
 
+          <p className="text-xs text-text-muted -mt-7 mb-10">{SRC_FEATURES}</p>
+
           {/* 合鍵の考え方 */}
-          <h2 className="text-xl font-bold text-text-primary mb-4">合鍵の仕組み（登録制・セキュリティカード式）について</h2>
+          <h2 className="text-xl font-bold text-text-primary mb-4">合鍵の仕組み（セキュリティカード式）について</h2>
           <p className="text-sm text-text-secondary leading-relaxed mb-4">
-            ディンプルキーの防犯性を理解するうえで欠かせないのが、合鍵の仕組みです。防犯性の高い鍵ほど「本人以外が合鍵を作れない」仕組みが整っており、メーカーによっては<strong>所有者登録制</strong>を採用しています。購入時に所有者情報を登録し、合鍵が必要になったらセキュリティカードや鍵番号を使って本人が申請し、メーカー純正の鍵が届くという流れです。店頭で誰でもすぐに複製できる刻みキーと異なり、家族や同居人が増えた時の合鍵の手配には日数がかかりますが、その分、第三者による不正な複製を防げます。
+            セキュリティカード式の鍵は、鍵番号だけでは合鍵を注文できません。美和ロックの<strong>セキュリティ認証IDシステム</strong>は、セキュリティカードに記載された認証ID番号と鍵に刻印された鍵番号の2つを照合し、確認が取れた場合だけ複製の注文を受け付ける仕組みです。注文方法はシリンダーの種類によって異なります。カードの有無が分からない場合は、メーカーに問い合わせて確認してください。
           </p>
           <p className="text-sm text-text-secondary leading-relaxed mb-10">
-            なお、対応設備のある合鍵店でディンプルキーの複製が可能な場合もありますが、純正キーに比べて精度が落ちると鍵の回りが悪くなる原因になります。合鍵の作り方や純正取り寄せとの違いは<a href="/aikagi/" className="text-primary underline">合鍵の作り方と値段の考え方</a>で詳しく解説しています。
+            ウエストは、街の鍵屋で作る合鍵は純正の鍵より寸法精度が悪くなり、使い続けるとシリンダーの寿命を縮めるとして、純正の合鍵を推奨しています。合鍵の作り方や純正取り寄せとの違いは<a href="/aikagi/" className="text-primary underline">合鍵の作り方と値段の考え方</a>で詳しく解説しています。
           </p>
+
+          <p className="text-xs text-text-muted -mt-7 mb-10">{SRC_KEYS}</p>
 
           {/* 自分でできること */}
           <h2 className="text-xl font-bold text-text-primary mb-4">交換を検討する前の確認事項</h2>
@@ -186,6 +239,8 @@ export default function DimpleKeyPage() {
             ))}
           </ol>
 
+          <p className="text-xs text-text-muted -mt-7 mb-10">{SRC_CHECK}</p>
+
           {/* NG行動 */}
           <h2 className="text-xl font-bold text-text-primary mb-4">避けるべき行動とよくある誤解</h2>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-10">
@@ -197,20 +252,24 @@ export default function DimpleKeyPage() {
             ))}
           </div>
 
+          <p className="text-xs text-text-muted -mt-7 mb-10">{SRC_NG}</p>
+
           {/* 交換の考え方・業者 */}
           <h2 className="text-xl font-bold text-text-primary mb-4">ディンプルキーへ交換するときの選び方と業者依頼のポイント</h2>
           <p className="text-sm text-text-secondary leading-relaxed mb-4">
-            交換を決めたら、シリンダー選びは「錠前の規格に適合すること」「耐ピッキング性能などの性能表示を確認すること」「登録制の有無を確認すること」の3点が基本です。防犯性能の目安としては、官民合同会議の基準を満たした製品に付く<strong>CP認定（防犯性能の高い建物部品）</strong>という公的な目印が広く知られています。長く使う設備のため、価格だけでなく性能と合鍵の管理方式まで含めて選ぶことをおすすめします。交換タイミングの考え方は<a href="/kagi-koukan-timing/" className="text-primary underline">鍵交換のタイミングと目安</a>で詳しく解説しています。
+            交換を決めたら、シリンダー選びは「錠前の規格に適合すること」「耐ピッキング性能などの性能表示」「合鍵の注文にセキュリティカードが必要かどうか」を確認してください。<strong>CPマーク</strong>は、侵入攻撃に5分間以上防御できるかを試験し、クリアした防犯建物部品に使われるマークです。交換タイミングの考え方は<a href="/kagi-koukan-timing/" className="text-primary underline">鍵交換のタイミングと目安</a>で詳しく解説しています。
           </p>
           <p className="text-sm text-text-secondary leading-relaxed mb-10">
-            交換費用は、<strong>選ぶシリンダーのグレード・鍵の種類・依頼する時間帯によって大きく変わります</strong>。DIYでの交換も不可能ではありませんが、規格の採寸ミスや取り付け不良は防犯上の弱点になるため、不安がある場合は専門業者に依頼することをおすすめします。依頼時は作業前に総額の見積もりをご確認ください。費用の目安は<a href="/ryokin/" className="text-primary underline">鍵開け・鍵交換の料金相場</a>で、業者の比較は<a href="/agents/" className="text-primary underline">鍵業者の比較</a>で確認してください。
+            交換費用は、<strong>選ぶシリンダーのグレード・鍵の種類・依頼する時間帯によって大きく変わります</strong>。ご自身での採寸や取り付けに不安がある場合は、専門業者への依頼をご検討ください。依頼時は作業前に総額の見積もりをご確認ください。費用の目安は<a href="/ryokin/" className="text-primary underline">鍵開け・鍵交換の料金相場</a>で、業者の比較は<a href="/agents/" className="text-primary underline">鍵業者の比較</a>で確認してください。
           </p>
+
+          <p className="text-xs text-text-muted -mt-7 mb-10">{SRC_BUY}</p>
 
           {/* CTA */}
           <div className="bg-primary/5 border border-primary/20 rounded-2xl p-6 mb-10">
             <h2 className="text-lg font-bold text-text-primary mb-2">防犯性の高い鍵への交換は、実績のある業者へご相談ください</h2>
             <p className="text-sm text-text-secondary leading-relaxed mb-4">
-              シリンダー選びから取り付けまで任せられる業者に依頼すると、規格違いによる失敗を防げます。作業前に総額の見積もりを確認してから依頼してください。
+              錠前の型番とメーカー名を伝えると、適合するシリンダーの相談ができます。作業前に総額の見積もりを確認してから依頼してください。
             </p>
             <div className="flex flex-wrap gap-2">
               <a href="/agents/" className="px-4 py-2 bg-primary text-white rounded-lg text-sm font-bold hover:bg-primary/90 transition-colors">鍵業者を比較する →</a>
@@ -228,6 +287,8 @@ export default function DimpleKeyPage() {
               </details>
             ))}
           </div>
+
+          <p className="text-xs text-text-muted -mt-7 mb-10">{SRC_FAQ}</p>
 
           {/* 関連記事 */}
           <h2 className="text-xl font-bold text-text-primary mb-4">関連記事</h2>
