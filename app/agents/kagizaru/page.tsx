@@ -7,7 +7,7 @@ import type { Metadata } from "next";
 
 const SITE = "https://kagi-trouble-navi.com";
 const PATH = "/agents/kagizaru/";
-const UPDATED = "2026年11月24日";
+const UPDATED = "2026年12月5日";
 
 export const metadata: Metadata = {
   title: { absolute: "鍵屋の鍵猿（鍵ザル）の口コミ・評判は？料金表・夜間早朝料金・支払い方法・保証を調査｜鍵トラブルナビ" },
@@ -52,11 +52,14 @@ const faqs = [
     {"q": "鍵猿の料金はいくらからですか", "a": "玄関の鍵開けは8,800円（税込）から、鍵交換は11,000円（税込）＋部品代からが目安です。基本料・見積料・出張料はすべて0円で、作業前に合計金額を提示し、追加請求を行わないことを掲げています。"},
     {"q": "どのくらいの時間で来てくれますか", "a": "最短60秒で出動、最短15分で現場到着を掲げています。拠点からの距離や状況により到着時間は変動します。"},
     {"q": "保証はありますか", "a": "1年間の無料工事保証・無償商品保証があるとされています。作業後のトラブルに備えられる点は、判断材料の一つです。"},
-    {"q": "受付時間と対応エリアを教えてください", "a": "電話受付は8:00〜23:00で、施工は深夜・早朝も対応、365日年中無休とされています。対応エリアは北海道から沖縄まで全国ですが、秋田・福井・鳥取・島根・徳島・宮崎は対応エリア外です（公式の対応エリアページ 2026年10月17日確認）。"}
+    {"q": "受付時間と対応エリアを教えてください", "a": "電話受付は8:00〜23:00で、施工は深夜・早朝も対応、365日年中無休とされています。対応エリアは北海道から沖縄まで全国ですが、秋田・福井・鳥取・島根・徳島・宮崎は対応エリア外です（公式の対応エリアページ 2026年12月5日確認）。"}
     ,{"q": "夜間や早朝に頼むと料金は上がりますか", "a": "21:00〜7:59に作業を行う場合は、夜間早朝料金5,500円（税込）がかかります。スタッフの訪問後にキャンセルした場合も、同じく夜間早朝料金が発生します。休日に料金が上がることはなく、全国の対応エリアで同じ料金体系です（公式の料金ページ・よくある質問 2026年11月24日確認）。"},
-    {"q": "支払い方法は何が使えますか", "a": "現金のほか、クレジットカード（VISA・Master・AMEX・Diners）、電子マネー（au PAY・メルペイ・PayPay・銀聯など）、後払いに対応しています。ただし、一部地域ではクレジットカード・電子マネーが使えず、現金のみとなる場合があります（公式サイト 2026年11月24日確認）。"},
+    {"q": "支払い方法は何が使えますか", "a": "現金のほか、クレジットカード（VISA・Master・AMEX・Diners）、電子マネー（au PAY・メルペイ・PayPay・銀聯など）、後払いに対応しています。後払いは公式の「鍵猿が選ばれる理由」ページに記載があり、公式トップの支払い方法一覧には載っていないため、利用したい場合は依頼時に確認してください。一部地域ではクレジットカード・電子マネーが使えず、現金のみとなる場合があります（公式トップ・鍵猿が選ばれる理由 2026年12月5日確認）。"},
     {"q": "作業時間はどのくらいかかりますか", "a": "公式のよくある質問では、作業はおおむね10分〜2時間ほどとされています。鍵開けの後の鍵交換も、当日に対応できる場合があります。"},
     {"q": "鍵開けで本人確認はありますか", "a": "鍵開けの際は、運転免許証などの本人確認書類の提示を求められます。書類が手元にない場合でも対応できることがあるため、依頼時に相談してください（公式のよくある質問 2026年11月24日確認）。"}
+    ,{"q": "ディンプルキーの鍵も開けてもらえますか", "a": "公式のよくある質問では、刻みキーからディンプルキーまで幅広く対応し、他社で対応できないと言われた錠前でも対応できる場合があるとしています。公式の料金ページの目安では、ディンプルキーの鍵開けは19,800円〜27,500円（税込）です（2026年12月5日確認）。"},
+    {"q": "日時を予約したり、見積もりだけを頼んだりできますか", "a": "公式のよくある質問では、希望の日時に合わせて出張する予約ができ、見積もりや相談だけの依頼にも対応するとしています。引越しシーズンなどは問い合わせが集中することがあるとされています（2026年12月5日確認）。"},
+    {"q": "法人でも依頼できますか", "a": "公式のよくある質問では、法人の依頼にも対応し、スポットでの依頼や提携も可能としています。公式トップには大家・不動産管理者向けの鍵サービスの案内もあります（2026年12月5日確認）。"}
   ];
 
 const sources = [["鍵猿 公式（SLS株式会社）", "https://sls.co.jp/kagizaru/"], ["鍵猿 料金ページ", "https://sls.co.jp/kagizaru/price/"], ["鍵猿 口コミ・評判（みん評）", "https://minhyo.jp/kagizaru"], ["鍵猿 口コミ・料金（セーフリー）", "https://safely.co.jp/ky/vendor/slskagizaru/"], ["鍵猿 利用者の口コミ（専門家の相談室）", "https://www.sodanshitsu.co.jp/kagizaru/"]];
@@ -69,7 +72,7 @@ export default function KagizaruPage() {
     description: "鍵屋の鍵猿の料金・到着時間・保証・利用者の口コミを中立的な立場で調査し、利用前に確認すべきメリットと注意点を解説します。",
     image: `${SITE}/images/kv-top.jpg`,
     datePublished: "2026-06-20T00:00:00+09:00",
-    dateModified: "2026-11-24T00:00:00+09:00",
+    dateModified: "2026-12-05T00:00:00+09:00",
     author: { "@type": "Organization", name: "鍵トラブルナビ編集部", url: SITE },
     publisher: { "@type": "Organization", name: "鍵トラブルナビ", url: SITE },
     mainEntityOfPage: { "@type": "WebPage", "@id": `${SITE}${PATH}` },
@@ -200,9 +203,12 @@ export default function KagizaruPage() {
             <ul className="text-sm text-slate-600 mt-3 space-y-1 list-disc pl-5">
               <li>基本料・見積料・出張料は0円です。休日に料金が上がることはなく、全国の対応エリアで同じ料金体系です</li>
               <li>鍵の種類ごとの目安として、公式の料金ページにはディンプルキーの交換 27,500円〜55,000円、刻みキーの交換 16,500円〜27,500円、電子錠の交換 59,400円〜100,000円などの記載があります</li>
+              <li>鍵開けの目安は、刻みキー 8,800円〜16,500円、ディンプルキー 19,800円〜27,500円、オートロックで締め出された電子錠 22,000円〜26,500円です。金庫の鍵開けは、シリンダー式 8,800円〜、家庭用ダイヤル式 16,500円〜、テンキー式 22,000円〜とされています</li>
+              <li>元の鍵からの合鍵作成は 8,800円〜で、部品代（刻みキー 1本1,100円、ディンプルキー 1本3,300円）が本数分加わります</li>
+              <li>公式サイトでは「1,000円引きクーポン」を案内しています。トップページの案内画像では、電話で「クーポン利用」と伝えると作業料金から1,000円引きとされ、クーポン特設ページも設けられています。利用期間や併用の可否などの条件は公式に記載がないため、依頼の電話で適用条件をご確認ください（<a href="https://sls.co.jp/kagizaru/coupon/" target="_blank" rel="noopener noreferrer" className="underline">鍵猿 クーポン特設ページ</a>・2026年12月5日確認）</li>
               <li>スタッフの訪問後にキャンセルした場合も、21:00〜7:59は夜間早朝料金がかかります</li>
             </ul>
-            <p className="text-xs text-slate-500 mt-2">出典：<a href="https://sls.co.jp/kagizaru/price/" target="_blank" rel="noopener noreferrer" className="underline">鍵屋の鍵猿 料金ページ</a>・<a href="https://sls.co.jp/kagizaru/reason/" target="_blank" rel="noopener noreferrer" className="underline">鍵猿が選ばれる理由</a>（2026年11月24日確認）。料金は変わる場合があるため、正確な金額は無料の見積もりでご確認ください。</p>
+            <p className="text-xs text-slate-500 mt-2">出典：<a href="https://sls.co.jp/kagizaru/price/" target="_blank" rel="noopener noreferrer" className="underline">鍵屋の鍵猿 料金ページ</a>・<a href="https://sls.co.jp/kagizaru/reason/" target="_blank" rel="noopener noreferrer" className="underline">鍵猿が選ばれる理由</a>（2026年12月5日確認）。料金は変わる場合があるため、正確な金額は無料の見積もりでご確認ください。</p>
           </section>
 
           <section id="flow" className="scroll-mt-20 mb-14">
@@ -222,7 +228,7 @@ export default function KagizaruPage() {
               <p className="font-bold text-slate-800 mb-2">使える支払い方法</p>
               <p className="text-sm leading-relaxed text-slate-700">現金、クレジットカード（VISA・Master・AMEX・Diners）、電子マネー（au PAY・メルペイ・PayPay・銀聯など）、後払いに対応しています。一部地域ではクレジットカード・電子マネーが使えず、現金のみとなる場合があります。</p>
             </div>
-            <p className="text-xs text-slate-500 mt-2">出典：<a href="https://sls.co.jp/kagizaru/flow/" target="_blank" rel="noopener noreferrer" className="underline">鍵屋の鍵猿 ご依頼の流れ</a>・<a href="https://sls.co.jp/kagizaru/faq/" target="_blank" rel="noopener noreferrer" className="underline">よくある質問</a>・<a href="https://sls.co.jp/kagizaru/" target="_blank" rel="noopener noreferrer" className="underline">公式トップ</a>（2026年11月24日確認）</p>
+            <p className="text-xs text-slate-500 mt-2">出典：<a href="https://sls.co.jp/kagizaru/flow/" target="_blank" rel="noopener noreferrer" className="underline">鍵屋の鍵猿 ご依頼の流れ</a>・<a href="https://sls.co.jp/kagizaru/faq/" target="_blank" rel="noopener noreferrer" className="underline">よくある質問</a>・<a href="https://sls.co.jp/kagizaru/" target="_blank" rel="noopener noreferrer" className="underline">公式トップ</a>（2026年11月24日確認）。後払いの記載は<a href="https://sls.co.jp/kagizaru/reason/" target="_blank" rel="noopener noreferrer" className="underline">鍵猿が選ばれる理由</a>（2026年12月5日確認）</p>
           </section>
 
           <section id="reviews" className="scroll-mt-20 mb-14">
@@ -231,7 +237,7 @@ export default function KagizaruPage() {
               <p className="text-slate-700 text-sm leading-relaxed">口コミ・比較サイト（みん評、専門家の相談室等）の公開口コミを編集部が調査しました（2026年7月時点）。みん評には約52件の口コミが掲載されています。<strong>好意的な傾向</strong>は「到着・対応が早い（最短15分・深夜対応）で緊急時に安心」「スタッフの対応が丁寧」「鍵を壊さず開けてくれる技術力」、<strong>否定的な傾向</strong>は「料金が高い（多くは事前に見積もりを取っていないケース）」「サイト表示料金と実額の差（夜間早朝料金等の加算）」「拠点・担当者による対応差」です。</p>
               <p className="text-slate-500 text-xs leading-relaxed mt-3">※ 出典：みん評・専門家の相談室ほか公開口コミ、調査時点2026年7月。みん評に表示される「2.9」は当該カテゴリの平均値であり鍵猿単体の平均★ではありません。否定的な声の多くは、事前に見積もりを取らずに依頼し、現場で夜間早朝料金（21:00〜7:59の作業は5,500円）等が加算されて想定を超えたケースです。なお、出張料は公式では無料です（2026年11月24日確認）。作業前に総額の見積もりを確認することで、このような食い違いを避けることができます。</p>
             </div>
-            <p className="text-sm text-slate-600 leading-relaxed mb-6">参考として、公式サイトのトップには「お客様の声」の自社集計として「平均的な評価 4.61点（総評価数 6,412件）」が掲載されています。第三者の口コミサイトの評価ではない点にご注意ください（<a href="https://sls.co.jp/kagizaru/" target="_blank" rel="noopener noreferrer" className="text-amber-700 underline">鍵屋の鍵猿 公式サイト</a>・2026年11月24日確認）。</p>
+            <p className="text-sm text-slate-600 leading-relaxed mb-6">参考として、公式サイトのトップには「お客様の声」の自社集計として「平均的な評価 4.66点（総評価数 6,725件）」が掲載されています。第三者の口コミサイトの評価ではない点にご注意ください（<a href="https://sls.co.jp/kagizaru/" target="_blank" rel="noopener noreferrer" className="text-amber-700 underline">鍵屋の鍵猿 公式サイト</a>・2026年12月5日確認）。</p>
             <h3 className="font-bold text-lg mb-3">良い口コミの傾向</h3>
             <div className="space-y-4 mb-8">
               {goodReviews.map((r, i) => (

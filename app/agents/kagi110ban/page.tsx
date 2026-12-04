@@ -7,7 +7,7 @@ import { AffBanner, AffText } from "@/components/AffLink";
 
 const SITE = "https://kagi-trouble-navi.com";
 const PATH = "/agents/kagi110ban/";
-const UPDATED = "2026年11月20日";
+const UPDATED = "2026年12月5日";
 
 export const metadata: Metadata = {
   title: {
@@ -69,7 +69,7 @@ export default function Kagi110banPage() {
     description: "カギ110番の公式料金表・公式集計と第三者サイトの評価・加盟店の仕組み・消費者庁の注意喚起との関係を、出典を明記して整理した記事です。",
     image: `${SITE}/images/kv-top.jpg`,
     datePublished: "2026-06-10T00:00:00+09:00",
-    dateModified: "2026-11-20T00:00:00+09:00",
+    dateModified: "2026-12-05T00:00:00+09:00",
     author: { "@type": "Organization", name: "鍵トラブルナビ編集部", url: SITE },
     publisher: { "@type": "Organization", name: "鍵トラブルナビ", url: SITE },
     mainEntityOfPage: { "@type": "WebPage", "@id": `${SITE}${PATH}` },
@@ -141,7 +141,7 @@ export default function Kagi110banPage() {
               <li><strong>運営会社：</strong>東証上場のシェアリングテクノロジー株式会社（証券コード3989）。公式サイトは kagi110ban.jp です。</li>
               <li><strong>受付：</strong>電話は24時間365日受付です。電話で状況を伝えるとおおよその見積もりが示され、現地に着いた加盟店のスタッフが状況を確認して改めて金額を提示します。支払いは作業後が基本ですが、加盟店によっては作業前の支払いを求める場合があると公式に記載されています。相談・見積もりは無料ですが、対応エリア・加盟店・現場の状況により、事前に了承を得たうえで調査費用がかかる場合があると公式に記載されています。</li>
               <li><strong>料金：</strong>公式料金表では、自宅の鍵開け11,000円〜、鍵修理6,600円〜、鍵交換（部材費込）14,300円〜、車の鍵開け13,200円〜（いずれも税込）です。交通費やお客様都合のキャンセル料は別途発生する場合があります。</li>
-              <li><strong>実際の請求額の例：</strong>公式サイトの「最新の施工事例」には、玄関の鍵開け44,000円・車の鍵開け30,800円・金庫の鍵開け28,600円（いずれも税込・2026年11月）が掲載されています。料金表の金額は最低額のため、総額は作業前の見積もりで確認してください（<a href="#price-cases" className="underline">詳しくはこちら</a>）。</li>
+              <li><strong>実際の請求額の例：</strong>公式サイトの「最新の施工事例」には、玄関の鍵開け27,500円・車の鍵開け42,900円・玄関の鍵交換40,700円（いずれも税込・2026年11月28日掲載）が掲載されています。料金表の金額は最低額のため、総額は作業前の見積もりで確認してください（<a href="#price-cases" className="underline">詳しくはこちら</a>）。</li>
               <li><strong>名前が似た別のサイト：</strong>消費者庁が2022年2月に注意喚起した「鍵の110番24時間」「カギの110番」「鍵の110番救急車」は、いずれも別の事業者の名義で開設されたサイトです（<a href="#gyosei" className="underline">詳しくはこちら</a>）。</li>
             </ul>
             <p className="text-xs text-slate-500 mt-3">出典：<a href="https://www.kagi110ban.jp/" target="_blank" rel="noopener noreferrer" className="underline">カギ110番 公式サイト</a>・<a href="https://www.kagi110ban.jp/price/" target="_blank" rel="noopener noreferrer" className="underline">公式料金表</a>（2026年10月23日確認）、<a href="https://www.caa.go.jp/notice/entry/027673/" target="_blank" rel="noopener nofollow" className="underline">消費者庁 注意喚起（2022年2月25日）</a></p>
@@ -165,7 +165,7 @@ export default function Kagi110banPage() {
           <section id="about" className="scroll-mt-20 mb-14">
             <h2 className="text-2xl md:text-3xl font-bold border-l-4 border-amber-500 pl-4 mb-5">カギ110番とはどんなサービスか</h2>
             <p className="leading-loose mb-4 text-slate-700">
-              カギ110番は、東証グロース上場のシェアリングテクノロジー株式会社（証券コード3989・本社：名古屋市、法人番号2180001061708。「生活110番」と同じ運営会社）が運営する全国対応の鍵トラブル解決サービスです。自社で職人を抱えるのではなく、全国に415社ある加盟店（提携業者。主な加盟店として鍵ラボ・株式会社SUN・株式会社AKWow・ようこそようこそ株式会社を公式が掲載）を通じて、依頼者の近くにいる鍵業者を手配する仕組みです。公式の運営企業ページによると、鍵の相談は年間17万件以上、作業は年間12万件以上（2025年）です。
+              カギ110番は、東証グロース上場のシェアリングテクノロジー株式会社（証券コード3989・本社：名古屋市、法人番号2180001061708。「生活110番」と同じ運営会社）が運営する全国対応の鍵トラブル解決サービスです。自社で職人を抱えるのではなく、全国に415社ある加盟店（提携業者。主な加盟店として鍵ラボ・株式会社SUN・株式会社AKWow・ようこそようこそ株式会社を公式が掲載）を通じて、依頼者の近くにいる鍵業者を手配する仕組みです。公式の運営企業ページによると、鍵の相談は年間17万件以上、作業は年間12万件以上（2025年）です。同ページでは、加盟店に日本ロックセキュリティ協同組合の加盟店や美和ロックのサービス代行店などが在籍し、作業員には防犯設備士・錠前師・鍵師の資格保有者が「多数」いると説明しています（運営会社の説明で、どの加盟店が来るかは依頼ごとに異なります）。
             </p>
             <p className="leading-loose text-slate-700">
               受付は24時間365日です。見積もりは無料ですが、公式料金表には「対応エリア・加盟店により記載価格や条件では対応できない場合がございます」「交通費、お客様都合でのキャンセル料は別途発生する場合があります」と注記があります。実際に作業するのは加盟店のため、到着時間・品質・総額は加盟店によって異なることを前提にご利用ください。
@@ -226,15 +226,15 @@ export default function Kagi110banPage() {
             <p className="text-xs text-slate-500 mt-2">出典：<a href="https://www.kagi110ban.jp/price/" target="_blank" rel="noopener nofollow" className="underline">カギ110番 料金のご案内</a></p>
 
             <h3 id="price-cases" className="scroll-mt-20 font-bold text-lg mt-8 mb-3">公式の施工事例に載っている実際の金額</h3>
-            <p className="leading-loose mb-4 text-slate-700">料金表の「〜」は最低額です。公式トップの「最新の施工事例」には、実際に作業した加盟店・作業内容・金額が掲載されており、鍵開けでも料金表の下限の2〜4倍程度になっている例があります（2026年11月20日確認）。</p>
+            <p className="leading-loose mb-4 text-slate-700">料金表の「〜」は最低額です。公式トップの「最新の施工事例」には、実際に作業した加盟店・作業内容・金額が掲載されており、鍵開け・鍵交換とも料金表の下限の2〜3倍程度になっている例があります（2026年12月5日確認）。2026年11月20日の確認時点では、玄関の鍵開け44,000円・車の鍵開け30,800円・金庫の鍵開け28,600円の例が掲載されていました。</p>
             <div className="overflow-x-auto">
               <table className="table w-full border border-slate-200 text-sm">
                 <thead><tr className="bg-slate-100 text-slate-700"><th>掲載日</th><th>作業・場所</th><th>状況（公式の記載）</th><th>金額（税込）</th><th>料金表の下限</th></tr></thead>
                 <tbody>
                   {[
-                    ["2026年11月14日", "玄関の鍵開け（東京都足立区・集合住宅）", "深夜0時ごろ・鍵を忘れた。ドアスコープを利用した鍵開け", "44,000円", "11,000円〜"],
-                    ["2026年11月15日", "車の鍵開け（大阪府堺市・日野の車）", "鍵が折れた。シリンダー錠をピッキングで解錠", "30,800円", "13,200円〜"],
-                    ["2026年11月14日", "金庫の鍵開け（大阪府大阪市西区）", "朝6時ごろ・鍵を紛失。テンキー式とシリンダー錠が一体の電子錠", "28,600円", "14,300円〜"],
+                    ["2026年11月28日", "玄関の鍵開け（東京都三鷹市・一軒家）", "深夜0時ごろ・締め出し。ドアガードの開錠", "27,500円", "11,000円〜"],
+                    ["2026年11月28日", "車の鍵開け（長崎県大村市・ホンダ フィット）", "深夜3時ごろ・鍵を紛失", "42,900円", "13,200円〜"],
+                    ["2026年11月28日", "玄関の鍵交換（大阪府枚方市・集合住宅）", "朝7時ごろ・鍵を紛失。MIWAのディスクシリンダー錠を交換", "40,700円", "14,300円〜"],
                   ].map(([d, w, c, a, m]) => (
                     <tr key={d + w} className="border-b border-slate-200"><td className="whitespace-nowrap">{d}</td><td>{w}</td><td className="text-xs text-slate-600">{c}</td><td className="font-bold text-amber-700 whitespace-nowrap">{a}</td><td className="whitespace-nowrap">{m}</td></tr>
                   ))}
@@ -242,7 +242,7 @@ export default function Kagi110banPage() {
               </table>
             </div>
             <p className="text-sm text-slate-700 mt-3 leading-relaxed">3件とも施工会社は加盟店の株式会社AKWowで、いずれも電話で概算を伝えてから現場に向かったと記載されています。公式の口コミ・評判ページでも、施工事例をもとにした鍵開けの費用相場を「約3万円」、破壊開錠で鍵交換が必要になる場合は「3万円より大幅に高額になるおそれ」と説明しています。</p>
-            <p className="text-xs text-slate-500 mt-2">出典：<a href="https://www.kagi110ban.jp/" target="_blank" rel="noopener nofollow" className="underline">カギ110番 公式トップ「最新の施工事例」</a>・<a href="https://www.kagi110ban.jp/kagi110-reviews/" target="_blank" rel="noopener nofollow" className="underline">公式「口コミ・評判」ページ</a>（2026年11月20日確認）。施工事例は随時入れ替わります。ほかの鍵業者の公式料金は<Link href="/ryokin-index/" className="underline">鍵業者の公式料金一覧</Link>で比較できます。</p>
+            <p className="text-xs text-slate-500 mt-2">出典：<a href="https://www.kagi110ban.jp/" target="_blank" rel="noopener nofollow" className="underline">カギ110番 公式トップ「最新の施工事例」</a>・<a href="https://www.kagi110ban.jp/kagi110-reviews/" target="_blank" rel="noopener nofollow" className="underline">公式「口コミ・評判」ページ</a>（2026年12月5日確認）。施工事例は随時入れ替わります。ほかの鍵業者の公式料金は<Link href="/ryokin-index/" className="underline">鍵業者の公式料金一覧</Link>で比較できます。</p>
             <p className="text-sm text-slate-700 mt-4">最新の料金・受付状況は公式サイトでご確認ください：<AffText slug="kagi110ban" label="カギ110番の公式サイト" /></p>
           </section>
 

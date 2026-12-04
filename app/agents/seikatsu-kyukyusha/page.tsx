@@ -6,7 +6,7 @@ import type { Metadata } from "next";
 
 const SITE = "https://kagi-trouble-navi.com";
 const PATH = "/agents/seikatsu-kyukyusha/";
-const UPDATED = "2026年11月24日";
+const UPDATED = "2026年12月5日";
 
 export const metadata: Metadata = {
   title: { absolute: "鍵の生活救急車（カギの生活救急車）の口コミ・評判は？料金表・時間外料金・運営会社【2026年11月】｜鍵トラブルナビ" },
@@ -54,6 +54,8 @@ const faqs = [
     {"q": "支払いにクレジットカードは使えますか", "a": "現在の公式トップの画像には「クレジット支払OK!」とあります。旧公式トップ（2026年10月確認）には一部エリアでカードが使えない場合があるとの注記があったため、依頼時に支払い方法を確認してください。"},
     {"q": "受付時間と夜間の料金を教えてください", "a": "受付は24時間・年中無休（土・日・祝日も営業）です。20:00〜7:59の作業には時間外料金8,800円がかかります（公式の問い合わせページ・料金ページ 2026年11月24日確認）。"},
     {"q": "合鍵だけ作ってもらえますか", "a": "公式のサービスページでは、合鍵のみの依頼には対応していないとされています。部品のみの販売も行っていません（2026年11月24日確認）。"}
+    ,{"q": "実際に作業に来るのは生活救急車のスタッフですか", "a": "生活救急車が依頼を受け、現場の近くで対応できるパートナーの鍵業者を手配する仕組みです。運営会社の案内サイト（生活救急車×レスキューなび）の地域ページでは、手配先の業者ごとに口コミ件数と評価が表示されています。対応エリアの一覧に載っている地域でも、対応できる業者がいない場合は断ることがあるとされています（2026年12月5日確認）。"},
+    {"q": "鍵以外のトラブルも頼めますか", "a": "運営会社の生活救急車は、鍵のほか、トイレのつまりや水漏れなどの水まわり、ガラスの修理・交換、蜂などの害虫、ねずみなどの害獣、庭木の剪定、雨漏りの修理を、サービスごとの公式サイトで受け付けています（生活救急車 公式ポータル・運営企業サイト 2026年12月5日確認）。"}
   ];
 
 
@@ -65,7 +67,7 @@ export default function SeikatsuKyukyushaPage() {
     description: "鍵の生活救急車の料金・対応スピード・実績・利用者の口コミを中立的な立場で調査し、利用前に確認すべきメリットと注意点を解説します。",
     image: `${SITE}/images/kv-top.jpg`,
     datePublished: "2026-06-20T00:00:00+09:00",
-    dateModified: "2026-11-24T00:00:00+09:00",
+    dateModified: "2026-12-05T00:00:00+09:00",
     author: { "@type": "Organization", name: "鍵トラブルナビ編集部", url: SITE },
     publisher: { "@type": "Organization", name: "鍵トラブルナビ", url: SITE },
     mainEntityOfPage: { "@type": "WebPage", "@id": `${SITE}${PATH}` },
@@ -194,7 +196,9 @@ export default function SeikatsuKyukyushaPage() {
                     ["バイク（国産）", "鍵開け／鍵作成", "8,800円〜／11,000円〜", "16,500円〜／22,000円〜"],
                     ["バイク（外国産）", "鍵開け／鍵作成", "33,000円〜／55,000円〜", "—"],
                     ["ドアノブ", "交換", "11,000円＋部品代〜", "—"],
+                    ["ドアノブ", "鍵開け／修理・調整", "8,800円〜／8,800円〜", "—"],
                     ["ドアクローザー", "交換／新規取り付け", "16,500円＋部品代／33,000円＋部品代〜", "—"],
+                    ["ドアクローザー", "修理・調整", "8,800円〜", "—"],
                     ["加算", "時間外料金（20:00〜7:59）", "8,800円", "—"],
                     ["加算", "有料道路を通らないと行けない場所（高速のSA・離島など）", "3,300円（税込）", "—"],
                   ].map(([a, b, c, d], i) => (
@@ -208,7 +212,7 @@ export default function SeikatsuKyukyushaPage() {
               <li>旧公式の料金ページ（kagi-seikatsukyukyusya.com・2026年10月27日確認）には「価格表記は全て税込」とありましたが、現在の料金ページで税込と明記されているのは有料道路の加算（3,300円）だけです。税込かどうかは見積もりの際にご確認ください</li>
               <li>旧公式にあった「エリア・パートナー店・現場状況により調査・見積もりに費用をいただく場合がある」「一部エリアでカードが使えない場合がある」との注記は、現在の公式サイトでは確認できません（2026年11月24日確認）</li>
             </ul>
-            <p className="text-xs text-slate-500 mt-2">出典：<a href="https://kagi-help.com/price" target="_blank" rel="noopener nofollow" className="underline">カギの生活救急車 料金ページ</a>・<a href="https://kagi-help.com/" target="_blank" rel="noopener nofollow" className="underline">公式トップ</a>（2026年11月24日確認）</p>
+            <p className="text-xs text-slate-500 mt-2">出典：<a href="https://kagi-help.com/price" target="_blank" rel="noopener nofollow" className="underline">カギの生活救急車 料金ページ</a>・<a href="https://kagi-help.com/" target="_blank" rel="noopener nofollow" className="underline">公式トップ</a>（2026年12月5日確認）</p>
           </section>
 
           <section id="flow" className="scroll-mt-20 mb-14">
@@ -217,6 +221,7 @@ export default function SeikatsuKyukyushaPage() {
               <li className="flex gap-3"><span className="text-amber-600 font-bold">●</span><span><strong>受付時間</strong>：24時間受付・年中無休（土・日・祝日も営業）。20:00〜7:59の作業には時間外料金8,800円がかかります</span></li>
               <li className="flex gap-3"><span className="text-amber-600 font-bold">●</span><span><strong>見積もり</strong>：作業前に必ず見積もりが渡され、納得できなければその場で断れます。出張見積もり・キャンセル料は無料とされています</span></li>
               <li className="flex gap-3"><span className="text-amber-600 font-bold">●</span><span><strong>対応エリア</strong>：公式の一覧は39都道府県で、岩手・秋田・山形・鳥取・島根・宮崎・鹿児島・沖縄は載っていません。一覧はリアルタイムに更新されず、対応できる業者がいない場合は断ることがあるとされています</span></li>
+              <li className="flex gap-3"><span className="text-amber-600 font-bold">●</span><span><strong>作業する業者</strong>：生活救急車が依頼を受け、現場の近くで対応できるパートナーの鍵業者を手配する仕組みです。運営会社の案内サイト（生活救急車×レスキューなび）の地域ページには、手配先となる業者ごとの口コミ件数と評価が表示されています。訪問する業者名は依頼時や到着時に確認しておくと安心です</span></li>
             </ul>
             <div className="rounded-2xl border border-slate-200 bg-slate-50 p-5">
               <p className="font-bold text-slate-800 mb-2">公式に掲載されている施工事例の請求額（税込の総額）</p>
@@ -226,7 +231,7 @@ export default function SeikatsuKyukyushaPage() {
               </ul>
               <p className="text-xs text-slate-500 mt-2">料金表の「〜」の金額より高くなる例として掲載しています。金額は鍵の状態や作業内容で変わります。</p>
             </div>
-            <p className="text-xs text-slate-500 mt-2">出典：<a href="https://kagi-help.com/contact" target="_blank" rel="noopener nofollow" className="underline">お問い合わせ（受付時間）</a>・<a href="https://kagi-help.com/area" target="_blank" rel="noopener nofollow" className="underline">対応エリア</a>・<a href="https://rescue-navi.jp/key" target="_blank" rel="noopener nofollow" className="underline">生活救急車×レスキューなび 鍵</a>・<a href="https://rescue-navi.jp/key/21" target="_blank" rel="noopener nofollow" className="underline">施工事例</a>（2026年11月24日確認）</p>
+            <p className="text-xs text-slate-500 mt-2">出典：<a href="https://kagi-help.com/contact" target="_blank" rel="noopener nofollow" className="underline">お問い合わせ（受付時間）</a>・<a href="https://kagi-help.com/area" target="_blank" rel="noopener nofollow" className="underline">対応エリア</a>・<a href="https://rescue-navi.jp/key" target="_blank" rel="noopener nofollow" className="underline">生活救急車×レスキューなび 鍵</a>・<a href="https://rescue-navi.jp/key/21" target="_blank" rel="noopener nofollow" className="underline">施工事例</a>・<a href="https://rescue-navi.jp/tokyo/shinjukuku/category/key" target="_blank" rel="noopener nofollow" className="underline">地域ページ（東京都新宿区）</a>（2026年12月5日確認）</p>
           </section>
 
           <section id="reviews" className="scroll-mt-20 mb-14">
@@ -337,6 +342,7 @@ export default function SeikatsuKyukyushaPage() {
               <li><a href="https://kagi-help.com/area" target="_blank" rel="noopener noreferrer" className="text-amber-700 underline break-all">カギの生活救急車 対応エリア</a></li>
               <li><a href="https://rescue-navi.jp/key" target="_blank" rel="noopener noreferrer" className="text-amber-700 underline break-all">生活救急車×レスキューなび（鍵・施工事例）</a></li>
               <li><a href="https://www.seikatu-rescue.jp/company/" target="_blank" rel="noopener noreferrer" className="text-amber-700 underline break-all">株式会社生活救急車 運営企業</a></li>
+              <li><a href="https://life-ambulance.jp/" target="_blank" rel="noopener noreferrer" className="text-amber-700 underline break-all">生活救急車 公式ポータル（運営事業一覧）</a></li>
               <li><a href="https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=8180001153391" target="_blank" rel="noopener noreferrer" className="text-amber-700 underline break-all">国税庁法人番号公表サイト（株式会社生活救急車の変更履歴）</a></li>
               <li><a href="https://www.nihon-ma.co.jp/news/20221003_6173-2/" target="_blank" rel="noopener noreferrer" className="text-amber-700 underline break-all">日本M&amp;Aセンター M&amp;Aニュース（2022年10月3日）</a></li>
               <li><a href="https://minhyo.jp/jbr-kagi" target="_blank" rel="noopener noreferrer" className="text-amber-700 underline break-all">みん評（利用者の口コミ）</a></li>
