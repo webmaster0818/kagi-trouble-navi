@@ -129,7 +129,7 @@ export default function Page() {
         { href: "/kasai-hoken-kagi/", label: "火災保険の鍵開けサポート", desc: "付帯サービスの確認方法" },
         { href: "/chintai-kagi-koukan-hiyou/", label: "賃貸の鍵交換費用は誰が負担？", desc: "入居時・紛失時・退去時" },
         { href: "/akisu-shinnyu-teguchi/", label: "空き巣の侵入手口と対策", desc: "被害のあとの錠の見直し" },
-        { href: "/ryokin-index/", label: "鍵業者の公式料金一覧", desc: "確認日つきの公式料金" },
+        { href: "/ryokin-index/", label: "鍵業者の公式料金一覧", desc: "各社の公式料金と確認日" },
       ]}
     />
   );
