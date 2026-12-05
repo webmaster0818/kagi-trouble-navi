@@ -11,7 +11,7 @@ const rows0 = [["家族が中にいて、連絡がつく", "電話・インタ�
 
 const items1 = [{"title": "電話・インターホンで呼びかける", "desc": "まず家族の携帯電話に電話をかけ、つながらなければインターホンを鳴らします。眠っている場合は、時間をおいて何度か呼びかけてください。"}, {"title": "応答がなく、体調が心配な場合は119番", "desc": "高齢の家族や持病のある家族が中にいて応答がない場合は、急病のおそれがあります。ためらわずに119番に通報し、ドアガードがかかっていて入れないことを伝えてください。"}, {"title": "子どもがかけてしまった場合", "desc": "小さな子どもが内側からかけてしまい、外し方が分からない場合があります。落ち着いて外し方を伝え、外せない場合や子どもが一人で長時間いる場合は、管理会社や鍵業者に相談してください。子どものいたずら対策は<a href=\"/kodomo-pet-kagi-taisaku/\" class=\"text-primary underline\">子ども・ペットの鍵トラブル対策</a>で解説しています。"}];
 
-const items2 = [{"title": "室内に人がいないかを確認する", "desc": "誰もいないはずなのにドアガードがかかっている場合は、室内に人がいる可能性も考えられます。無理に入らず、隙間から声をかけて確認してください。不審な点がある場合は110番に通報します。"}, {"title": "閉めた拍子にかかることがある", "desc": "ドアを閉めた振動で、ドアガードのアームが倒れてかかる場合があります。不審な点がなければ、管理会社や鍵業者に相談してください。"}, {"title": "管理会社・管理人に連絡する", "desc": "賃貸住宅やマンションでは、ドアガードはドアに取り付けられた設備です。外すために部品を壊す可能性がある場合は、先に管理会社や管理人に相談してください。"}, {"title": "鍵業者に依頼する", "desc": "鍵業者に依頼する場合は、電話で「鍵は開いているが、ドアガード（またはドアチェーン）がかかって入れない」と状況を正確に伝えてください。鍵開けとは作業内容が異なるため、対応の可否と総額の見積もりを確認してから依頼します。依頼時の確認事項は<a href=\"/kagiya-erabikata/\" class=\"text-primary underline\">鍵屋の選び方</a>をご覧ください。"}];
+const items2 = [{"title": "室内に人がいないかを確認する", "desc": "誰もいないはずなのにドアガードがかかっている場合は、室内に人がいる可能性も考えられます。無理に入らず、隙間から声をかけて確認してください。不審な点がある場合は110番に通報します。"}, {"title": "管理会社・管理人に連絡する", "desc": "賃貸住宅やマンションでは、ドアガードはドアに取り付けられた設備です。外すために部品を壊す可能性がある場合は、先に管理会社や管理人に相談してください。"}, {"title": "鍵業者に依頼する", "desc": "鍵業者に依頼する場合は、電話で「鍵は開いているが、ドアガード（またはドアチェーン）がかかって入れない」と状況を正確に伝えてください。鍵開けとは作業内容が異なるため、対応の可否と総額の見積もりを確認してから依頼します。依頼時の確認事項は<a href=\"/kagiya-erabikata/\" class=\"text-primary underline\">鍵屋の選び方</a>をご覧ください。"}];
 
 const rows3 = [["ドアガード", "U字型などの金属製のアームを、扉側の受け金具にかける形式", "ドアが数センチ開いたところで、金属のアームに当たって止まる"], ["ドアチェーン", "鎖の先の金具を、扉側のレールに差し込む形式", "ドアが数センチ開いたところで、鎖が張って止まる"]];
 
@@ -42,7 +42,7 @@ const articleLd = {
   author: { "@type": "Organization", name: "鍵トラブルナビ編集部" },
   publisher: { "@type": "Organization", name: "鍵トラブルナビ" },
   datePublished: "2026-10-17",
-  dateModified: "2026-11-01",
+  dateModified: "2026-12-05",
 };
 
 export default function DoorGuardShimedashiPage() {
@@ -65,7 +65,7 @@ export default function DoorGuardShimedashiPage() {
           <h1 className="text-2xl sm:text-3xl font-bold text-text-primary mb-4 leading-snug">
             ドアガードがかかって家に入れないときは、ドアを閉めてから中の人に外してもらう｜ドアチェーンも同じ対処
           </h1>
-          <p className="text-sm text-text-muted mb-6">最終更新日：2026年11月1日</p>
+          <p className="text-sm text-text-muted mb-6">最終更新日：2026年12月5日</p>
 
           <div className="bg-primary/5 border border-primary/20 rounded-2xl p-5 sm:p-6 mb-10">
             <p className="font-bold text-primary mb-2">ドアガードは室内側から操作する設備のため、まず中にいる家族に連絡し、応答がなく体調が心配な場合はためらわずに119番に通報してください。</p>
@@ -143,7 +143,8 @@ export default function DoorGuardShimedashiPage() {
           <h2 className="text-xl font-bold text-text-primary mb-4">賃貸住宅・マンションでの注意点</h2>
           <div className="bg-white rounded-xl border border-black/10 p-5 mb-10">
             <p className="text-sm text-text-secondary leading-relaxed mb-3" dangerouslySetInnerHTML={{ __html: "賃貸住宅では、ドアガードやドアチェーンも建物の設備です。外すために部品を壊した場合や、取り付け部分が変形した場合は、修理の手配と費用負担について管理会社・大家の判断が必要になります。業者を呼ぶ前に管理会社に連絡し、手配の方法を確認してください。" }} />
-            <p className="text-sm text-text-secondary leading-relaxed mb-3" dangerouslySetInnerHTML={{ __html: "分譲マンションでは、玄関扉の本体は共用部分として扱われることが一般的です。ドアガードの交換や取り付け位置の変更など、扉本体にかかわる作業が必要になった場合は、管理会社に確認してから依頼してください。扱いの詳細は<a href=\"/bunjo-mansion-kagi-koukan/\" class=\"text-primary underline\">分譲マンションの玄関の鍵交換</a>で解説しています。" }} />
+            <p className="text-sm text-text-secondary leading-relaxed mb-3" dangerouslySetInnerHTML={{ __html: "分譲マンションについて、国土交通省のマンション標準管理規約（単棟型）第7条第2項は「玄関扉は、錠及び内部塗装部分を専有部分とする」と定めています。実際の扱いは各マンションの管理規約によるため、ドアガードの交換や取り付け位置の変更など、扉にかかわる作業が必要になった場合は、管理会社に確認してから依頼してください。扱いの詳細は<a href=\"/bunjo-mansion-kagi-koukan/\" class=\"text-primary underline\">分譲マンションの玄関の鍵交換</a>で解説しています。" }} />
+            <p className="text-xs text-text-muted leading-relaxed mb-3" dangerouslySetInnerHTML={{ __html: "出典：<a href=\"https://www.mlit.go.jp/jutakukentiku/house/content/002048165.pdf\" class=\"text-primary underline\" target=\"_blank\" rel=\"noopener noreferrer\">国土交通省「令和７年改正マンション標準管理規約（単棟型）」</a>（2026年12月5日確認）" }} />
             <p className="text-sm text-text-secondary leading-relaxed" dangerouslySetInnerHTML={{ __html: "管理人が常駐しているマンションでは、管理人室に連絡すると、対応の方法を案内してもらえる場合があります。夜間は管理会社の緊急連絡先を確認してください。" }} />
           </div>
           <h2 className="text-xl font-bold text-text-primary mb-4">再発を防ぐための工夫</h2>

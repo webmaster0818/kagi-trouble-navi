@@ -17,7 +17,7 @@ const faqs = [{"q": "玄関の鍵交換は、鍵屋とホームセンターの�
 
 const related = [{"href": "/door-koukan-vs-kagi-koukan/", "label": "ドアごと交換と鍵だけ交換の判断基準"}, {"href": "/cylinder-koukan-diy/", "label": "シリンダー交換をDIYで行う方法"}, {"href": "/chintai-kagi-koukan-hiyou/", "label": "賃貸の鍵交換費用は誰が負担？"}, {"href": "/ikkodate-kagi-koukan/", "label": "一戸建ての鍵交換で確認すること"}, {"href": "/bunjo-mansion-kagi-koukan/", "label": "分譲マンションの玄関の鍵交換"}, {"href": "/kagi-koukan-timing/", "label": "鍵交換のタイミング"}];
 
-const sources = [{"label": "美和ロック よくあるご質問「錠前が故障したのですが、どこで修理してもらえますか？」", "url": "https://www.miwa-lock.jp/faq/show/48?site_domain=default", "date": "2026年10月17日確認"}, {"label": "美和ロック よくあるご質問「美和ロックの製品記号はどこに書いてありますか？」", "url": "https://www.miwa-lock.jp/faq/show/15?site_domain=default", "date": "2026年10月17日確認"}, {"label": "美和ロック よくあるご質問「マンションでオートロック連動の鍵交換をしたいが、どうすればいいですか？」", "url": "https://www.miwa-lock.jp/faq/show/36?site_domain=default", "date": "2026年10月17日確認"}, {"label": "国土交通省「マンション標準管理規約（単棟型）」令和7年改正版", "url": "https://www.mlit.go.jp/jutakukentiku/house/content/001999022.pdf", "date": "2026年10月17日確認"}];
+const sources = [{"label": "美和ロック よくあるご質問「錠前が故障したのですが、どこで修理してもらえますか？」", "url": "https://www.miwa-lock.jp/faq/show/48?site_domain=default", "date": "2026年10月17日確認"}, {"label": "美和ロック よくあるご質問「美和ロックの製品記号はどこに書いてありますか？」", "url": "https://www.miwa-lock.jp/faq/show/15?site_domain=default", "date": "2026年10月17日確認"}, {"label": "美和ロック よくあるご質問「マンションでオートロック連動の鍵交換をしたいが、どうすればいいですか？」", "url": "https://www.miwa-lock.jp/faq/show/36?site_domain=default", "date": "2026年10月17日確認"}, {"label": "国土交通省「マンション標準管理規約（単棟型）」令和7年改正版", "url": "https://www.mlit.go.jp/jutakukentiku/house/content/002048165.pdf", "date": "2026年12月5日確認"}];
 
 const faqLd = {
   "@context": "https://schema.org",
