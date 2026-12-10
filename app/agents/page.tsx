@@ -45,6 +45,7 @@ export default function AgentsIndexPage() {
           <p className="font-bold text-slate-800 mb-1">「救急車」「110番」「レスキュー」など名前が似た鍵屋の見分け方</p>
           <p className="text-xs text-slate-600 leading-relaxed">屋号がよく似た鍵屋10件の運営会社を公式サイトで確認した一覧です。口コミや料金を調べる前にご確認ください。</p>
         </Link>
+        <p className="mb-6 text-sm text-slate-700">ほかに：<Link href="/agents/machikado-kagi/" className="text-blue-700 underline">街角鍵相談所の料金・対応エリア（20都府県・電話受付8:00〜20:00）</Link></p>
         <ul className="grid sm:grid-cols-2 gap-5">
           {agents.map((a) => (
             <li key={a.slug} className="kt-card flex flex-col p-4">

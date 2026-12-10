@@ -61,3 +61,9 @@
 - 置換後：鍵開け8,800円〜（ハイセキュリティ29,700円〜）・24時間受付・年中無休・出張見積り無料・キャンセル料無料・対応エリア一覧39都道府県（kagi-help.com /price・/area・/contact 11/30 確認）
 - /agents/seikatsu-kyukyusha/・/agents/kagizaru/ は 11/24 変更のため触っていない（10日ルール）。業者画像 public/images/agents/seikatsu-kyukyusha.webp は旧公式の 10/12 キャプチャ（最短15分・税込の表示あり）のまま
 - 一括置換スクリプト：/tmp/j2-1130-kagi/bin/fix.py（作業用・リポ外）
+
+## 2026-12-10 /agents/machikado-kagi/ 新設（felmat【9940】街角鍵相談所 審査の修正依頼）
+- 冒頭【PR】表記＋CTA（ボタン＋テキスト）・末尾CTA。CTA の URL は data/officialCta.ts の1件だけ（公式 https://lp.machikado-sodan.com/ab/qUNOaSgsGGyfuyLcA・12/10 確認）。提携後は data/affiliateCodes.ts に キー "machikado-kagi" で felmat の HTML を足すと components/OfficialCta.tsx が AffText に切り替わる
+- 公式ページは画像主体（文字はほぼ画像）。料金目安2,980円〜（部品代・出張費用別途）・施工事例3件・受付8:00〜20:00・20都府県・FAQ は画像を読んで記載。運営会社・所在地・支払方法は鍵ページに記載なし＝「確認できず」。到着の目安が「最短5分」「最短10分以内」の2通りで表示
+- 総合サイト machikado-sodan.com（トラベルブック株式会社表示）のサービス一覧に鍵は無い＝運営会社は同一と書いていない
+- 導線：/agents/ に1行、/kagiya-erabikata/ の関連リンクに1件。sitemap 450→451
