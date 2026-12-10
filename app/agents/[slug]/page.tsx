@@ -2,6 +2,7 @@ import Link from "next/link";
 import AgentShot from "@/components/AgentShot";
 import AgentCompareTable from "@/components/AgentCompareTable";
 import VerificationNote from "@/components/VerificationNote";
+import { AffBanner, AffText, hasAff } from "@/components/AffLink";
 import Image from "next/image";
 import type { Metadata } from "next";
 import { agents, getAgent } from "../agentsData";
@@ -127,6 +128,14 @@ export default async function AgentPage({ params }: Props) {
               ))}
             </div>
             <AgentShot slug={a.slug} name={a.name} priority className="mt-8 md:max-w-[640px]" sizes="(min-width: 768px) 640px, 100vw" />
+            {/* 2026-12-10 提携済みの業者（data/affiliateCodes.ts にコードがある業者）だけ、ASP 原稿のままの CTA と PR 表記を出す */}
+            {!notice && hasAff(a.slug) && (
+              <div className="mt-8 flex flex-col items-center sm:items-start gap-4">
+                <AffBanner slug={a.slug} />
+                <AffText slug={a.slug} variant="button" label={`${a.name}の公式サイトを見る`} />
+                <p className="text-xs text-text-muted">※本ページはプロモーションを含みます</p>
+              </div>
+            )}
           </div>
         </header>
 
@@ -345,6 +354,9 @@ export default async function AgentPage({ params }: Props) {
               <p className="font-bold text-lg mb-2">鍵のトラブルでお困りの方へ</p>
               <p className="text-slate-300 text-sm mb-4">地域・状況に合った鍵業者を比較し、無料見積もりをご活用ください。</p>
               <Link href="/agents/" className="btn bg-amber-500 hover:bg-amber-600 border-0 text-white">鍵業者を比較して探す</Link>
+              {!notice && hasAff(a.slug) && (
+                <p className="text-sm mt-4">{a.name}の受付・料金は公式サイトで確認できます：<AffText slug={a.slug} label={`${a.name}の公式サイト`} /></p>
+              )}
             </div>
           </section>
         </div>
