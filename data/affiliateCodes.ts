@@ -19,6 +19,12 @@ export const affiliateCodes: Record<string, AffCode> = {
     textHtml: "<a href=\"https://px.a8.net/svt/ejp?a8mat=4BIH3G+CUMGYQ+39BC+HVFKY\" rel=\"nofollow\">鍵のトラブル出張修理！【鍵のトラブル救急車】</a>  <img border=\"0\" width=\"1\" height=\"1\" src=\"https://www13.a8.net/0.gif?a8mat=4BIH3G+CUMGYQ+39BC+HVFKY\" alt=\"\">",
     textLabel: "鍵のトラブル出張修理！【鍵のトラブル救急車】",
   },
-  // felmat 10606「キーレスキューサービス」は /agents/kagi-rescue/（鍵のレスキュー＝鍵の110番救急車・kagi110qq.co.jp）とは別のサービスのため、ここには置かない（2026-12-10）
+  // 2026-12-10 felmat 10606 キーレスキューサービス（SLS株式会社）。/agents/key-rescue-service/ に新設したページにだけ置く（/agents/kagi-rescue/ は別の事業者）。tomomi-2 1580452045398351966
+  "key-rescue-service": {
+    asp: "felmat",
+    name: "キーレスキューサービス",
+    textHtml: "<a href=\"https://t.felmat.net/fmcl?ak=R106066.1.V149060I.P1382387\" target=\"_blank\" rel=\"nofollow noopener\">鍵トラブルに迅速対応！【キーレスキューサービス】</a><img src=\"https://t.felmat.net/fmimp/R106066.V149060I.P1382387\" width=\"1\" height=\"1\" alt=\"\" style=\"border:none;\" />",
+    textLabel: "鍵トラブルに迅速対応！【キーレスキューサービス】",
+  },
 };
 export const getAff = (slug: string): AffCode | undefined => affiliateCodes[slug];
