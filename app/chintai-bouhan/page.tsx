@@ -95,6 +95,8 @@ const relatedLinks = [
   { href: "/chintai-kagi-koukan-hiyou/", label: "賃貸の鍵交換費用は誰が負担？", desc: "承諾の取り方と費用負担の考え方" },
   { href: "/hojo-jou/", label: "補助錠の選び方とワンドアツーロック", desc: "工事不要タイプの選び方も解説" },
   { href: "/akisu-shinnyu-teguchi/", label: "空き巣の侵入手口と鍵の関係", desc: "無締り・ガラス破りなど手口別の対策" },
+  { href: "/door-scope-bouhan/", label: "ドアスコープの防犯対策", desc: "室内側のカバーでのぞき見を防ぐ" },
+  { href: "/doorknob-gachagacha/", label: "ドアノブをガチャガチャされたとき", desc: "開けずに110番・#9110" },
   { href: "/smart-lock/", label: "スマートロックの基礎知識", desc: "貼り付け型の仕組みと注意点" },
 ];
 

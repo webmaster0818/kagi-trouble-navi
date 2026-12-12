@@ -250,6 +250,8 @@ export default function KagiFunshitsuPage() {
               { href: "/kagiya-kougaku-seikyuu/", label: "鍵屋に高額請求されたときの対処" },
               { href: "/shinya-kagiake/", label: "深夜・早朝に鍵屋を呼ぶときの注意点" },
               { href: "/locker-kagi-funshitsu/", label: "ロッカーの鍵をなくしたとき" },
+              { href: "/kagi-otoshita-ie-bareru/", label: "鍵を落としたら家がバレる？条件別の整理" },
+              { href: "/kagi-koukan-jikan/", label: "鍵交換にかかる時間" },
             ].map((l, i) => (
               <a key={i} href={l.href} className="bg-white rounded-xl border border-black/10 p-4 text-sm font-medium text-text-primary hover:border-primary/40 hover:text-primary transition-colors">
                 {l.label} →
