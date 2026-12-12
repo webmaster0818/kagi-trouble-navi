@@ -151,6 +151,7 @@ export default function Page() {
       faqs={faqs}
       related={[
         { href: "/akisu-shinnyu-teguchi/", label: "空き巣の侵入手口と対策", desc: "無締り・ガラス破りなどの手口別" },
+        { href: "/akisu-shitami/", label: "空き巣の下見で見られるところ", desc: "印のほかに確認される状態" },
         { href: "/doorknob-gachagacha/", label: "ドアノブをガチャガチャされたとき", desc: "110番と#9110の使い分け" },
         { href: "/hojo-jou/", label: "補助錠の選び方", desc: "ワンドア・ツーロックの考え方" },
         { href: "/kagi-hokan-basho/", label: "鍵の保管場所", desc: "合鍵を屋外に置かない理由" },

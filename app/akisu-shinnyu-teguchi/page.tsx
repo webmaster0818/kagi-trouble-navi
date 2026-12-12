@@ -97,6 +97,9 @@ const relatedLinks = [
   { href: "/kagi-koukan-hoken/", label: "空き巣に壊された鍵と保険", desc: "建物の盗難補償で確認すること" },
   { href: "/thumb-turn-taisaku/", label: "サムターン回し対策の基本", desc: "内側のつまみを狙う手口と防ぎ方" },
   { href: "/akisu-marking/", label: "空き巣のマーキングとは", desc: "警察の資料にある例と見つけたときの対応" },
+  { href: "/akisu-shitami/", label: "空き巣の下見で見られるところ", desc: "留守・入りやすさの確認表" },
+  { href: "/akisu-jikantai/", label: "空き巣が多い時間帯", desc: "時間帯・曜日別の件数" },
+  { href: "/iaki/", label: "居空きとは", desc: "在宅中に入られる手口との違い" },
   { href: "/doorknob-gachagacha/", label: "ドアノブをガチャガチャされたとき", desc: "110番と#9110の使い分け" },
   { href: "/dimple-key/", label: "ディンプルキーとは？防犯性の仕組み", desc: "ピッキングに強い鍵の構造を解説" },
 ];

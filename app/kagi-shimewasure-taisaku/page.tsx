@@ -86,6 +86,7 @@ const faqs = [
 const relatedLinks = [
   { href: "/smart-lock/", label: "スマートロックの基礎知識", desc: "オートロック機能や選び方について" },
   { href: "/akisu-shinnyu-teguchi/", label: "空き巣の侵入手口と対策", desc: "無締り・ガラス破りなど手口別の防犯" },
+  { href: "/akisu-jikantai/", label: "空き巣が多い時間帯", desc: "日中の外出と就寝前の施錠" },
   { href: "/autolock-shimedashi-yobou/", label: "オートロック締め出しの予防", desc: "自動施錠を利用する方が備えるべき対策" },
   { href: "/katteguchi-mado-bouhan/", label: "勝手口・窓の防犯対策", desc: "玄関以外の施錠ポイントを強化" },
 ];
