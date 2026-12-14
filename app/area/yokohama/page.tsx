@@ -698,6 +698,7 @@ export default function AreaYokohamaPage() {
                 { href: "/area/yokohama-tsurumi/", label: "横浜市鶴見区の鍵開け・鍵交換業者おすすめ4選" },
                 { href: "/area/yokohama-totsuka/", label: "横浜市戸塚区の鍵開け・鍵交換業者おすすめ4選" },
                 { href: "/area/yokohama-aoba/", label: "横浜市青葉区の鍵開け・鍵交換業者おすすめ4選" },
+                { href: "/area/yokohama-naka/", label: "横浜市中区の鍵開け・鍵交換業者おすすめ3選" },
               ].map((l) => (
                 <li key={l.href}>
                   <Link

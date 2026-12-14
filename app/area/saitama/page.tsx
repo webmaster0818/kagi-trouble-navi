@@ -693,6 +693,7 @@ export default function AreaSaitamaPage() {
               {[
                 { href: "/area/kasukabe/", label: "春日部市の鍵開け・鍵交換業者おすすめ4選" },
                 { href: "/area/saitama-omiya/", label: "さいたま市大宮区の鍵開け・鍵交換業者おすすめ4選" },
+                { href: "/area/saitama-midori/", label: "さいたま市緑区の鍵開け・鍵交換業者おすすめ3選" },
               ].map((l) => (
                 <li key={l.href}>
                   <Link
