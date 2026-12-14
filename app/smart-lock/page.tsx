@@ -7,6 +7,10 @@ export const metadata: Metadata = {
   alternates: { canonical: "https://kagi-trouble-navi.com/smart-lock/" },
 };
 
+// A8 s00000025186001 EPIC（原稿のまま。<a> の中身だけ変更。websiteId 031）
+const EPIC_AFF =
+  '<a href="https://px.a8.net/svt/ejp?a8mat=4BIH3G+D0KT0I+5EC4+5YJRM" rel="nofollow">EPIC のスマートロックを公式で見る</a> <img border="0" width="1" height="1" src="https://www17.a8.net/0.gif?a8mat=4BIH3G+D0KT0I+5EC4+5YJRM" alt="">';
+
 const merits = [
   {
     title: "オートロックで閉め忘れを防げる",
@@ -131,7 +135,7 @@ const articleLd = {
   author: { "@type": "Organization", name: "鍵トラブルナビ編集部" },
   publisher: { "@type": "Organization", name: "鍵トラブルナビ" },
   datePublished: "2026-08-09",
-  dateModified: "2026-08-09",
+  dateModified: "2026-12-14",
 };
 
 export default function SmartLockPage() {
@@ -156,7 +160,7 @@ export default function SmartLockPage() {
           <h1 className="text-2xl sm:text-3xl font-bold text-text-primary mb-4 leading-snug">
             スマートロックのメリット・デメリット｜締め出しリスクと賃貸での注意点
           </h1>
-          <p className="text-sm text-text-muted mb-6">最終更新日：2026年8月9日</p>
+          <p className="text-sm text-text-muted mb-6">最終更新日：2026年12月14日</p>
 
           {/* AEO 即答 */}
           <div className="bg-primary/5 border border-primary/20 rounded-2xl p-5 sm:p-6 mb-10">
@@ -239,6 +243,31 @@ export default function SmartLockPage() {
           <p className="text-sm text-text-secondary leading-relaxed mb-10">
             また、賃貸の鍵まわりには「無断で鍵を交換してはいけない」という大原則があります。スマートロック導入をきっかけに鍵の交換も検討する場合は、費用負担のルールとあわせて<a href="/chintai-kagi-koukan-hiyou/" className="text-primary underline">賃貸の鍵交換費用は誰が負担？</a>を確認してください。
           </p>
+
+          {/* 2026-12-14 A8 s00000025186001 EPIC（株式会社エナスピレーション）。公式で確かめた事実のみ（epic-lock.com・epic-store.jp・2026-12-14 確認） */}
+          <h2 id="epic" className="text-xl font-bold text-text-primary mb-4 scroll-mt-20">製品の例：EPIC（エナスピレーション）の顔認証スマートロック</h2>
+          <p className="text-xs font-bold text-text-muted mb-3">【PR】この節は EPIC の広告リンクを含みます。</p>
+          <p className="text-sm text-text-secondary leading-relaxed mb-4">
+            EPIC は、株式会社エナスピレーション（東京都千代田区）が展開するスマートロックのブランドです。顔認証のモデルとして、開き戸用の FACEY 25D ver.2 と引き戸用の FACEY 25H ver.2 が公式サイトに載っています。顔認証・指紋・暗証番号で解錠でき、リモコンやスマートフォンアプリでの操作には別売のモジュールが必要です。
+          </p>
+          <div className="overflow-x-auto mb-4">
+            <table className="w-full text-sm border border-black/10">
+              <tbody>
+                <tr className="border-b border-black/10"><th className="bg-surface-alt text-left whitespace-nowrap px-3 py-2">価格（税込）</th><td className="px-3 py-2 text-text-secondary">FACEY 25D ver.2（開き戸用）96,690円／FACEY 25H ver.2（引き戸用）102,190円。2026年12月14日の公式ストアの表示はどちらも在庫切れ</td></tr>
+                <tr className="border-b border-black/10"><th className="bg-surface-alt text-left whitespace-nowrap px-3 py-2">解錠方法</th><td className="px-3 py-2 text-text-secondary">顔認証・指紋・暗証番号（4〜12桁）。リモコン・アプリは別売のモジュールが必要</td></tr>
+                <tr className="border-b border-black/10"><th className="bg-surface-alt text-left whitespace-nowrap px-3 py-2">対応するドア</th><td className="px-3 py-2 text-text-secondary">ドアの厚さ30〜45mm（別売のネジで45〜65mm）・バックセット41〜46mm</td></tr>
+                <tr className="border-b border-black/10"><th className="bg-surface-alt text-left whitespace-nowrap px-3 py-2">電源</th><td className="px-3 py-2 text-text-secondary">単3アルカリ乾電池8本（1日10回の使用で約11か月）。電池が切れたときは USB-C（5V）で非常給電</td></tr>
+                <tr><th className="bg-surface-alt text-left whitespace-nowrap px-3 py-2">保証・設置</th><td className="px-3 py-2 text-text-secondary">保証は購入日から1年。設置工事はオプション（公式ストアの表示は +35,000円・事前の設置判断が必要）</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p className="text-sm text-text-secondary leading-relaxed mb-4">
+            賃貸での使い方について、EPIC 公式のコラムは、既存の鍵穴を残してサムターン部分に装置をかぶせ、ネジか接着で固定する「ネジ固定かつ原状回復に対応した設計」の製品として Flassa 1J ver.2 と ZEUS 11J ver.2 を挙げています。同じコラムは、ネジ穴などの跡が残る可能性はゼロではないとし、管理会社への事前確認は原則として必要としています。製品ページには、国土交通大臣認定の防火戸に取り付けると防火戸ではなくなるという注意も書かれています。
+          </p>
+          <p className="text-xs text-text-muted leading-relaxed mb-4">
+            出典：EPIC 公式サイト 製品ページ（<a href="https://epic-lock.com/products/facey-25d/" target="_blank" rel="noopener nofollow" className="underline">FACEY 25D</a>・<a href="https://epic-lock.com/products/facey-25h/" target="_blank" rel="noopener nofollow" className="underline">FACEY 25H</a>）、<a href="https://epic-lock.com/company/" target="_blank" rel="noopener nofollow" className="underline">会社概要</a>、<a href="https://epic-lock.com/column/rental/smart-lock-rental-restore/" target="_blank" rel="noopener nofollow" className="underline">賃貸のコラム</a>、<a href="https://www.epic-store.jp/view/item/000000000184" target="_blank" rel="noopener nofollow" className="underline">公式ストア</a>（2026年12月14日確認）
+          </p>
+          <p className="text-sm font-bold mb-10">【PR】<span className="underline text-primary" dangerouslySetInnerHTML={{ __html: EPIC_AFF }} /></p>
 
           {/* 業者判断 */}
           <h2 className="text-xl font-bold text-text-primary mb-4">業者に相談すべきケースと選び方</h2>
