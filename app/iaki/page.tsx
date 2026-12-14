@@ -154,6 +154,7 @@ export default function Page() {
       faqTitle="居空きについてのよくある質問"
       faqs={faqs}
       related={[
+        { href: "/goutou-taisaku-ie/", label: "家の強盗対策", desc: "在宅中も鍵をかける・下見と電話への対応" },
         { href: "/akisu-jikantai/", label: "空き巣が多い時間帯", desc: "手口別・曜日別の件数" },
         { href: "/kagi-shimewasure-taisaku/", label: "鍵の閉じ忘れ対策", desc: "施錠の確認と習慣" },
         { href: "/hojo-jou/", label: "補助錠の選び方", desc: "玄関の錠を2つにする" },

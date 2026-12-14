@@ -700,6 +700,7 @@ export default function AreaPageTakasaki() {
                 { href: "/area/niigata/", label: "新潟の鍵開け・鍵交換業者おすすめ4選" },
                 { href: "/area/tokyo/", label: "東京の鍵開け・鍵交換業者おすすめ4選" },
                 { href: "/area/kumagaya/", label: "熊谷市の鍵開け・鍵交換業者おすすめ4選" },
+                { href: "/area/numata/", label: "沼田市の鍵開け・鍵交換業者おすすめ2選" },
               ].map((l) => (
                 <li key={l.href}>
                   <Link

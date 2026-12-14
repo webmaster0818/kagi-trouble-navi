@@ -237,6 +237,7 @@ export default function AreaGunmaPage() {
         { href: "/area/maebashi/", label: "前橋の鍵開け・鍵交換業者おすすめ4選" },
         { href: "/area/takasaki/", label: "高崎市の鍵開け・鍵交換業者おすすめ4選" },
         { href: "/area/kumagaya/", label: "熊谷市の鍵開け・鍵交換業者おすすめ4選" },
+        { href: "/area/numata/", label: "沼田市の鍵開け・鍵交換業者おすすめ2選" },
       ]}
       related={[
         { href: "/akisu-shinnyu-teguchi/", label: "空き巣の侵入手口と対策" },

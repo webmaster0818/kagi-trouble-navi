@@ -783,6 +783,7 @@ export default function AreaNaganoPage() {
             <ul className="grid gap-3 md:grid-cols-3">
               {[
                 { href: "/area/ueda/", label: "上田市の鍵開け・鍵交換業者おすすめ3選" },
+                { href: "/area/nakano-shi/", label: "中野市（長野県）の鍵開け・鍵交換業者おすすめ3選" },
                 { href: "/area/joetsu/", label: "上越市の鍵開け・鍵交換業者おすすめ4選" },
                 { href: "/area/tokyo/", label: "東京の鍵開け・鍵交換業者おすすめ4選" },
                 { href: "/area/osaka/", label: "大阪の鍵開け・鍵交換業者おすすめ5選" },

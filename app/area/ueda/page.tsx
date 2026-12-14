@@ -210,6 +210,7 @@ export default function AreaUedaPage() {
         { href: "/area/nagano/", label: "長野の鍵開け・鍵交換業者おすすめ4選" },
         { href: "/area/matsumoto/", label: "松本市の鍵開け・鍵交換業者おすすめ4選" },
         { href: "/area/takasaki/", label: "高崎市の鍵開け・鍵交換業者おすすめ4選" },
+        { href: "/area/nakano-shi/", label: "中野市（長野県）の鍵開け・鍵交換業者おすすめ3選" },
       ]}
       related={[
         { href: "/kagiana-touketsu/", label: "鍵穴が凍ったときの対処" },

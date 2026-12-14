@@ -136,6 +136,7 @@ export default function Page() {
       related={[
         { href: "/akisu-marking/", label: "空き巣のマーキング", desc: "印の例と、見つけたときの順番" },
         { href: "/akisu-jikantai/", label: "空き巣が多い時間帯", desc: "時間帯・曜日別の件数" },
+        { href: "/ryokou-bouhan/", label: "旅行中の家の防犯対策", desc: "郵便の不在届・新聞の休止" },
         { href: "/doorknob-gachagacha/", label: "ドアノブをガチャガチャされたとき", desc: "110番と#9110の使い分け" },
         { href: "/akisu-shinnyu-teguchi/", label: "空き巣の侵入手口と対策", desc: "無締り・ガラス破りなどの手口別" },
       ]}

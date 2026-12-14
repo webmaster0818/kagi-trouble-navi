@@ -101,6 +101,9 @@ const relatedLinks = [
   { href: "/akisu-jikantai/", label: "空き巣が多い時間帯", desc: "時間帯・曜日別の件数" },
   { href: "/iaki/", label: "居空きとは", desc: "在宅中に入られる手口との違い" },
   { href: "/doorknob-gachagacha/", label: "ドアノブをガチャガチャされたとき", desc: "110番と#9110の使い分け" },
+  { href: "/akisu-hairaretara/", label: "空き巣に入られたら最初にすること", desc: "片付けずに110番・カードの停止・修理の順番" },
+  { href: "/goutou-taisaku-ie/", label: "家の強盗対策", desc: "在宅中の施錠と下見・電話への対応" },
+  { href: "/ryokou-bouhan/", label: "旅行中の家の防犯対策", desc: "郵便の不在届・新聞の休止・合鍵" },
   { href: "/dimple-key/", label: "ディンプルキーとは？防犯性の仕組み", desc: "ピッキングに強い鍵の構造を解説" },
 ];
 
