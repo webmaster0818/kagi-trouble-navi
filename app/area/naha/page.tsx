@@ -696,6 +696,7 @@ export default function AreaNahaPage() {
                 { href: "/area/okinawa-shi/", label: "沖縄市の鍵開け・鍵交換業者おすすめ2選" },
                 { href: "/area/urasoe/", label: "浦添市の鍵開け・鍵交換業者おすすめ2選" },
                 { href: "/area/itoman/", label: "糸満市の鍵開け・鍵交換業者おすすめ2選" },
+                { href: "/area/ishigaki/", label: "石垣市の鍵開け・鍵交換業者おすすめ2選" },
                 { href: "/area/sapporo/", label: "札幌の鍵開け・鍵交換業者おすすめ4選" },
                 { href: "/area/kyoto/", label: "京都の鍵開け・鍵交換業者おすすめ5選" },
                 { href: "/area/kobe/", label: "神戸の鍵開け・鍵交換業者おすすめ5選" },

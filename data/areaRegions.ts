@@ -43,7 +43,7 @@ export const regions: Region[] = [
       { name: "群馬県", areas: [a("maebashi", "前橋市"), a("takasaki", "高崎市"), a("isesaki", "伊勢崎市"), a("kiryu", "桐生市"), a("fujioka", "藤岡市"), a("numata", "沼田市"), a("gunma", "群馬県全域")] },
       { name: "埼玉県", areas: [a("saitama", "さいたま市"), a("saitama-omiya", "さいたま市大宮区"), a("saitama-midori", "さいたま市緑区"), a("kawaguchi", "川口市"), a("kawagoe", "川越市"), a("tokorozawa", "所沢市"), a("koshigaya", "越谷市"), a("soka", "草加市"), a("kasukabe", "春日部市"), a("ageo", "上尾市"), a("kumagaya", "熊谷市"), a("sayama", "狭山市"), a("iruma", "入間市"), a("kitamoto", "北本市"), a("fukaya", "深谷市"), a("misato", "三郷市"), a("kuki", "久喜市"), a("kazo", "加須市"), a("toda", "戸田市"), a("niiza", "新座市"), a("asaka", "朝霞市"), a("honjo", "本庄市"), a("fujimino", "ふじみ野市"), a("yashio", "八潮市"), a("sakado", "坂戸市"), a("satte", "幸手市"), a("shiki", "志木市"), a("higashimatsuyama", "東松山市"), a("warabi", "蕨市"), a("gyoda", "行田市"), a("hanno", "飯能市"), a("konosu", "鴻巣市")] },
       { name: "千葉県", areas: [a("chiba", "千葉市"), a("funabashi", "船橋市"), a("ichikawa", "市川市"), a("matsudo", "松戸市"), a("kashiwa", "柏市"), a("ichihara", "市原市"), a("nagareyama", "流山市"), a("urayasu", "浦安市"), a("noda", "野田市"), a("sakura", "佐倉市"), a("yachiyo", "八千代市"), a("inzai", "印西市"), a("abiko", "我孫子市"), a("narashino", "習志野市")] },
-      { name: "神奈川県", areas: [a("yokohama", "横浜市"), a("yokohama-kohoku", "横浜市港北区"), a("yokohama-tsurumi", "横浜市鶴見区"), a("yokohama-totsuka", "横浜市戸塚区"), a("yokohama-aoba", "横浜市青葉区"), a("yokohama-naka", "横浜市中区"), a("kawasaki", "川崎市"), a("kawasaki-kawasaki", "川崎市川崎区"), a("kawasaki-nakahara", "川崎市中原区"), a("sagamihara", "相模原市"), a("yokosuka", "横須賀市"), a("fujisawa", "藤沢市"), a("hiratsuka", "平塚市"), a("chigasaki", "茅ヶ崎市"), a("yamato", "大和市"), a("atsugi", "厚木市"), a("odawara", "小田原市"), a("hadano", "秦野市"), a("zama", "座間市"), a("isehara", "伊勢原市"), a("kamakura", "鎌倉市")] },
+      { name: "神奈川県", areas: [a("yokohama", "横浜市"), a("yokohama-kohoku", "横浜市港北区"), a("yokohama-tsurumi", "横浜市鶴見区"), a("yokohama-totsuka", "横浜市戸塚区"), a("yokohama-aoba", "横浜市青葉区"), a("yokohama-naka", "横浜市中区"), a("yokohama-izumi", "横浜市泉区"), a("kawasaki", "川崎市"), a("kawasaki-kawasaki", "川崎市川崎区"), a("kawasaki-nakahara", "川崎市中原区"), a("sagamihara", "相模原市"), a("sagamihara-chuo", "相模原市中央区"), a("yokosuka", "横須賀市"), a("fujisawa", "藤沢市"), a("hiratsuka", "平塚市"), a("chigasaki", "茅ヶ崎市"), a("yamato", "大和市"), a("atsugi", "厚木市"), a("odawara", "小田原市"), a("hadano", "秦野市"), a("zama", "座間市"), a("isehara", "伊勢原市"), a("kamakura", "鎌倉市")] },
     ],
   },
   {
@@ -72,7 +72,7 @@ export const regions: Region[] = [
       { name: "滋賀県", areas: [a("otsu", "大津市"), a("kusatsu", "草津市"), a("higashiomi", "東近江市"), a("nagahama", "長浜市"), a("shiga", "滋賀県全域")] },
       { name: "京都府", areas: [a("kyoto", "京都市"), a("kyoto-nakagyo", "京都市中京区"), a("kyoto-fushimi", "京都市伏見区"), a("uji", "宇治市"), a("kyotanabe", "京田辺市"), a("yawata", "八幡市")] },
       { name: "大阪府", areas: [a("osaka", "大阪市"), a("osaka-kita", "大阪市北区"), a("osaka-chuo", "大阪市中央区"), a("osaka-yodogawa", "大阪市淀川区"), a("osaka-hirano", "大阪市平野区"), a("osaka-minato", "大阪市港区"), a("osaka-nishi", "大阪市西区"), a("sakai", "堺市"), a("higashiosaka", "東大阪市"), a("toyonaka", "豊中市"), a("suita", "吹田市"), a("takatsuki", "高槻市"), a("hirakata", "枚方市"), a("ibaraki", "茨木市"), a("neyagawa", "寝屋川市"), a("yao", "八尾市"), a("kishiwada", "岸和田市"), a("izumi", "和泉市"), a("daito", "大東市"), a("shijonawate", "四條畷市"), a("mino", "箕面市"), a("katano", "交野市"), a("osakasayama", "大阪狭山市"), a("moriguchi", "守口市"), a("settsu", "摂津市"), a("matsubara", "松原市"), a("kashiwara", "柏原市"), a("sennan", "泉南市"), a("habikino", "羽曳野市"), a("kadoma", "門真市")] },
-      { name: "兵庫県", areas: [a("kobe", "神戸市"), a("kobe-chuo", "神戸市中央区"), a("kobe-nada", "神戸市灘区"), a("himeji", "姫路市"), a("amagasaki", "尼崎市"), a("nishinomiya", "西宮市"), a("akashi", "明石市"), a("kakogawa", "加古川市"), a("takarazuka", "宝塚市"), a("itami", "伊丹市"), a("kawanishi", "川西市"), a("sanda", "三田市"), a("miki", "三木市"), a("kasai", "加西市"), a("toyooka", "豊岡市"), a("takasago", "高砂市")] },
+      { name: "兵庫県", areas: [a("kobe", "神戸市"), a("kobe-chuo", "神戸市中央区"), a("kobe-nada", "神戸市灘区"), a("kobe-kita", "神戸市北区"), a("himeji", "姫路市"), a("amagasaki", "尼崎市"), a("nishinomiya", "西宮市"), a("akashi", "明石市"), a("kakogawa", "加古川市"), a("takarazuka", "宝塚市"), a("itami", "伊丹市"), a("kawanishi", "川西市"), a("sanda", "三田市"), a("miki", "三木市"), a("kasai", "加西市"), a("toyooka", "豊岡市"), a("takasago", "高砂市")] },
       { name: "奈良県", areas: [a("nara", "奈良市"), a("ikoma", "生駒市"), a("yamatokoriyama", "大和郡山市"), a("kashihara", "橿原市")] },
       { name: "和歌山県", areas: [a("wakayama", "和歌山市")] },
     ],
@@ -99,14 +99,14 @@ export const regions: Region[] = [
   {
     name: "九州・沖縄",
     prefectures: [
-      { name: "福岡県", areas: [a("fukuoka", "福岡市"), a("fukuoka-chuo", "福岡市中央区"), a("fukuoka-hakata", "福岡市博多区"), a("fukuoka-nishi", "福岡市西区"), a("kitakyushu", "北九州市"), a("kurume", "久留米市")] },
+      { name: "福岡県", areas: [a("fukuoka", "福岡市"), a("fukuoka-chuo", "福岡市中央区"), a("fukuoka-hakata", "福岡市博多区"), a("fukuoka-nishi", "福岡市西区"), a("fukuoka-minami", "福岡市南区"), a("kitakyushu", "北九州市"), a("kurume", "久留米市")] },
       { name: "佐賀県", areas: [a("saga", "佐賀市")] },
       { name: "長崎県", areas: [a("nagasaki", "長崎市"), a("sasebo", "佐世保市")] },
       { name: "熊本県", areas: [a("kumamoto", "熊本市")] },
       { name: "大分県", areas: [a("oita", "大分市")] },
       { name: "宮崎県", areas: [a("miyazaki", "宮崎市")] },
       { name: "鹿児島県", areas: [a("kagoshima", "鹿児島市")] },
-      { name: "沖縄県", areas: [a("naha", "那覇市"), a("okinawa-shi", "沖縄市"), a("urasoe", "浦添市"), a("itoman", "糸満市")] },
+      { name: "沖縄県", areas: [a("naha", "那覇市"), a("okinawa-shi", "沖縄市"), a("urasoe", "浦添市"), a("itoman", "糸満市"), a("ishigaki", "石垣市")] },
     ],
   },
 ];

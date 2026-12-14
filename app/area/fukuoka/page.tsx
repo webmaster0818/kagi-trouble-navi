@@ -682,6 +682,7 @@ export default function AreaFukuokaPage() {
                 { href: "/area/fukuoka-chuo/", label: "福岡市中央区の鍵開け・鍵交換業者おすすめ4選" },
                 { href: "/area/fukuoka-hakata/", label: "福岡市博多区の鍵開け・鍵交換業者おすすめ4選" },
                 { href: "/area/fukuoka-nishi/", label: "福岡市西区の鍵開け・鍵交換業者おすすめ4選" },
+                { href: "/area/fukuoka-minami/", label: "福岡市南区の鍵開け・鍵交換業者おすすめ3選" },
               ].map((l) => (
                 <li key={l.href}>
                   <Link
