@@ -124,6 +124,7 @@ export default function Page() {
         { href: "/joumae-type-zukan/", label: "錠前タイプ図鑑", desc: "フロント刻印と錠の系統の見分け方" },
         { href: "/disc-cylinder/", label: "ディスクシリンダーとは", desc: "旧型シリンダーと交換の考え方" },
         { href: "/tumbler-jou/", label: "タンブラー錠とは", desc: "ピン・ディスク・回転式の違い" },
+        { href: "/thumb-turn/", label: "サムターンとは", desc: "室内側のつまみの種類と性能表示" },
         { href: "/cp-nintei-jou/", label: "CP認定錠", desc: "防犯性能の高い建物部品の目印" },
         { href: "/lixil-kagi-koukan/", label: "LIXIL（トステム）の鍵交換", desc: "鍵をなくしたときのシリンダー交換" },
       ]}

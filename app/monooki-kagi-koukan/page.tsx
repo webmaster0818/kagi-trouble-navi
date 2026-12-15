@@ -150,6 +150,7 @@ export default function Page() {
         { href: "/kagi-ore/", label: "鍵が折れたときの対処", desc: "鍵穴に残ったときにしないこと" },
         { href: "/kagiana-abura/", label: "鍵穴に油を差してしまったとき", desc: "専用潤滑剤とメーカーの案内" },
         { href: "/key-number-aikagi/", label: "鍵番号と合鍵の注文", desc: "刻印の見方とメーカーへの注文" },
+        { href: "/nankinjou/", label: "南京錠の種類と選び方", desc: "屋外で使うときの材質と鍵番号" },
         { href: "/kagi-funshitsu/", label: "鍵をなくしたときの対処", desc: "住まいの鍵の紛失で最初にすること" },
       ]}
     />

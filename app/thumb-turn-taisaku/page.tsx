@@ -245,6 +245,7 @@ export default function ThumbTurnTaisakuPage() {
               { href: "/hojo-jou/", label: "補助錠の選び方（ワンドア・ツーロック）" },
               { href: "/door-scope-bouhan/", label: "ドアスコープの防犯対策" },
               { href: "/cp-nintei-jou/", label: "CP認定錠とは（防犯性能の判断基準）" },
+              { href: "/thumb-turn/", label: "サムターンとは（種類と防犯性能の表示）" },
               { href: "/kagi-koukan-timing/", label: "鍵交換のタイミングと判断基準" },
               { href: "/ryokin/", label: "鍵トラブルの料金相場" },
             ].map((l, i) => (
