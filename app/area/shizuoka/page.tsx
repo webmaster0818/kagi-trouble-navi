@@ -739,6 +739,7 @@ export default function AreaShizuokaPage() {
                 { href: "/area/kochi/", label: "高知の鍵開け・鍵交換業者おすすめ4選" },
                 { href: "/area/saga/", label: "佐賀の鍵開け・鍵交換業者おすすめ4選" },
                 { href: "/area/fujinomiya/", label: "富士宮市の鍵開け・鍵交換業者おすすめ4選" },
+                { href: "/area/fukuroi/", label: "袋井市の鍵開け・鍵交換業者おすすめ3選" },
               ].map((l) => (
                 <li key={l.href}>
                   <Link

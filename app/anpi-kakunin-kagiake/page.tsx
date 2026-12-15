@@ -160,6 +160,7 @@ export default function Page() {
       faqs={faqs}
       related={[
         { href: "/haikai-boushi-kagi/", label: "徘徊（ひとり歩き）防止の鍵", desc: "玄関の補助錠で考えたいこと" },
+        { href: "/koureisha-hitorigurashi-bouhan/", label: "高齢者の一人暮らしの防犯対策", desc: "在宅中の施錠と訪問者への対応" },
         { href: "/key-box-kanri/", label: "キーボックスでの鍵管理", desc: "介護・民泊で使うときの注意" },
         { href: "/kagiya-erabikata/", label: "鍵屋・鍵業者の選び方", desc: "依頼前に確認すること" },
         { href: "/ryokin-index/", label: "鍵業者の公式料金一覧", desc: "確認日つきの公式料金" },

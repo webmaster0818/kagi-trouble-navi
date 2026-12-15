@@ -134,6 +134,7 @@ export default function Page() {
       related={[
         { href: "/bouhan-hojo-tokyo/", label: "東京都内の防犯対策の補助金", desc: "区市町村の助成制度" },
         { href: "/iaki/", label: "居空きとは", desc: "在宅中に入られる窃盗" },
+        { href: "/koureisha-hitorigurashi-bouhan/", label: "高齢者の一人暮らしの防犯対策", desc: "訪問者と電話への対応" },
         { href: "/kodate-bouhan/", label: "戸建ての防犯対策", desc: "一戸建てで見直す箇所" },
         { href: "/mansion-bouhan/", label: "マンションの防犯対策", desc: "共同住宅で見直す箇所" },
       ]}

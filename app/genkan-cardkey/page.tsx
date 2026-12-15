@@ -161,6 +161,7 @@ export default function Page() {
       faqTitle="玄関のカードキーのよくある質問"
       faqs={faqs}
       related={[
+        { href: "/cardkey-hannou-shinai/", label: "カードキーが反応しない原因", desc: "ランプと音での見分け方" },
         { href: "/denshijou-denchigire/", label: "電子錠の電池切れ対処法", desc: "非常給電と機械キーの併用" },
         { href: "/smart-lock/", label: "スマートロックのメリット・デメリット", desc: "後付け型との違いと締め出しリスク" },
         { href: "/kagi-shurui-zukan/", label: "鍵の種類図鑑", desc: "カードキー・電子錠などの見分け方" },

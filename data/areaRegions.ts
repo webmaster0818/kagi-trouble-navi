@@ -61,7 +61,7 @@ export const regions: Region[] = [
     name: "東海",
     prefectures: [
       { name: "岐阜県", areas: [a("gifu", "岐阜市"), a("ogaki", "大垣市")] },
-      { name: "静岡県", areas: [a("shizuoka", "静岡市"), a("hamamatsu", "浜松市"), a("numazu", "沼津市"), a("fuji", "富士市"), a("fujinomiya", "富士宮市")] },
+      { name: "静岡県", areas: [a("shizuoka", "静岡市"), a("hamamatsu", "浜松市"), a("numazu", "沼津市"), a("fuji", "富士市"), a("fujinomiya", "富士宮市"), a("fukuroi", "袋井市")] },
       { name: "愛知県", areas: [a("nagoya", "名古屋市"), a("nagoya-naka", "名古屋市中区"), a("nagoya-chikusa", "名古屋市千種区"), a("nagoya-meito", "名古屋市名東区"), a("toyohashi", "豊橋市"), a("okazaki", "岡崎市"), a("ichinomiya", "一宮市"), a("kasugai", "春日井市"), a("toyota", "豊田市"), a("anjo", "安城市"), a("kariya", "刈谷市"), a("toyokawa", "豊川市"), a("tokai", "東海市")] },
       { name: "三重県", areas: [a("tsu", "津市"), a("yokkaichi", "四日市市"), a("suzuka", "鈴鹿市"), a("mie", "三重県全域")] },
     ],

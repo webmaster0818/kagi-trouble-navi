@@ -89,6 +89,7 @@ const relatedLinks = [
   { href: "/smart-key-denchi/", label: "車のスマートキー電池切れ対処", desc: "車の電子キーが反応しないときの知識" },
   { href: "/kagi-shurui-zukan/", label: "鍵の種類図鑑", desc: "電子錠・テンキー錠の分類を整理" },
   { href: "/genkan-cardkey/", label: "玄関のカードキー（電気錠）の注意", desc: "なくしたときの無効化と停電時の動作" },
+  { href: "/cardkey-hannou-shinai/", label: "カードキーが反応しない原因", desc: "財布・電池・未登録の見分け方" },
 ];
 
 const faqLd = {
