@@ -90,6 +90,8 @@ const relatedLinks = [
   { href: "/samuratchi-koukan/", label: "サムラッチ錠の交換", desc: "取替錠の扉厚と対応品番" },
   { href: "/hikido-kagi/", label: "引き戸（玄関）の鍵交換・後付け", desc: "引き戸専用の錠の基礎知識" },
   { href: "/guremon-jou/", label: "グレモン錠（グレモンハンドル）とは", desc: "多点締めの錠と窓のハンドル交換部品" },
+  { href: "/entou-jou/", label: "円筒錠（モノロック）とは", desc: "インテグラル錠・チューブラ錠との見分け方" },
+  { href: "/honjimari-jou/", label: "本締錠とは", desc: "かんぬきだけを備えた錠と補助錠としての使い方" },
 ];
 
 const faqLd = {

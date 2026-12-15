@@ -141,6 +141,7 @@ export default function Page() {
         { href: "/katteguchi-mado-bouhan/", label: "勝手口・窓の鍵の防犯対策", desc: "クレセント錠と補助錠" },
         { href: "/mansion-bouhan/", label: "マンションの防犯対策", desc: "玄関と合鍵の管理" },
         { href: "/akisu-shitami/", label: "空き巣の下見で見られるところ", desc: "留守と入りやすさの確認表" },
+        { href: "/shutter-bouhan/", label: "シャッターの防犯対策", desc: "錠の数・中柱・電動スイッチの確認点" },
       ]}
     />
   );

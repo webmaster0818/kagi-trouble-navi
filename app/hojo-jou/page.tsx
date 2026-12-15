@@ -252,6 +252,7 @@ export default function HojoJouPage() {
               { href: "/ryokin/", label: "鍵トラブルの料金相場" },
               { href: "/door-guard-shimedashi/", label: "ドアガードがかかって家に入れないとき" },
               { href: "/ikkodate-kagi-koukan/", label: "一戸建ての鍵交換で確認すること" },
+              { href: "/honjimari-jou/", label: "本締錠とは（面付型と彫込型の違い）" },
               { href: "/crescent-koukan/", label: "クレセント錠の交換部品の選び方" },
               { href: "/haikai-boushi-kagi/", label: "徘徊（ひとり歩き）防止の鍵で考えたいこと" },
             ].map((l, i) => (

@@ -90,6 +90,7 @@ const relatedLinks = [
   { href: "/samuratchi-koukan/", label: "サムラッチ錠の交換", desc: "取替錠の扉厚と対応品番" },
   { href: "/kagi-koukan-timing/", label: "鍵交換のタイミングと目安", desc: "交換を検討すべきサインと考え方" },
   { href: "/doorknob-yurumi/", label: "ドアノブ・レバーハンドルの緩みの直し方", desc: "締め直すネジの場所と締め付けの強さ" },
+  { href: "/entou-jou/", label: "円筒錠（モノロック）とは", desc: "ノブに鍵穴がある錠の特徴" },
 ];
 
 const faqLd = {

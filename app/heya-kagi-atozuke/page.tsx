@@ -168,6 +168,7 @@ export default function Page() {
       faqs={faqs}
       related={[
         { href: "/shitsunai-toilet-kagi/", label: "室内ドア・トイレの鍵が開かないとき", desc: "非常解錠装置の使い方" },
+        { href: "/kuujou/", label: "空錠とは", desc: "鍵の付かないドアの錠と、鍵付きに替えられる条件" },
         { href: "/genkan-kagi-atozuke/", label: "玄関ドアの鍵の後付け方法", desc: "補助錠・スマートロックの比較" },
         { href: "/doorknob-koukan/", label: "ドアノブ・ラッチの故障と交換", desc: "採寸と製品選びの基本" },
         { href: "/kodomo-pet-kagi-taisaku/", label: "子ども・ペットの鍵トラブル対策", desc: "閉じ込め予防" },

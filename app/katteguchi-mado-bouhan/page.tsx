@@ -91,6 +91,7 @@ const relatedLinks = [
   { href: "/ikkodate-kagi-koukan/", label: "一戸建ての鍵交換で確認すること", desc: "複数の出入口と同じ鍵での統一" },
   { href: "/kodate-bouhan/", label: "戸建ての防犯対策", desc: "侵入口別の無締り・ガラス破りの割合" },
   { href: "/guremon-jou/", label: "グレモン錠（グレモンハンドル）とは", desc: "すべり出し窓のハンドルと交換部品" },
+  { href: "/shutter-bouhan/", label: "シャッターの防犯対策", desc: "錠の数・中柱・電動スイッチの確認点" },
 ];
 
 const faqLd = {
