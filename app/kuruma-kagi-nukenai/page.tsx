@@ -133,6 +133,7 @@ export default function Page() {
       faqs={faqs}
       related={[
         { href: "/kagi-nukenai/", label: "鍵が抜けない・刺さらないときの対処法", desc: "家の鍵の場合" },
+        { href: "/handle-lock/", label: "ハンドルロックの解除方法", desc: "鍵が回らないときのメーカー別の手順" },
         { href: "/kuruma-kagi-shurui/", label: "車の鍵の種類", desc: "スマートキーとメカニカルキー" },
         { href: "/kuruma-kagi-akanai/", label: "車の鍵（ドア）が開かないとき", desc: "原因の切り分け" },
         { href: "/kagi-magatta/", label: "鍵が曲がった・変形したとき", desc: "曲げ戻さない理由" },
