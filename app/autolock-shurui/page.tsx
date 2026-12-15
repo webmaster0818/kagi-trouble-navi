@@ -162,6 +162,7 @@ export default function Page() {
       related={[
         { href: "/autolock-shimedashi-yobou/", label: "オートロックマンションの締め出し予防策", desc: "共用玄関のオートロック" },
         { href: "/denkijou-shikumi/", label: "電気錠の仕組み", desc: "停電したときの動き方" },
+        { href: "/tomozure/", label: "共連れとは", desc: "オートロックで後ろから入られる侵入の防ぎ方" },
         { href: "/genkan-cardkey/", label: "玄関のカードキー（電気錠）をなくしたとき", desc: "メーカー別の対応" },
         { href: "/smart-lock/", label: "スマートロックのメリット・デメリット", desc: "後付けのオートロック" },
         { href: "/denshijou-denchigire/", label: "電子錠の電池切れ対処法", desc: "非常給電と機械キー" },

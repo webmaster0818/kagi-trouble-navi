@@ -158,6 +158,7 @@ export default function Page() {
       related={[
         { href: "/chintai-bouhan/", label: "賃貸でもできる防犯強化", desc: "原状回復できる範囲の対策" },
         { href: "/autolock-shurui/", label: "オートロックの種類", desc: "共用玄関と玄関ドアの自動施錠" },
+        { href: "/tomozure/", label: "共連れとは", desc: "オートロックで後ろから入られる侵入の防ぎ方" },
         { href: "/bunjo-mansion-kagi-koukan/", label: "分譲マンションの鍵交換", desc: "管理規約での錠の扱い" },
         { href: "/kodate-bouhan/", label: "戸建ての防犯対策", desc: "窓と玄関の侵入口別データ" },
       ]}

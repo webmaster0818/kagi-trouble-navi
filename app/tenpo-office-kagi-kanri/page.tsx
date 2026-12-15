@@ -89,6 +89,7 @@ const relatedLinks = [
   { href: "/smart-lock/", label: "スマートロックの基礎知識", desc: "後付けによる電子錠化の選択肢" },
   { href: "/kagi-koukan-timing/", label: "鍵交換のタイミングと目安", desc: "交換を検討すべきサインと考え方" },
   { href: "/master-key-shikumi/", label: "マスターキーの仕組み", desc: "メーカーの定義と複製に念書が要る理由" },
+  { href: "/hijouguchi-kagi/", label: "非常口の鍵", desc: "屋内から鍵なしで開けられる条件" },
   { href: "/shutter-kagi-koukan/", label: "シャッターの鍵交換", desc: "鍵をなくしたときのメーカー窓口" },
 ];
 
