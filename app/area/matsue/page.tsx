@@ -1,3 +1,5 @@
+import AreaLocalFacts from "@/components/AreaLocalFacts";
+import facts from "@/data/areaFacts/matsue.json";
 import AgentIntro from "@/components/AgentIntro";
 import Link from "next/link";
 import Image from "next/image";
@@ -6,8 +8,8 @@ import { AffBanner, AffText, hasAff } from "@/components/AffLink";
 
 const SITE = "https://kagi-trouble-navi.com";
 const PATH = "/area/matsue/";
-const UPDATED = "2026年11月4日";
-const UPDATED_ISO = "2026-11-04";
+const UPDATED = "2026年12月16日";
+const UPDATED_ISO = "2026-12-16";
 
 export const metadata: Metadata = {
   title: {
@@ -332,9 +334,10 @@ export default function AreaMatsuePage() {
     { href: "#meikaku", label: "4｜料金を事前に確認したい場合" },
     { href: "#jisha", label: "5｜自社スタッフによる対応を希望する場合" },
     { href: "#matsue-tips", label: "6｜松江で鍵業者に依頼する前の確認事項（湿気による鍵・建具の渋りと日常の手入れ）" },
-    { href: "#erabikata", label: "7｜鍵業者の選び方" },
-    { href: "#faq", label: "8｜松江の鍵業者でよくある質問" },
-    { href: "#matome", label: "9｜まとめ" },
+    { href: "#chiiki", label: `7｜${facts.title}` },
+    { href: "#erabikata", label: "8｜鍵業者の選び方" },
+    { href: "#faq", label: "9｜松江の鍵業者でよくある質問" },
+    { href: "#matome", label: "10｜まとめ" },
   ];
 
   return (
@@ -597,8 +600,13 @@ export default function AreaMatsuePage() {
             正しい手入れをしても渋りが戻ってくる場合は、部品の摩耗が進んでいる兆候である可能性があります。<Hl>一般に錠前の耐用年数は10年程度が目安</Hl>とされ、症状が繰り返す古いシリンダーは、修理よりも交換のほうが結果的に安上がりなことがあります。寿命の見極めは<Link href="/kagi-jumyou/" className="text-primary underline">鍵の寿命の解説記事</Link>を、交換を決めるときの考え方は<Link href="/kagi-koukan-timing/" className="text-primary underline">鍵交換のタイミング</Link>をご覧ください。
           </p>
 
-          {/* 7｜選び方 */}
-          <H2 id="erabikata" num="7">松江の鍵業者の選び方</H2>
+          <H2 id="chiiki" num="7">{facts.title}</H2>
+
+          <AreaLocalFacts facts={facts} checked="2026年12月16日" />
+
+
+          {/* 8｜選び方 */}
+          <H2 id="erabikata" num="8">松江の鍵業者の選び方</H2>
           <p className="leading-loose mb-6">
             鍵業者を選ぶ際は、次の4つの手順で確認することをおすすめします。緊急時は即決しがちですが、依頼前に数分の確認を行うことで、多くのトラブルを防ぐことができます。
           </p>
@@ -615,8 +623,8 @@ export default function AreaMatsuePage() {
             電話で確認する質問（総額・断った場合の費用・運営会社・到着時刻）と、作業前・支払い時の確認事項は、地域を問わない<Link href="/kagiya-erabikata/" className="text-primary underline">鍵屋・鍵業者の選び方チェックリスト</Link>にまとめています（国民生活センターの出張解錠の相談事例にもとづく）。
           </p>
 
-          {/* 8｜FAQ */}
-          <H2 id="faq" num="8">松江の鍵業者でよくある質問</H2>
+          {/* 9｜FAQ */}
+          <H2 id="faq" num="9">松江の鍵業者でよくある質問</H2>
           <div className="space-y-4">
             {faqs.map((f) => (
               <div key={f.q} className="rounded-[2px] border border-border">
@@ -640,8 +648,8 @@ export default function AreaMatsuePage() {
             ))}
           </div>
 
-          {/* 9｜まとめ */}
-          <H2 id="matome" num="9">まとめ</H2>
+          {/* 10｜まとめ */}
+          <H2 id="matome" num="10">まとめ</H2>
           <p className="leading-loose mb-4">
             松江で鍵開け・鍵交換を依頼できる主要4社を、一次確認した料金・受付時間・運営会社の情報で比較しました。スピード重視ならカギ110番、深夜・早朝のトラブルならカギ110番・鍵のレスキュー、料金の明確さ重視なら鍵のレスキュー、というように、目的によって向いている業者は変わります。
           </p>

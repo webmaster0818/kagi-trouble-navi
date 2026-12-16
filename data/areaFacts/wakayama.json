@@ -1,0 +1,112 @@
+{
+ "slug": "wakayama",
+ "title": "和歌山市の侵入盗は11月末で113件：3署別の状況と届出先",
+ "blocks": [
+  {
+   "h3": "市の東部で侵入盗が増えている",
+   "paras": [
+    "和歌山県警の令和8年11月末の暫定値では、和歌山市内3署が認知した侵入盗は113件で、前年の同じ時期より13件多くなっています。署別に見ると、和歌山東警察署の管内が34件増え、西と北は減りました。",
+    "前の年の令和7年（確定値）は、3署の合計で109件、前年より35件の増加でした。いずれも署が認知した件数の合計で、市内で発生した件数とは少し異なります。"
+   ],
+   "table": {
+    "head": [
+     "警察署",
+     "侵入盗（令和8年11月末・暫定値）",
+     "前年同期との差"
+    ],
+    "rows": [
+     [
+      "和歌山東",
+      "70件",
+      "＋34件"
+     ],
+     [
+      "和歌山西",
+      "29件",
+      "－6件"
+     ],
+     [
+      "和歌山北",
+      "14件",
+      "－15件"
+     ]
+    ]
+   },
+   "sources": [
+    {
+     "label": "和歌山県警察「和歌山県の犯罪情勢（令和8年11月末 暫定値）」",
+     "url": "https://www.police.pref.wakayama.lg.jp/04_toukei/documents/r8/wakayamanohanzaijouseir8-11.pdf"
+    },
+    {
+     "label": "和歌山県警察「和歌山県の犯罪情勢（令和7年中 確定値）」",
+     "url": "https://www.police.pref.wakayama.lg.jp/04_toukei/documents/r7/wakayamanohanzaijouseir7-12.pdf"
+    }
+   ]
+  },
+  {
+   "h3": "川で分かれる3署の受け持ち",
+   "paras": [
+    "住まいの地域の警察署は、紀の川・鳴滝川・真田堀川を目安に分かれています。JR和歌山駅の周辺は和歌山東警察署、紀の川の北側で鳴滝川より西の地域は和歌山北警察署です。"
+   ],
+   "table": {
+    "head": [
+     "警察署",
+     "受け持ち",
+     "電話"
+    ],
+    "rows": [
+     [
+      "和歌山東（栗栖）",
+      "市の東部。鳴滝川から東側、真田堀川から東側",
+      "073-475-0110"
+     ],
+     [
+      "和歌山西（吹上）",
+      "市の南部と西部",
+      "073-424-0110"
+     ],
+     [
+      "和歌山北（松江北）",
+      "紀の川以北で、鳴滝川以西",
+      "073-453-0110"
+     ]
+    ]
+   },
+   "sources": [
+    {
+     "label": "和歌山県警察「和歌山東警察署」",
+     "url": "https://www.police.pref.wakayama.lg.jp/05_kenkei/policestation/kouban/wahigashi/index.html"
+    },
+    {
+     "label": "和歌山県警察「和歌山西警察署」",
+     "url": "https://www.police.pref.wakayama.lg.jp/05_kenkei/policestation/kouban/wanishi/index.html"
+    },
+    {
+     "label": "和歌山県警察「和歌山北警察署」",
+     "url": "https://www.police.pref.wakayama.lg.jp/05_kenkei/policestation/kouban/wakita/index.html"
+    }
+   ]
+  },
+  {
+   "h3": "鍵の遺失届は近くの交番かオンラインで",
+   "paras": [
+    "鍵をなくしたときの遺失届は、近くの警察署・交番・駐在所で出せます。令和6年11月25日からは、警察庁のサイトを使ったオンラインの届出もできるようになりました。",
+    "国道42号の拡幅工事のため、和歌浦交番は令和6年1月から施設の運用を止めています。和歌浦周辺で届け出るときは、隣接する秋葉交番（和歌浦東1丁目1番1号）へ向かってください。"
+   ],
+   "sources": [
+    {
+     "label": "和歌山県警察「よくある質問」",
+     "url": "https://www.police.pref.wakayama.lg.jp/05_kenkei/wakayamanokeisatsu/faq/index.html"
+    },
+    {
+     "label": "和歌山県警察ホームページ「遺失の届出のオンライン化について」",
+     "url": "https://www.police.pref.wakayama.lg.jp/"
+    },
+    {
+     "label": "和歌山県警察「和歌山西警察署」",
+     "url": "https://www.police.pref.wakayama.lg.jp/05_kenkei/policestation/kouban/wanishi/index.html"
+    }
+   ]
+  }
+ ]
+}

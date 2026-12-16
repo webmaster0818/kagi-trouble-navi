@@ -1,3 +1,5 @@
+import AreaLocalFacts from "@/components/AreaLocalFacts";
+import facts from "@/data/areaFacts/yamaguchi.json";
 import AgentIntro from "@/components/AgentIntro";
 import Link from "next/link";
 import Image from "next/image";
@@ -6,8 +8,8 @@ import { AffBanner, AffText, hasAff } from "@/components/AffLink";
 
 const SITE = "https://kagi-trouble-navi.com";
 const PATH = "/area/yamaguchi/";
-const UPDATED = "2026年11月21日";
-const UPDATED_ISO = "2026-11-21";
+const UPDATED = "2026年12月16日";
+const UPDATED_ISO = "2026-12-16";
 
 export const metadata: Metadata = {
   title: {
@@ -332,9 +334,10 @@ export default function AreaYamaguchiPage() {
     { href: "#meikaku", label: "4｜料金を事前に確認したい場合" },
     { href: "#jisha", label: "5｜自社スタッフによる対応を希望する場合" },
     { href: "#yamaguchi-tips", label: "6｜山口で鍵業者に依頼する前の確認事項（電子錠・スマートロックの電池切れ予防とスペア運用）" },
-    { href: "#erabikata", label: "7｜鍵業者の選び方" },
-    { href: "#faq", label: "8｜山口の鍵業者でよくある質問" },
-    { href: "#matome", label: "9｜まとめ" },
+    { href: "#chiiki", label: `7｜${facts.title}` },
+    { href: "#erabikata", label: "8｜鍵業者の選び方" },
+    { href: "#faq", label: "9｜山口の鍵業者でよくある質問" },
+    { href: "#matome", label: "10｜まとめ" },
   ];
 
   return (
@@ -418,7 +421,7 @@ export default function AreaYamaguchiPage() {
           {/* 導入文 */}
           <div className="mt-6 leading-loose text-foreground">
             <p className="mb-4">
-              鍵交換を考えている場合は、山口県警察の数字が判断の材料になります。山口県警察によると、山口県内の住宅を対象にした侵入盗の被害は令和4年中113件で、そのうち約7割は無施錠の状態で被害に遭っています。同じページでは、侵入盗の犯人の約7割は侵入に5分以上かかると諦めるといわれていることを挙げ、在宅時や短時間の外出でも常に施錠すること、一定の試験をクリアした防犯性の高い建物部品（CP部品）を設置することを対策として案内しています。鍵交換を業者に頼むときは、交換後の錠が<Link href="/cp-nintei-jou/" className="text-primary underline">CP部品</Link>かどうかを見積もりの段階で確認すると、県警の案内に沿った選び方になります。
+              鍵交換を考えている場合は、山口県警察の数字が判断の材料になります。山口県警察によると、山口県内の住宅を対象にした侵入盗の被害は令和4年中113件で、そのうち約7割は無施錠の状態で被害に遭っています。令和7年中は91件で、うち51件が無施錠でした。同じページでは、侵入盗の犯人の約7割は侵入に5分以上かかると諦めるといわれていることを挙げ、在宅時や短時間の外出でも常に施錠すること、一定の試験をクリアした防犯性の高い建物部品（CP部品）を設置することを対策として案内しています。鍵交換を業者に頼むときは、交換後の錠が<Link href="/cp-nintei-jou/" className="text-primary underline">CP部品</Link>かどうかを見積もりの段階で確認すると、県警の案内に沿った選び方になります。
             </p>
             <p className="mb-4 text-xs text-text-muted leading-relaxed">
               出典：
@@ -623,8 +626,13 @@ export default function AreaYamaguchiPage() {
             最後に、家族のスペア運用を一覧にしておくことをおすすめします。<Hl>誰が・何を（物理キー、カード、スマホアプリ）・何本持っているか</Hl>を書き出しておくと、紛失時にどこまで無効化・回収すべきかがすぐに分かります。カードやアプリの登録は、家族構成の変化（子どもの独立など）のたびに見直してください。物理キーの複製に関する基本は<Link href="/aikagi/" className="text-primary underline">合鍵の解説記事</Link>にまとめています。
           </p>
 
-          {/* 7｜選び方 */}
-          <H2 id="erabikata" num="7">山口の鍵業者の選び方</H2>
+          <H2 id="chiiki" num="7">{facts.title}</H2>
+
+          <AreaLocalFacts facts={facts} checked="2026年12月16日" />
+
+
+          {/* 8｜選び方 */}
+          <H2 id="erabikata" num="8">山口の鍵業者の選び方</H2>
           <p className="leading-loose mb-6">
             鍵業者を選ぶ際は、次の4つの手順で確認することをおすすめします。緊急時は即決しがちですが、依頼前に数分の確認を行うことで、多くのトラブルを防ぐことができます。
           </p>
@@ -641,8 +649,8 @@ export default function AreaYamaguchiPage() {
             電話で確認する質問（総額・断った場合の費用・運営会社・到着時刻）と、作業前・支払い時の確認事項は、地域を問わない<Link href="/kagiya-erabikata/" className="text-primary underline">鍵屋・鍵業者の選び方チェックリスト</Link>にまとめています（国民生活センターの出張解錠の相談事例にもとづく）。
           </p>
 
-          {/* 8｜FAQ */}
-          <H2 id="faq" num="8">山口の鍵業者でよくある質問</H2>
+          {/* 9｜FAQ */}
+          <H2 id="faq" num="9">山口の鍵業者でよくある質問</H2>
           <div className="space-y-4">
             {faqs.map((f) => (
               <div key={f.q} className="rounded-[2px] border border-border">
@@ -666,8 +674,8 @@ export default function AreaYamaguchiPage() {
             ))}
           </div>
 
-          {/* 9｜まとめ */}
-          <H2 id="matome" num="9">まとめ</H2>
+          {/* 10｜まとめ */}
+          <H2 id="matome" num="10">まとめ</H2>
           <p className="leading-loose mb-4">
             本記事では、山口で鍵開け・鍵交換を依頼できる主要4社を、一次確認した料金・受付時間・運営会社の情報で比較しました。駆けつけの速さを重視する場合はカギ110番、深夜・早朝のトラブルにはカギ110番・鍵のレスキュー、料金の明確さを重視する場合は鍵のレスキューというように、目的によって適した業者は異なります。
           </p>

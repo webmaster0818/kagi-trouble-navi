@@ -1,0 +1,79 @@
+{
+ "slug": "matsue",
+ "title": "松江市で鍵をなくしたとき：市営バスと警察への確認手順",
+ "blocks": [
+  {
+   "h3": "市営バス・レイクラインの車内なら、まず交通局へ",
+   "paras": [
+    "市営バスやレイクラインに鍵を忘れたかもしれないときは、松江市交通局（0852-60-1111）に電話します。鍵の特徴、乗ったバスの時刻・行き先・区間、座っていた位置、連絡先を伝えてください。バスの運行中は確認できず、時間がかかることがあります。",
+    "見つかった忘れ物の受け取りは、原則として平成町車庫（平成町1751-21）です。交通局は毎週月曜日に忘れ物を警察へ届け出るため、気づいたら早めに連絡しましょう。"
+   ],
+   "sources": [
+    {
+     "label": "松江市交通局「市営バスに忘れ物をされた方へ」",
+     "url": "https://matsue-bus.jp/forget"
+    }
+   ]
+  },
+  {
+   "h3": "街なかで落とした鍵は松江警察署か近くの交番へ",
+   "paras": [
+    "松江市は全域が松江警察署（袖師町5-10、0852-28-0110）の管轄です。遺失届は窓口、電話、オンラインのいずれでも出せます。",
+    "県警によると、自宅の中でなくした物は遺失届を受理できません。外で落とした可能性があるかを整理してから届け出てください。",
+    "見つかった鍵の受け取りは平日8時30分〜17時で、12月29日〜1月3日は休みです。本人確認書類を持参し、代理の人が行く場合は委任状も用意します。"
+   ],
+   "sources": [
+    {
+     "label": "島根県警察「松江警察署」",
+     "url": "https://www.pref.shimane.lg.jp/police/kakusho/matsue/"
+    },
+    {
+     "label": "島根県警察「落とし物のページ」",
+     "url": "https://www.pref.shimane.lg.jp/police/04_consultation_and_inquiry/lost_property/index.html"
+    },
+    {
+     "label": "島根県警察「落とし物Q&A」",
+     "url": "https://www.pref.shimane.lg.jp/police/04_consultation_and_inquiry/lost_property/otosimonoqa.html"
+    }
+   ]
+  },
+  {
+   "h3": "松江市の侵入盗は令和7年に37件",
+   "paras": [
+    "市内の侵入盗は、令和7年の確定値で37件でした。令和8年は1〜11月の暫定値で24件です。",
+    "市は「家の戸締りはしっかりと」と呼びかけています。戸締まりや防犯の相談は、交番・駐在所か、松江警察署の生活安全課で受け付けています。"
+   ],
+   "sources": [
+    {
+     "label": "島根県警察「刑法犯 市町村別 認知状況 令和7年12月末（確定値・PDF）」",
+     "url": "https://www.pref.shimane.lg.jp/police/01_safety_of_life/incident_statistics/index.data/R07K_02.pdf"
+    },
+    {
+     "label": "島根県警察「刑法犯 市町村別 認知状況 令和8年11月末（暫定値・PDF）」",
+     "url": "https://www.pref.shimane.lg.jp/police/01_safety_of_life/incident_statistics/index.data/R0811_2.pdf"
+    },
+    {
+     "label": "松江市「犯罪のないまちづくり」",
+     "url": "https://www.city.matsue.lg.jp/kurashi_tetsuzuki/anzen_anshin/10/7491.html"
+    }
+   ]
+  },
+  {
+   "h3": "市営住宅と、65歳以上だけの世帯の相談先",
+   "paras": [
+    "市営住宅の修繕は、島根県住宅供給公社 松江住宅管理事務所（0852-22-3400、平日8時30分〜17時15分）が受け付けています。玄関の鍵やドアで困ったときも、ここへ相談してください。",
+    "65歳以上の方だけの世帯には、緊急通報装置の設置費を上限2万円まで助成する制度があります。監視センターが状況を確認し、必要なときは警備員が駆けつける装置です。令和8年度は4月1日から受け付けており、予算に達すると終了することがあります。設置前の申請が必要なので、先に市の健康福祉総務課 福祉係（0852-55-5303）へ問い合わせてください。"
+   ],
+   "sources": [
+    {
+     "label": "松江市「市営住宅」",
+     "url": "https://www.city.matsue.lg.jp/kurashi_tetsuzuki/sumai/7982.html"
+    },
+    {
+     "label": "松江市「緊急通報装置設置費助成事業」",
+     "url": "https://www.city.matsue.lg.jp/kenko_fukushi/koreishafukushi_kaigo/koreishamukenosapoto/5785.html"
+    }
+   ]
+  }
+ ]
+}

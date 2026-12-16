@@ -1,3 +1,5 @@
+import AreaLocalFacts from "@/components/AreaLocalFacts";
+import facts from "@/data/areaFacts/kakogawa.json";
 import AgentIntro from "@/components/AgentIntro";
 import Link from "next/link";
 import Image from "next/image";
@@ -6,8 +8,8 @@ import { AffBanner, AffText, hasAff } from "@/components/AffLink";
 
 const SITE = "https://kagi-trouble-navi.com";
 const PATH = "/area/kakogawa/";
-const UPDATED = "2026年11月4日";
-const UPDATED_ISO = "2026-11-04";
+const UPDATED = "2026年12月16日";
+const UPDATED_ISO = "2026-12-16";
 
 export const metadata: Metadata = {
   title: {
@@ -335,9 +337,10 @@ export default function AreaPageKakogawa() {
     { href: "#meikaku", label: "4｜料金を事前に確認したい場合" },
     { href: "#jisha", label: "5｜自社スタッフによる対応を希望する場合" },
     { href: "#kakogawa-tips", label: "6｜加古川市で鍵業者に依頼する前の確認事項（郵便受けの錠の所有者の確認）" },
-    { href: "#erabikata", label: "7｜鍵業者の選び方" },
-    { href: "#faq", label: "8｜加古川市の鍵業者でよくある質問" },
-    { href: "#matome", label: "9｜まとめ" },
+    { href: "#chiiki", label: `7｜${facts.title}` },
+    { href: "#erabikata", label: "8｜鍵業者の選び方" },
+    { href: "#faq", label: "9｜加古川市の鍵業者でよくある質問" },
+    { href: "#matome", label: "10｜まとめ" },
   ];
 
   return (
@@ -606,8 +609,13 @@ export default function AreaPageKakogawa() {
             最後は<Hl>引き継ぎと日常の管理</Hl>です。入居時に郵便受けの鍵を何本受け取ったか、番号は自分で変えられるのか、退去時に何本返すのかは、玄関の鍵ほど意識されないまま過ぎてしまいがちです。入居時の書類に記載がないか確認し、本数を記録しておいてください。鍵束に付けて持ち歩くと紛失時にまとめて失うことになり、自宅保管だと必要なときに手元にないことがあります。どちらにするかを決めておくことをおすすめします。番号の控えを郵便受けの中や玄関まわりに置かないことも基本です。入居時の確認は<Link href="/hikkoshi-kagi-checklist/" className="text-primary underline">引っ越し時の鍵の確認リスト</Link>、退去時は<Link href="/taikyo-kagi-trouble/" className="text-primary underline">退去時の鍵トラブル</Link>、預け方は<Link href="/key-box-kanri/" className="text-primary underline">キーボックスの管理</Link>で扱っています。
           </p>
 
-          {/* 7｜選び方 */}
-          <H2 id="erabikata" num="7">加古川市の鍵業者の選び方</H2>
+          <H2 id="chiiki" num="7">{facts.title}</H2>
+
+          <AreaLocalFacts facts={facts} checked="2026年12月16日" />
+
+
+          {/* 8｜選び方 */}
+          <H2 id="erabikata" num="8">加古川市の鍵業者の選び方</H2>
           <p className="leading-loose mb-6">
             鍵業者を選ぶ際は、次の4つの手順で確認することをおすすめします。共用部の設備がからむ相談では、連絡の順番も含めて段取りを決めておくと落ち着いて進められます。
           </p>
@@ -624,8 +632,8 @@ export default function AreaPageKakogawa() {
             電話で確認する質問（総額・断った場合の費用・運営会社・到着時刻）と、作業前・支払い時の確認事項は、地域を問わない<Link href="/kagiya-erabikata/" className="text-primary underline">鍵屋・鍵業者の選び方チェックリスト</Link>にまとめています（国民生活センターの出張解錠の相談事例にもとづく）。
           </p>
 
-          {/* 8｜FAQ */}
-          <H2 id="faq" num="8">加古川市の鍵業者でよくある質問</H2>
+          {/* 9｜FAQ */}
+          <H2 id="faq" num="9">加古川市の鍵業者でよくある質問</H2>
           <div className="space-y-4">
             {faqs.map((f) => (
               <div key={f.q} className="rounded-[2px] border border-border">
@@ -649,8 +657,8 @@ export default function AreaPageKakogawa() {
             ))}
           </div>
 
-          {/* 9｜まとめ */}
-          <H2 id="matome" num="9">まとめ</H2>
+          {/* 10｜まとめ */}
+          <H2 id="matome" num="10">まとめ</H2>
           <p className="leading-loose mb-4">
             加古川市で鍵開け・鍵交換を依頼できる主要4社を、一次確認した料金・受付時間・運営会社の情報で比較しました。到着の早さを重視する場合はカギ110番、深夜・早朝の受付を重視する場合はカギ110番・鍵のレスキュー、料金の明確さを重視する場合は鍵のレスキューというように、目的によって適した業者は異なります。
           </p>

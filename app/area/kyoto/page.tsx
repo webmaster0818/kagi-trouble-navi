@@ -1,3 +1,5 @@
+import AreaLocalFacts from "@/components/AreaLocalFacts";
+import facts from "@/data/areaFacts/kyoto.json";
 import AgentIntro from "@/components/AgentIntro";
 import Link from "next/link";
 import Image from "next/image";
@@ -6,8 +8,8 @@ import { AffBanner, AffText, hasAff } from "@/components/AffLink";
 
 const SITE = "https://kagi-trouble-navi.com";
 const PATH = "/area/kyoto/";
-const UPDATED = "2026年11月4日";
-const UPDATED_ISO = "2026-11-04";
+const UPDATED = "2026年12月16日";
+const UPDATED_ISO = "2026-12-16";
 
 export const metadata: Metadata = {
   title: {
@@ -365,9 +367,10 @@ export default function AreaKyotoPage() {
     { href: "#meikaku", label: "4｜料金を事前に確認したい場合" },
     { href: "#jisha", label: "5｜自社施工・自社スタッフによる対応を希望する場合" },
     { href: "#kyoto-tips", label: "6｜京都で鍵業者に依頼する前の確認事項" },
-    { href: "#erabikata", label: "7｜鍵業者の選び方" },
-    { href: "#faq", label: "8｜京都の鍵業者でよくある質問" },
-    { href: "#matome", label: "9｜まとめ" },
+    { href: "#chiiki", label: `7｜${facts.title}` },
+    { href: "#erabikata", label: "8｜鍵業者の選び方" },
+    { href: "#faq", label: "9｜京都の鍵業者でよくある質問" },
+    { href: "#matome", label: "10｜まとめ" },
   ];
 
   return (
@@ -445,7 +448,7 @@ export default function AreaKyotoPage() {
               <li>そのうえで、「○○円〜」の表示をうのみにしないこと、出張料やキャンセルした場合の金額も確認すること、料金や作業内容に納得できない場合はその場で支払わないことを助言しています。</li>
               <li>評判を比べるときは、口コミの星の数だけでなく、<Hl>作業前に総額を示すか・部品代を含むか・キャンセル時の扱い</Hl>を各社の公式表示で確かめると比べやすくなります。</li>
             </ul>
-            <p className="leading-loose mb-3 text-sm md:text-base">京都から依頼できる業者の公式表示では、鍵猿は玄関の鍵交換11,000円〜＋部品代・1年間の無料工事保証・電話受付8:00〜23:00、鍵の生活救急車は出張・見積もり・キャンセル無料で作業後の追加料金なし、カギ110番は鍵交換が部材費込14,300円〜で見積もりからの追加料金なし、鍵のレスキューは作業前に料金を説明し出張料（4,400〜8,800円）とキャンセル規定を公開しています。トラブルになったときは、消費者ホットライン「188」で最寄りの消費生活センターを案内してもらえます。料金の比べ方は8章のよくある質問にもまとめています。</p>
+            <p className="leading-loose mb-3 text-sm md:text-base">京都から依頼できる業者の公式表示では、鍵猿は玄関の鍵交換11,000円〜＋部品代・1年間の無料工事保証・電話受付8:00〜23:00、鍵の生活救急車は出張・見積もり・キャンセル無料で作業後の追加料金なし、カギ110番は鍵交換が部材費込14,300円〜で見積もりからの追加料金なし、鍵のレスキューは作業前に料金を説明し出張料（4,400〜8,800円）とキャンセル規定を公開しています。トラブルになったときは、消費者ホットライン「188」で最寄りの消費生活センターを案内してもらえます。料金の比べ方は9章のよくある質問にもまとめています。</p>
             <p className="text-xs text-text-muted">出典：<a href="https://www.kokusen.go.jp/news/data/n-20241119_1.html" target="_blank" rel="noopener noreferrer" className="text-primary underline">国民生活センター「出張解錠サービスの料金トラブルに注意」（2024年11月19日公表）</a>・<a href="https://www.sls.co.jp/kagizaru/" target="_blank" rel="noopener noreferrer" className="text-primary underline">鍵猿</a>・<a href="https://kagi-help.com/price" target="_blank" rel="noopener noreferrer" className="text-primary underline">鍵の生活救急車 料金表</a>・<a href="https://www.kagi110ban.jp/" target="_blank" rel="noopener noreferrer" className="text-primary underline">カギ110番</a>・<a href="https://www.kagi110ban.jp/price/" target="_blank" rel="noopener noreferrer" className="text-primary underline">同 料金</a>・<a href="https://www.kagi110qq.co.jp/" target="_blank" rel="noopener noreferrer" className="text-primary underline">鍵のレスキュー</a>・<a href="https://www.kagi110qq.co.jp/about/transaction.html" target="_blank" rel="noopener noreferrer" className="text-primary underline">同 特定商取引法上の表記</a>（いずれも2026年10月30日確認）</p>
           </section>
 
@@ -645,8 +648,13 @@ export default function AreaKyotoPage() {
             また、京都は加盟店型の業者と自社施工の業者の両方から選べるエリアです。急ぎでなければ、タイプの異なる業者（紹介型・自社施工型）から見積もりを取り、<Link href="/ryokin/" className="text-primary underline">料金相場</Link>と照らして比較すると、金額の妥当性を判断しやすくなります。
           </p>
 
-          {/* 7｜選び方 */}
-          <H2 id="erabikata" num="7">京都の鍵業者の選び方</H2>
+          <H2 id="chiiki" num="7">{facts.title}</H2>
+
+          <AreaLocalFacts facts={facts} checked="2026年12月16日" />
+
+
+          {/* 8｜選び方 */}
+          <H2 id="erabikata" num="8">京都の鍵業者の選び方</H2>
           <p className="leading-loose mb-6">
             鍵業者を選ぶ際は、次の4つの手順で確認することをおすすめします。緊急時は即決しがちですが、依頼前に数分の確認を行うことで、多くのトラブルを防ぐことができます。
           </p>
@@ -663,8 +671,8 @@ export default function AreaKyotoPage() {
             電話で確認する質問（総額・断った場合の費用・運営会社・到着時刻）と、作業前・支払い時の確認事項は、地域を問わない<Link href="/kagiya-erabikata/" className="text-primary underline">鍵屋・鍵業者の選び方チェックリスト</Link>にまとめています（国民生活センターの出張解錠の相談事例にもとづく）。
           </p>
 
-          {/* 8｜FAQ */}
-          <H2 id="faq" num="8">京都の鍵業者でよくある質問</H2>
+          {/* 9｜FAQ */}
+          <H2 id="faq" num="9">京都の鍵業者でよくある質問</H2>
           <div className="space-y-4">
             {faqs.map((f) => (
               <div key={f.q} className="rounded-[2px] border border-border">
@@ -706,8 +714,8 @@ export default function AreaKyotoPage() {
             ))}
           </div>
 
-          {/* 9｜まとめ */}
-          <H2 id="matome" num="9">まとめ</H2>
+          {/* 10｜まとめ */}
+          <H2 id="matome" num="10">まとめ</H2>
           <p className="leading-loose mb-4">
             本記事では、京都で鍵開け・鍵交換を依頼できる主要5社を、一次確認した料金・受付時間・運営会社の情報で比較しました。駆けつけの速さを重視する場合は鍵の生活救急車・鍵猿・カギ110番、深夜・早朝の新規受付を重視する場合はカギ110番・鍵のレスキュー、自社施工と保証を重視する場合は自社施工の鍵猿、料金の明確さを重視する場合は鍵のレスキューや鍵猿というように、目的によって適した業者は異なります。
           </p>
