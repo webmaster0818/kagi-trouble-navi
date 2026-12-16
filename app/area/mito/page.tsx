@@ -1,3 +1,5 @@
+import AreaLocalFacts from "@/components/AreaLocalFacts";
+import facts from "@/data/areaFacts/mito.json";
 import AgentIntro from "@/components/AgentIntro";
 import Link from "next/link";
 import Image from "next/image";
@@ -6,8 +8,8 @@ import { AffBanner, AffText, hasAff } from "@/components/AffLink";
 
 const SITE = "https://kagi-trouble-navi.com";
 const PATH = "/area/mito/";
-const UPDATED = "2026年11月4日";
-const UPDATED_ISO = "2026-11-04";
+const UPDATED = "2026年12月16日";
+const UPDATED_ISO = "2026-12-16";
 
 export const metadata: Metadata = {
   title: {
@@ -323,9 +325,10 @@ export default function AreaMitoPage() {
     { href: "#meikaku", label: "4｜料金を事前に確認したい場合" },
     { href: "#jisha", label: "5｜自社スタッフによる対応を希望する場合" },
     { href: "#mito-tips", label: "6｜水戸で鍵業者に依頼する前の確認事項（家族のスペアキー運用と保管の考え方）" },
-    { href: "#erabikata", label: "7｜鍵業者の選び方" },
-    { href: "#faq", label: "8｜水戸の鍵業者でよくある質問" },
-    { href: "#matome", label: "9｜まとめ" },
+    { href: "#chiiki", label: `7｜${facts.title}` },
+    { href: "#erabikata", label: "8｜鍵業者の選び方" },
+    { href: "#faq", label: "9｜水戸の鍵業者でよくある質問" },
+    { href: "#matome", label: "10｜まとめ" },
   ];
 
   return (
@@ -588,8 +591,12 @@ export default function AreaMitoPage() {
             あわせて、<Hl>家の鍵・車の鍵・職場の鍵を1つのキーホルダーにまとめすぎない</Hl>ことも、紛失時の被害を小さくする工夫です。まとめるほど日常は便利になる一方、1回の紛失で生活全体に支障が出ます。実際になくした場合は、鍵の再作成だけで済ませるか、シリンダー交換まで行うかを、住所と結びつく手がかりの有無で判断してください。<Link href="/kagi-funshitsu/" className="text-primary underline">鍵をなくしたときの対処</Link>と<Link href="/kagi-koukan-timing/" className="text-primary underline">鍵交換のタイミング</Link>もあわせてご覧ください。
           </p>
 
+          <H2 id="chiiki" num="7">{facts.title}</H2>
+
+          <AreaLocalFacts facts={facts} checked="2026年12月16日" />
+
           {/* 7｜選び方 */}
-          <H2 id="erabikata" num="7">水戸の鍵業者の選び方</H2>
+          <H2 id="erabikata" num="8">水戸の鍵業者の選び方</H2>
           <p className="leading-loose mb-6">
             鍵業者を選ぶ際は、次の4つの手順で確認することをおすすめします。緊急時は即決しがちですが、依頼前に数分の確認を行うことで、多くのトラブルを防ぐことができます。
           </p>
@@ -607,7 +614,7 @@ export default function AreaMitoPage() {
           </p>
 
           {/* 8｜FAQ */}
-          <H2 id="faq" num="8">水戸の鍵業者でよくある質問</H2>
+          <H2 id="faq" num="9">水戸の鍵業者でよくある質問</H2>
           <div className="space-y-4">
             {faqs.map((f) => (
               <div key={f.q} className="rounded-[2px] border border-border">
@@ -650,7 +657,7 @@ export default function AreaMitoPage() {
           </div>
 
           {/* 9｜まとめ */}
-          <H2 id="matome" num="9">まとめ</H2>
+          <H2 id="matome" num="10">まとめ</H2>
           <p className="leading-loose mb-4">
             水戸で鍵開け・鍵交換を依頼できる主要4社を、一次確認した料金・受付時間・運営会社の情報で比較しました。到着の早さを重視する場合はカギ110番、深夜・早朝のトラブルにはカギ110番・鍵のレスキュー、料金の明確さを重視する場合は鍵のレスキューというように、目的によって適した業者は異なります。
           </p>

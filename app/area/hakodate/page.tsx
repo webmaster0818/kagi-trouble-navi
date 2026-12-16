@@ -1,3 +1,5 @@
+import AreaLocalFacts from "@/components/AreaLocalFacts";
+import facts from "@/data/areaFacts/hakodate.json";
 import AgentIntro from "@/components/AgentIntro";
 import Link from "next/link";
 import Image from "next/image";
@@ -6,8 +8,8 @@ import { AffBanner, AffText, hasAff } from "@/components/AffLink";
 
 const SITE = "https://kagi-trouble-navi.com";
 const PATH = "/area/hakodate/";
-const UPDATED = "2026年11月4日";
-const UPDATED_ISO = "2026-11-04";
+const UPDATED = "2026年12月16日";
+const UPDATED_ISO = "2026-12-16";
 
 export const metadata: Metadata = {
   title: {
@@ -336,9 +338,10 @@ export default function AreaPageHakodate() {
     { href: "#meikaku", label: "4｜料金を事前に確認したい場合" },
     { href: "#jisha", label: "5｜自社スタッフによる対応を希望する場合" },
     { href: "#tips", label: "6｜函館市で鍵業者に依頼する前の確認事項（借りている鍵は貸主への連絡を優先）" },
-    { href: "#erabikata", label: "7｜鍵業者の選び方" },
-    { href: "#faq", label: "8｜函館市の鍵業者でよくある質問" },
-    { href: "#matome", label: "9｜まとめ" },
+    { href: "#chiiki", label: `7｜${facts.title}` },
+    { href: "#erabikata", label: "8｜鍵業者の選び方" },
+    { href: "#faq", label: "9｜函館市の鍵業者でよくある質問" },
+    { href: "#matome", label: "10｜まとめ" },
   ];
 
   return (
@@ -604,8 +607,12 @@ export default function AreaPageHakodate() {
             出発前にできる備えもあります。<Hl>連絡先をスマートフォンの中だけに置かない</Hl>ことです。レンタカー会社の緊急連絡先、宿の電話番号、賃貸の管理会社の番号は、スマートフォンが手元にない場合や電池が切れている場合にこそ必要になります。紙に控えて財布に入れておく、同行者にも共有しておくといった準備をしておくことで、トラブル時に速やかに対応できます。あわせて、自宅の鍵と車の鍵をひとつの束にまとめていると、なくした場合に両方を同時に失うことになります。旅行前に、鍵を分けて持つことも検討してください。予備の鍵の考え方は<Link href="/aikagi/" className="text-primary underline">合鍵の作り方と考え方</Link>で扱っています。
           </p>
 
+          <H2 id="chiiki" num="7">{facts.title}</H2>
+
+          <AreaLocalFacts facts={facts} checked="2026年12月16日" />
+
           {/* 7｜選び方 */}
-          <H2 id="erabikata" num="7">函館市の鍵業者の選び方</H2>
+          <H2 id="erabikata" num="8">函館市の鍵業者の選び方</H2>
           <p className="leading-loose mb-6">
             鍵業者を選ぶ際は、次の4つの手順で確認することをおすすめします。緊急時は即決しがちですが、依頼前に数分の確認を行うことで、多くのトラブルを防ぐことができます。
           </p>
@@ -623,7 +630,7 @@ export default function AreaPageHakodate() {
           </p>
 
           {/* 8｜FAQ */}
-          <H2 id="faq" num="8">函館市の鍵業者でよくある質問</H2>
+          <H2 id="faq" num="9">函館市の鍵業者でよくある質問</H2>
           <div className="space-y-4">
             {faqs.map((f) => (
               <div key={f.q} className="rounded-[2px] border border-border">
@@ -648,7 +655,7 @@ export default function AreaPageHakodate() {
           </div>
 
           {/* 9｜まとめ */}
-          <H2 id="matome" num="9">まとめ</H2>
+          <H2 id="matome" num="10">まとめ</H2>
           <p className="leading-loose mb-4">
             函館市で鍵開け・鍵交換を依頼できる主要4社を、一次確認した料金・受付時間・運営会社の情報で比較しました。到着の早さを重視する場合はカギ110番、深夜・早朝の受付を重視する場合はカギ110番・鍵のレスキュー、料金の明確さを重視する場合は鍵のレスキューというように、目的によって適した業者は異なります。
           </p>

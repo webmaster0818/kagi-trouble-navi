@@ -1,3 +1,5 @@
+import AreaLocalFacts from "@/components/AreaLocalFacts";
+import facts from "@/data/areaFacts/saitama.json";
 import AgentIntro from "@/components/AgentIntro";
 import Link from "next/link";
 import Image from "next/image";
@@ -6,8 +8,8 @@ import { AffBanner, AffText, hasAff } from "@/components/AffLink";
 
 const SITE = "https://kagi-trouble-navi.com";
 const PATH = "/area/saitama/";
-const UPDATED = "2026年11月4日";
-const UPDATED_ISO = "2026-11-04";
+const UPDATED = "2026年12月16日";
+const UPDATED_ISO = "2026-12-16";
 
 export const metadata: Metadata = {
   title: {
@@ -323,9 +325,10 @@ export default function AreaSaitamaPage() {
     { href: "#meikaku", label: "4｜料金を事前に確認したい場合" },
     { href: "#jisha", label: "5｜自社スタッフによる対応を希望する場合" },
     { href: "#saitama-tips", label: "6｜さいたまで鍵業者に依頼する前の確認事項（帰宅時の紛失・戸建ての防犯）" },
-    { href: "#erabikata", label: "7｜鍵業者の選び方" },
-    { href: "#faq", label: "8｜さいたまの鍵業者でよくある質問" },
-    { href: "#matome", label: "9｜まとめ" },
+    { href: "#chiiki", label: `7｜${facts.title}` },
+    { href: "#erabikata", label: "8｜鍵業者の選び方" },
+    { href: "#faq", label: "9｜さいたまの鍵業者でよくある質問" },
+    { href: "#matome", label: "10｜まとめ" },
   ];
 
   return (
@@ -591,8 +594,12 @@ export default function AreaSaitamaPage() {
             マンション・アパートなど賃貸にお住まいの場合は、鍵は大家・管理会社の管理物にあたるため、<Hl>締め出しや紛失のときは、鍵業者より先に管理会社・大家へ連絡するのが基本</Hl>です。詳しい手順は<Link href="/shimedashi/" className="text-primary underline">鍵の閉じ込め・締め出しの対処法</Link>で解説しています。依頼前に<Link href="/ryokin/" className="text-primary underline">料金相場</Link>を把握しておくと、深夜割増を含めた見積もり金額が妥当かどうかも判断しやすくなります。
           </p>
 
+          <H2 id="chiiki" num="7">{facts.title}</H2>
+
+          <AreaLocalFacts facts={facts} checked="2026年12月16日" />
+
           {/* 7｜選び方 */}
-          <H2 id="erabikata" num="7">さいたまの鍵業者の選び方</H2>
+          <H2 id="erabikata" num="8">さいたまの鍵業者の選び方</H2>
           <p className="leading-loose mb-6">
             鍵業者を選ぶ際は、次の4つの手順で確認することをおすすめします。緊急時は即決しがちですが、依頼前に数分の確認を行うことで、多くのトラブルを防ぐことができます。
           </p>
@@ -610,7 +617,7 @@ export default function AreaSaitamaPage() {
           </p>
 
           {/* 8｜FAQ */}
-          <H2 id="faq" num="8">さいたまの鍵業者でよくある質問</H2>
+          <H2 id="faq" num="9">さいたまの鍵業者でよくある質問</H2>
           <div className="space-y-4">
             {faqs.map((f) => (
               <div key={f.q} className="rounded-[2px] border border-border">
@@ -653,7 +660,7 @@ export default function AreaSaitamaPage() {
           </div>
 
           {/* 9｜まとめ */}
-          <H2 id="matome" num="9">まとめ</H2>
+          <H2 id="matome" num="10">まとめ</H2>
           <p className="leading-loose mb-4">
             本記事では、さいたま・埼玉で鍵開け・鍵交換を依頼できる主要4社を、一次確認した料金・受付時間・運営会社の情報で比較しました。駆けつけの速さを重視する場合はカギ110番、終電後の深夜トラブルにはカギ110番・鍵のレスキュー、料金の明確さを重視する場合は鍵のレスキューというように、目的によって適した業者は異なります。
           </p>

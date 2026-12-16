@@ -1,3 +1,5 @@
+import AreaLocalFacts from "@/components/AreaLocalFacts";
+import facts from "@/data/areaFacts/setagaya-ku.json";
 import AgentIntro from "@/components/AgentIntro";
 import Link from "next/link";
 import Image from "next/image";
@@ -6,8 +8,8 @@ import { AffBanner, AffText, hasAff } from "@/components/AffLink";
 
 const SITE = "https://kagi-trouble-navi.com";
 const PATH = "/area/setagaya-ku/";
-const UPDATED = "2026年11月4日";
-const UPDATED_ISO = "2026-11-04";
+const UPDATED = "2026年12月16日";
+const UPDATED_ISO = "2026-12-16";
 
 export const metadata: Metadata = {
   title: {
@@ -332,9 +334,10 @@ export default function AreaSetagayaKuPage() {
     { href: "#meikaku", label: "4｜料金を事前に確認したい場合" },
     { href: "#jisha", label: "5｜自社スタッフによる対応を希望する場合" },
     { href: "#tips", label: "6｜世田谷区で鍵業者に依頼する前の確認事項（戸建ての防犯強化・1ドア2ロックの基本）" },
-    { href: "#erabikata", label: "7｜鍵業者の選び方" },
-    { href: "#faq", label: "8｜世田谷区の鍵業者でよくある質問" },
-    { href: "#matome", label: "9｜まとめ" },
+    { href: "#chiiki", label: `7｜${facts.title}` },
+    { href: "#erabikata", label: "8｜鍵業者の選び方" },
+    { href: "#faq", label: "9｜世田谷区の鍵業者でよくある質問" },
+    { href: "#matome", label: "10｜まとめ" },
   ];
 
   return (
@@ -597,8 +600,12 @@ export default function AreaSetagayaKuPage() {
             見落とされやすいのが、玄関以外の出入口です。<Hl>勝手口や掃き出し窓は玄関より対策が手薄になりやすく、侵入経路として狙われやすい</Hl>とされます。勝手口の2ロック化や窓の補助錠もあわせて検討してください（詳しくは<Link href="/katteguchi-mado-bouhan/" className="text-primary underline">勝手口・窓の防犯対策</Link>）。業者に相談する際は「防犯目的での相談」と最初に伝え、部材費・作業費を含めた総額の見積もりを比較することをおすすめします。急ぎの工事ではないため、複数社を比較しやすい依頼です。
           </p>
 
+          <H2 id="chiiki" num="7">{facts.title}</H2>
+
+          <AreaLocalFacts facts={facts} checked="2026年12月16日" />
+
           {/* 7｜選び方 */}
-          <H2 id="erabikata" num="7">世田谷区の鍵業者の選び方</H2>
+          <H2 id="erabikata" num="8">世田谷区の鍵業者の選び方</H2>
           <p className="leading-loose mb-6">
             鍵業者を選ぶ際は、次の4つの手順で確認することをおすすめします。緊急時は即決しがちですが、依頼前に数分の確認を行うことで、多くのトラブルを防ぐことができます。
           </p>
@@ -616,7 +623,7 @@ export default function AreaSetagayaKuPage() {
           </p>
 
           {/* 8｜FAQ */}
-          <H2 id="faq" num="8">世田谷区の鍵業者でよくある質問</H2>
+          <H2 id="faq" num="9">世田谷区の鍵業者でよくある質問</H2>
           <div className="space-y-4">
             {faqs.map((f) => (
               <div key={f.q} className="rounded-[2px] border border-border">
@@ -641,7 +648,7 @@ export default function AreaSetagayaKuPage() {
           </div>
 
           {/* 9｜まとめ */}
-          <H2 id="matome" num="9">まとめ</H2>
+          <H2 id="matome" num="10">まとめ</H2>
           <p className="leading-loose mb-4">
             世田谷区で鍵開け・鍵交換を依頼できる主要4社を、一次確認した料金・受付時間・運営会社の情報で比較しました。スピードを重視する場合はカギ110番、深夜・早朝のトラブルにはカギ110番・鍵のレスキュー、料金の明確さを重視する場合は鍵のレスキューというように、目的によって向いている業者は変わります。
           </p>

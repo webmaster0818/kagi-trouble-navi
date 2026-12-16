@@ -1,0 +1,122 @@
+{
+ "slug": "meguro-ku",
+ "title": "目黒区の鍵の落とし物は、中目黒側と碑文谷側で署が分かれる",
+ "blocks": [
+  {
+   "h3": "町名で分かる、目黒警察署と碑文谷警察署の受け持ち",
+   "paras": [
+    "五本木3丁目と中央町は、番地で担当が変わります。五本木3丁目は26番〜33番、中央町1丁目は1番以外、中央町2丁目は26番だけが碑文谷警察署です。東山2丁目26番の一部と大岡山2丁目10番の一部は、区内の2署の管轄から外れています。このうち東山2丁目の一部は、世田谷警察署（03-3418-0110）の受け持ちです。"
+   ],
+   "table": {
+    "head": [
+     "警察署",
+     "受け持ちの町",
+     "電話"
+    ],
+    "rows": [
+     [
+      "目黒警察署（中目黒2丁目）",
+      "上目黒、中目黒、下目黒、目黒、三田、青葉台、東山、大橋、駒場、中町、祐天寺、五本木1・2丁目など",
+      "03-3710-0110"
+     ],
+     [
+      "碑文谷警察署（碑文谷4丁目）",
+      "碑文谷、鷹番、目黒本町、原町、洗足、南、柿の木坂、東が丘、八雲、平町、中根、大岡山、緑が丘、自由が丘など",
+      "03-3794-0110"
+     ]
+    ]
+   },
+   "sources": [
+    {
+     "label": "警視庁「目黒警察署 警察署の案内」",
+     "url": "https://www.keishicho.metro.tokyo.lg.jp/about_mpd/shokai/ichiran/kankatsu/meguro/ps_info.html"
+    },
+    {
+     "label": "警視庁「碑文谷警察署 警察署の案内」",
+     "url": "https://www.keishicho.metro.tokyo.lg.jp/about_mpd/shokai/ichiran/kankatsu/himonya/ps_info.html"
+    },
+    {
+     "label": "警視庁「世田谷警察署 警察署の案内」",
+     "url": "https://www.keishicho.metro.tokyo.lg.jp/about_mpd/shokai/ichiran/kankatsu/setagaya/ps_info.html"
+    }
+   ]
+  },
+  {
+   "h3": "空き巣は1〜9月で8件、店舗を狙う出店荒しも5件",
+   "paras": [
+    "令和8年1〜9月に区内で認知された侵入窃盗は20件です。内訳は空き巣が8件で、前年同期の12件から減りました。ほかに、閉店後の店などを狙う出店荒しが5件、事務所荒しが1件あります。店舗や事務所の鍵をなくしたときも、住宅と同じように早めの交換を検討してください。",
+    "一方、刑法犯全体は増えています。令和7年の1年間は1,380件で前年より39件少なかったものの、令和8年1〜6月は775件と、前年同期の617件から158件増えました。"
+   ],
+   "table": {
+    "head": [
+     "侵入窃盗の手口（令和8年1〜9月）",
+     "件数"
+    ],
+    "rows": [
+     [
+      "空き巣",
+      "8件"
+     ],
+     [
+      "出店荒し",
+      "5件"
+     ],
+     [
+      "事務所荒し",
+      "1件"
+     ],
+     [
+      "忍込み",
+      "1件"
+     ],
+     [
+      "居空き",
+      "1件"
+     ],
+     [
+      "その他",
+      "4件"
+     ],
+     [
+      "合計",
+      "20件"
+     ]
+    ]
+   },
+   "sources": [
+    {
+     "label": "目黒区「生活安全ニュース（令和8年秋号）」",
+     "url": "https://www.city.meguro.tokyo.jp/seikatsuanzen/bousaianzen/bouhan/seikatsuanzennewsaki.html"
+    },
+    {
+     "label": "目黒区「目黒区犯罪発生状況（令和8年1月から9月）」",
+     "url": "https://www.city.meguro.tokyo.jp/documents/21441/seikatsuanzennews-aki.pdf"
+    },
+    {
+     "label": "世田谷区「令和7年世田谷区内刑法犯認知件数について」",
+     "url": "https://www.city.setagaya.lg.jp/documents/31684/0226-4.pdf"
+    },
+    {
+     "label": "世田谷区「令和8年上半期世田谷区内刑法犯認知件数について」",
+     "url": "https://www.city.setagaya.lg.jp/documents/36170/0925-3.pdf"
+    }
+   ]
+  },
+  {
+   "h3": "区の相談先は、パトロールが生活安全課、防犯機器の補助が危機管理課",
+   "paras": [
+    "青パトによる生活安全パトロールなど、区の防犯の取り組みは総合庁舎4階の生活安全課（03-5722-9667）が担当しています。錠の交換などに使える補助は申請先が別で、窓口・郵送とも危機管理課です。窓口は平日の8時30分〜17時に開いており、オンラインでも申請できます。令和9年1月29日の締め切りまでに、購入だけでなく設置も終えている必要があります。"
+   ],
+   "sources": [
+    {
+     "label": "目黒区「生活安全課」",
+     "url": "https://www.city.meguro.tokyo.jp/seikatsuanzen/kusei/gaiyou/anzen.html"
+    },
+    {
+     "label": "目黒区「防犯機器等購入費用の一部を補助します」",
+     "url": "https://www.city.meguro.tokyo.jp/seikatsuanzen/bousaianzen/bouhan/tatemonobouhankinkyu.html"
+    }
+   ]
+  }
+ ]
+}

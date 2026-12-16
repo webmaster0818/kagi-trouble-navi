@@ -1,0 +1,118 @@
+{
+ "slug": "ota-ku",
+ "title": "大田区は7署の担当に分かれます｜町ごとの問い合わせ先と空き巣の動き",
+ "blocks": [
+  {
+   "h3": "同じ丁目でも番地で担当が変わる町があります",
+   "paras": [
+    "区内の大半は池上・大森・蒲田・田園調布の4署が受け持ち、羽田空港は東京空港警察署の担当です。さらに、石川町2丁目22番は玉川警察署、東海3〜6丁目と令和島は東京湾岸警察署の区域です。",
+    "池上5丁目、西蒲田3・6丁目、新蒲田2丁目、久が原1丁目、仲池上2丁目、山王4丁目、大森南1・2丁目などは、番地によって署が分かれます。この辺りで鍵を落としたときは、警視庁の「大田区から探す」で番地まで確かめると、かけ直しを防げます。"
+   ],
+   "table": {
+    "head": [
+     "警察署",
+     "主な受け持ち",
+     "電話"
+    ],
+    "rows": [
+     [
+      "池上警察署",
+      "池上、馬込、千鳥、矢口、下丸子、多摩川、東矢口、久が原2〜6丁目、中央5〜8丁目",
+      "03-3755-0110"
+     ],
+     [
+      "大森警察署",
+      "大森北・大森本町・大森中・大森東、山王1〜3丁目、中央1〜4丁目、平和島、京浜島",
+      "03-3762-0110"
+     ],
+     [
+      "蒲田警察署",
+      "蒲田、東蒲田・南蒲田、六郷、糀谷、萩中、羽田、本羽田",
+      "03-3731-0110"
+     ],
+     [
+      "田園調布警察署",
+      "田園調布、雪谷、千束、上池台、鵜の木、嶺町、石川町1丁目",
+      "03-3722-0110"
+     ],
+     [
+      "東京空港警察署",
+      "羽田空港1〜3丁目",
+      "03-5757-0110"
+     ]
+    ]
+   },
+   "sources": [
+    {
+     "label": "警視庁「大田区から探す」",
+     "url": "https://www.keishicho.metro.tokyo.lg.jp/about_mpd/shokai/ichiran/kensaku/ota.html"
+    },
+    {
+     "label": "警視庁「池上警察署 警察署の案内」",
+     "url": "https://www.keishicho.metro.tokyo.lg.jp/about_mpd/shokai/ichiran/kankatsu/ikegami/ps_info.html"
+    },
+    {
+     "label": "警視庁「大森警察署 警察署の案内」",
+     "url": "https://www.keishicho.metro.tokyo.lg.jp/about_mpd/shokai/ichiran/kankatsu/omori/ps_info.html"
+    },
+    {
+     "label": "警視庁「蒲田警察署 警察署の案内」",
+     "url": "https://www.keishicho.metro.tokyo.lg.jp/about_mpd/shokai/ichiran/kankatsu/kamata/ps_info.html"
+    },
+    {
+     "label": "警視庁「田園調布警察署 警察署の案内」",
+     "url": "https://www.keishicho.metro.tokyo.lg.jp/about_mpd/shokai/ichiran/kankatsu/denenchofu/ps_info.html"
+    },
+    {
+     "label": "警視庁「東京空港警察署」",
+     "url": "https://www.keishicho.metro.tokyo.lg.jp/about_mpd/shokai/ichiran/kankatsu/tokyokuko/index.html"
+    }
+   ]
+  },
+  {
+   "h3": "区営住宅の鍵は、管理センターに合鍵がない前提で",
+   "paras": [
+    "区営住宅の窓口は大田区住宅管理センター（03-3730-7325）です。区の標準業務仕様書（令和8年6月）では、玄関の鍵は1錠につき3本で、入居者への交付時にすべて渡し、合鍵やマスターキーは作製しないと定めています。締め出されたときにセンターの鍵で開けてもらえるとは限らないため、渡された鍵の本数と置き場所を家族で確かめておいてください。センターの開設時間は、区役所の窓口と同じ8時30分〜17時が基準です。"
+   ],
+   "sources": [
+    {
+     "label": "大田区「大田区営住宅 標準業務仕様書（令和8年6月）」",
+     "url": "https://www.city.ota.tokyo.jp/jigyousha/boshuu_shitei/ku_jyutaku_shiteikanri.files/31kueishiyousho.pdf"
+    },
+    {
+     "label": "大田区「よくある質問 区営住宅」",
+     "url": "https://www.city.ota.tokyo.jp/faq/bunya/sumai/kueijyuutaku.html"
+    }
+   ]
+  },
+  {
+   "h3": "令和7年は空き巣が21件から68件に増えました",
+   "paras": [
+    "区内の刑法犯は令和6年の4,370件から令和7年は4,121件に減りましたが、侵入窃盗は65件から144件に増えました。このうち空き巣が68件、夜間の就寝中に入る忍び込みが10件です。空き巣68件のうち32件は1つの丁目に集中しており、区全体で一様に増えたわけではありません。",
+    "令和8年は1〜11月の累計で、侵入窃盗86件、うち空き巣33件、忍び込み9件です。"
+   ],
+   "sources": [
+    {
+     "label": "大田区「区内犯罪発生状況」",
+     "url": "https://www.city.ota.tokyo.jp/seikatsu/chiiki/bousai/bouhan/hanzai_hassei-jyoukyo.html"
+    },
+    {
+     "label": "警視庁「区市町村の町丁別、罪種別及び手口別認知件数」",
+     "url": "https://www.keishicho.metro.tokyo.lg.jp/about_mpd/jokyo_tokei/jokyo/ninchikensu.html"
+    }
+   ]
+  },
+  {
+   "h3": "錠の補助の申請は12月28日まで",
+   "paras": [
+    "区の住まいの防犯対策緊急補助金は、令和8年12月28日で申請の受付が終わります。郵送は当日の消印まで有効です。対象は設置まで済んだものなので、これから錠を替える場合は、工事日と領収書の受け取りが期限に間に合うかを業者に確かめてください。"
+   ],
+   "sources": [
+    {
+     "label": "大田区「令和8年度大田区住まいの防犯対策緊急補助金について」",
+     "url": "https://www.city.ota.tokyo.jp/seikatsu/chiiki/bousai/bouhan/bouhankikitouhojo.html"
+    }
+   ]
+  }
+ ]
+}

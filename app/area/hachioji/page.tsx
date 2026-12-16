@@ -1,3 +1,5 @@
+import AreaLocalFacts from "@/components/AreaLocalFacts";
+import facts from "@/data/areaFacts/hachioji.json";
 import AgentIntro from "@/components/AgentIntro";
 import Link from "next/link";
 import Image from "next/image";
@@ -6,8 +8,8 @@ import { AffBanner, AffText, hasAff } from "@/components/AffLink";
 
 const SITE = "https://kagi-trouble-navi.com";
 const PATH = "/area/hachioji/";
-const UPDATED = "2026年11月4日";
-const UPDATED_ISO = "2026-11-04";
+const UPDATED = "2026年12月16日";
+const UPDATED_ISO = "2026-12-16";
 
 export const metadata: Metadata = {
   title: {
@@ -334,9 +336,10 @@ export default function AreaPageHachioji() {
     { href: "#meikaku", label: "4｜料金を事前に確認したい場合" },
     { href: "#jisha", label: "5｜自社スタッフによる対応を希望する場合" },
     { href: "#tips", label: "6｜八王子市で鍵業者に依頼する前の確認事項（一人暮らしの方の連絡の順番と費用負担）" },
-    { href: "#erabikata", label: "7｜鍵業者の選び方" },
-    { href: "#faq", label: "8｜八王子市の鍵業者でよくある質問" },
-    { href: "#matome", label: "9｜まとめ" },
+    { href: "#chiiki", label: `7｜${facts.title}` },
+    { href: "#erabikata", label: "8｜鍵業者の選び方" },
+    { href: "#faq", label: "9｜八王子市の鍵業者でよくある質問" },
+    { href: "#matome", label: "10｜まとめ" },
   ];
 
   return (
@@ -602,8 +605,12 @@ export default function AreaPageHachioji() {
             業者に依頼する場合は、電話で<Hl>その部屋の居住者であることをどのように示すか</Hl>をご確認ください。鍵開けの依頼では居住確認を求められるのが一般的で、身分証が室内にあって手元にないこともあります。契約書の控えや公共料金の通知など、住所と氏名が分かるもので代えられる場合もあるため、事前に確認しておくと、現地で落ち着いて対応できます。落とした鍵の捜索と並行して進める場合の初動は<Link href="/kagi-funshitsu/" className="text-primary underline">鍵をなくしたときの対処</Link>にまとめています。なお、鍵に刻印された番号から合鍵を作製できる仕組みがあるため、番号を不特定の相手に伝えないよう注意してください。
           </p>
 
+          <H2 id="chiiki" num="7">{facts.title}</H2>
+
+          <AreaLocalFacts facts={facts} checked="2026年12月16日" />
+
           {/* 7｜選び方 */}
-          <H2 id="erabikata" num="7">八王子市の鍵業者の選び方</H2>
+          <H2 id="erabikata" num="8">八王子市の鍵業者の選び方</H2>
           <p className="leading-loose mb-6">
             鍵業者を選ぶ際は、次の4つの手順で確認することをおすすめします。初めて鍵業者に依頼する際は説明をそのまま受け入れがちですが、確認すべき点は多くありません。
           </p>
@@ -621,7 +628,7 @@ export default function AreaPageHachioji() {
           </p>
 
           {/* 8｜FAQ */}
-          <H2 id="faq" num="8">八王子市の鍵業者でよくある質問</H2>
+          <H2 id="faq" num="9">八王子市の鍵業者でよくある質問</H2>
           <div className="space-y-4">
             {faqs.map((f) => (
               <div key={f.q} className="rounded-[2px] border border-border">
@@ -646,7 +653,7 @@ export default function AreaPageHachioji() {
           </div>
 
           {/* 9｜まとめ */}
-          <H2 id="matome" num="9">まとめ</H2>
+          <H2 id="matome" num="10">まとめ</H2>
           <p className="leading-loose mb-4">
             本記事では、八王子市で鍵開け・鍵交換を依頼できる主要4社を、一次確認した料金・受付時間・運営会社の情報で比較しました。駆けつけの速さを重視する場合はカギ110番、深夜・早朝の受付を重視する場合はカギ110番・鍵のレスキュー、料金の明確さを重視する場合は鍵のレスキューというように、目的によって適した業者は異なります。
           </p>
