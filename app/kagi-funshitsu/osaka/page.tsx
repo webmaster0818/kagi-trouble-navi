@@ -5,7 +5,7 @@ const PATH = "/kagi-funshitsu/osaka/";
 const TITLE = "大阪で鍵をなくしたら｜大阪府警の落とし物公開情報と遺失届の出し方";
 const DESC =
   "大阪府内で鍵をなくしたときの警察での手続きを、大阪府警察と警察庁の公式ページで確認しました。2026年11月9日から、遺失届は警察庁の「警察国民向けポータル」でオンライン申請もできます。" +
-  "府警の「落とし物公開情報」は11月30日で終了し、検索もポータルに移ります（2026年11月14日確認）。";
+  "府警の「落とし物公開情報」は11月30日で終了と告知されており、検索もポータルで行います（2026年12月16日確認）。";
 
 export const metadata: Metadata = {
   title: `${TITLE} | 鍵トラブルナビ`,
@@ -16,7 +16,6 @@ export const metadata: Metadata = {
 const SRC = {
   otoshita: "https://www.police.pref.osaka.lg.jp/tetsuduki/otoshimono/24863.html",
   tetsuduki: "https://www.police.pref.osaka.lg.jp/tetsuduki/otoshimono/index.html",
-  pubNotice: "http://www.otoshimono.police.pref.osaka.jp/normal.html",
   portal: "https://lostproperty.pcf.npa.go.jp/ZDSERVFP/SZDSA0101",
   manual: "https://www.npa.go.jp/bureau/soumu/ishitsubutsu/ishitsusya_ishitsumanual.pdf",
   npa: "https://www.npa.go.jp/bureau/soumu/ishitsubutsu/ishitsu-todokedekensaku.html",
@@ -35,8 +34,8 @@ const faqs: Faq[] = [
   },
   {
     q: "大阪府警の「落とし物公開情報」は使えなくなりますか？",
-    a: "落とし物公開情報のお知らせでは、令和8年11月30日（月）にページを終了し、以降は警察庁のウェブサイトを使うよう案内されています。" +
-      "警察庁のポータルでは、複数の都道府県の落とし物をまとめて検索できます（2026年11月14日確認）。",
+    a: "落とし物公開情報のお知らせでは、令和8年11月30日（月）にページを終了し、以降は警察庁のウェブサイトを使うよう案内されていました（2026年11月14日確認）。12月16日の時点で、このページには接続できません。" +
+      "警察庁のポータルでは、複数の都道府県の落とし物をまとめて検索できます。",
   },
   {
     q: "落としたばかりの鍵も、ポータルで検索できますか？",
@@ -57,7 +56,7 @@ export default function Page() {
       h1={TITLE}
       description={DESC}
       updated="2026年11月14日"
-      updatedIso="2026-11-14"
+      updatedIso="2026-12-16"
       crumbs={[
         { name: "鍵をなくしたときの対処", href: "/kagi-funshitsu/" },
         { name: "大阪で鍵をなくしたら" },
@@ -66,13 +65,13 @@ export default function Page() {
       answerBody={
         <>
           <p>
-            オンラインの届出は、夜間や土日・祝日に出すと受理が原則翌平日の9時以降になり、受理が終わるまでは遺失届から落とし物を調べられません。落とし物の検索もポータルに移り、府警の「落とし物公開情報」は11月30日で終了します。
+            オンラインの届出は、夜間や土日・祝日に出すと受理が原則翌平日の9時以降になり、受理が終わるまでは遺失届から落とし物を調べられません。落とし物の検索もポータルで行います。府警の「落とし物公開情報」は11月30日で終了すると告知されており、12月16日の時点で接続できません。
           </p>
           <p>
             電車・バスの中や、デパート・遊園地などの施設内で落とした可能性があるときは、まずその場所の管理者に問い合わせるよう案内されています。
           </p>
           <p className="text-xs text-text-muted">
-            出典：<Ext href={SRC.otoshita}>大阪府警察「落とし物をしたとき」</Ext>／<Ext href={SRC.pubNotice}>大阪府警察 落とし物公開情報「お知らせ」</Ext>（いずれも2026年11月14日確認）
+            出典：<Ext href={SRC.otoshita}>大阪府警察「落とし物をしたとき」</Ext>／大阪府警察 落とし物公開情報「お知らせ」（2026年11月14日確認）（いずれも2026年11月14日確認）
           </p>
         </>
       }
@@ -106,7 +105,7 @@ export default function Page() {
           body: (
             <>
               <p>
-                大阪府警察の「落とし物公開情報」は、令和8年11月30日（月）に終了すると告知されています。以降は警察庁のポータルで検索します。ポータルでは、複数の都道府県の落とし物をまとめて検索できます。
+                大阪府警察の「落とし物公開情報」は、令和8年11月30日（月）に終了すると告知されていました。12月16日の時点で接続できないため、警察庁のポータルで検索します。ポータルでは、複数の都道府県の落とし物をまとめて検索できます。
               </p>
               <ul className="list-disc pl-5 space-y-1.5">
                 <li>警察署等に拾得物件が届けられてから、検索できるようになるまで時間がかかる</li>
@@ -114,7 +113,7 @@ export default function Page() {
                 <li>更新にタイムラグがあり、返還済みの物や、売却・廃棄などの処分をした物が表示されている場合がある</li>
               </ul>
               <p className="text-xs text-text-muted">
-                出典：<Ext href={SRC.pubNotice}>大阪府警察 落とし物公開情報「お知らせ」</Ext>／<Ext href={SRC.portal}>警察国民向けポータル</Ext>／<Ext href={SRC.npa}>警察庁「落とし物の届出・検索」</Ext>（2026年11月14日確認）
+                出典：大阪府警察 落とし物公開情報「お知らせ」（2026年11月14日確認）／<Ext href={SRC.portal}>警察国民向けポータル</Ext>／<Ext href={SRC.npa}>警察庁「落とし物の届出・検索」</Ext>（2026年11月14日確認）
               </p>
             </>
           ),
