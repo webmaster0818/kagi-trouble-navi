@@ -166,6 +166,7 @@ export default function Page() {
         { href: "/suitcase-kagi-funshitsu/", label: "スーツケースの鍵をなくしたとき", desc: "メーカーの窓口と確認すること" },
         { href: "/tenpo-office-kagi-kanri/", label: "店舗・オフィスの鍵管理", desc: "複数人で使う鍵の管理方法" },
         { href: "/key-box-kanri/", label: "キーボックスでの鍵管理", desc: "物理鍵の保管・共有の基礎知識" },
+        { href: "/takuhai-box-akanai/", label: "宅配ボックスが開かないとき", desc: "ダイヤル式・暗証番号式・カード式の確認点" },
       ]}
     />
   );

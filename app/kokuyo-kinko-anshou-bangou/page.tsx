@@ -163,6 +163,7 @@ export default function Page() {
         { href: "/kinko-shobun/", label: "開かない金庫・古い金庫の処分方法", desc: "回収ルートと注意点" },
         { href: "/genkan-anshou-bangou/", label: "暗証番号式の玄関の鍵（テンキー錠）", desc: "仕組みと使うときの注意" },
         { href: "/denshijou-denchigire/", label: "電子錠の電池切れ対処法", desc: "非常給電と機械キー" },
+        { href: "/taika-kinko-katei/", label: "家庭用の耐火金庫の選び方", desc: "耐火時間・製造後の年数・持ち去り対策" },
       ]}
     />
   );

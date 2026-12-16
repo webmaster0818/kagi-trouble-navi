@@ -170,6 +170,7 @@ export default function Page() {
         { href: "/katteguchi-mado-bouhan/", label: "勝手口・窓の鍵の防犯対策", desc: "クレセント錠と補助錠の基礎知識" },
         { href: "/hojo-jou/", label: "補助錠の選び方", desc: "ワンドア・ツーロックの考え方" },
         { href: "/guremon-jou/", label: "グレモン錠とは", desc: "たてすべり出し窓などのハンドル交換部品" },
+        { href: "/bouhan-glass/", label: "防犯ガラスとは", desc: "中間膜の厚さと網入り・強化ガラスとの違い" },
       ]}
     />
   );

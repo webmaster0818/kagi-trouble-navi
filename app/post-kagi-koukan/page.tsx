@@ -148,6 +148,7 @@ export default function Page() {
         { href: "/monooki-kagi-koukan/", label: "物置の鍵交換", desc: "メーカー別の窓口" },
         { href: "/locker-kagi-funshitsu/", label: "ロッカーの鍵の紛失", desc: "管理者への連絡" },
         { href: "/key-box-kanri/", label: "キーボックスの管理", desc: "鍵の保管と受け渡し" },
+        { href: "/takuhai-box-akanai/", label: "宅配ボックスが開かないとき", desc: "ダイヤル式・暗証番号式・カード式の確認点" },
       ]}
     />
   );

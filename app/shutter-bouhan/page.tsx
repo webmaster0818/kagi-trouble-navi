@@ -169,6 +169,7 @@ export default function Page() {
         { href: "/kodate-bouhan/", label: "戸建ての防犯対策", desc: "侵入口別の割合と優先順位" },
         { href: "/katteguchi-mado-bouhan/", label: "勝手口・窓の鍵の防犯対策", desc: "クレセント錠と補助錠" },
         { href: "/tenpo-office-kagi-kanri/", label: "店舗・オフィスの鍵管理", desc: "複数人で使う鍵の管理方法" },
+        { href: "/amado-kagi/", label: "雨戸の鍵と防犯", desc: "上下2か所の錠と外れ止めの確認" },
       ]}
     />
   );

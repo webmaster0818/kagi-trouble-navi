@@ -92,6 +92,8 @@ const relatedLinks = [
   { href: "/kodate-bouhan/", label: "戸建ての防犯対策", desc: "侵入口別の無締り・ガラス破りの割合" },
   { href: "/guremon-jou/", label: "グレモン錠（グレモンハンドル）とは", desc: "すべり出し窓のハンドルと交換部品" },
   { href: "/shutter-bouhan/", label: "シャッターの防犯対策", desc: "錠の数・中柱・電動スイッチの確認点" },
+  { href: "/mengoushi-bouhan/", label: "面格子の防犯対策", desc: "取り付け部とねじ、小窓の大きさの目安" },
+  { href: "/bouhan-glass/", label: "防犯ガラスとは", desc: "中間膜の厚さと網入り・強化ガラスとの違い" },
 ];
 
 const faqLd = {

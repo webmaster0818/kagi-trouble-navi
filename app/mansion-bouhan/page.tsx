@@ -161,6 +161,7 @@ export default function Page() {
         { href: "/tomozure/", label: "共連れとは", desc: "オートロックで後ろから入られる侵入の防ぎ方" },
         { href: "/bunjo-mansion-kagi-koukan/", label: "分譲マンションの鍵交換", desc: "管理規約での錠の扱い" },
         { href: "/kodate-bouhan/", label: "戸建ての防犯対策", desc: "窓と玄関の侵入口別データ" },
+        { href: "/mengoushi-bouhan/", label: "面格子の防犯対策", desc: "取り付け部とねじ、小窓の大きさの目安" },
       ]}
     />
   );

@@ -142,6 +142,8 @@ export default function Page() {
         { href: "/mansion-bouhan/", label: "マンションの防犯対策", desc: "玄関と合鍵の管理" },
         { href: "/akisu-shitami/", label: "空き巣の下見で見られるところ", desc: "留守と入りやすさの確認表" },
         { href: "/shutter-bouhan/", label: "シャッターの防犯対策", desc: "錠の数・中柱・電動スイッチの確認点" },
+        { href: "/bouhan-glass/", label: "防犯ガラスとは", desc: "中間膜の厚さと網入り・強化ガラスとの違い" },
+        { href: "/amado-kagi/", label: "雨戸の鍵と防犯", desc: "上下2か所の錠と外れ止めの確認" },
       ]}
     />
   );

@@ -90,6 +90,7 @@ const relatedLinks = [
   { href: "/kagi-shobun/", label: "不要になった鍵の処分方法", desc: "古い鍵・合鍵の安全な捨て方" },
   { href: "/kagi-funshitsu/", label: "鍵をなくしたときの対処法", desc: "金庫の鍵の紛失時もまずこちら" },
   { href: "/ryokin-index/", label: "鍵サービスの料金インデックス", desc: "サービス別の料金の目安を一覧で確認" },
+  { href: "/taika-kinko-katei/", label: "家庭用の耐火金庫の選び方", desc: "耐火時間・製造後の年数・持ち去り対策" },
 ];
 
 const faqLd = {
