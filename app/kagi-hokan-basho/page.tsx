@@ -161,6 +161,7 @@ export default function Page() {
       related={[
         { href: "/key-number-aikagi/", label: "鍵番号と合鍵", desc: "番号から合鍵を作れるか" },
         { href: "/key-box-kanri/", label: "キーボックスでの鍵管理", desc: "受け渡しを無人化するときの注意" },
+        { href: "/reform-kagi-azukeru/", label: "リフォーム業者に鍵を預けるとき", desc: "預かり記録と工事後の確認" },
         { href: "/kagi-funshitsu/", label: "鍵をなくしたときの対処", desc: "届出と交換の判断" },
         { href: "/akisu-shinnyu-teguchi/", label: "空き巣の侵入手口と対策", desc: "無締りと錠の対策" },
       ]}

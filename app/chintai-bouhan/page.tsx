@@ -96,6 +96,8 @@ const relatedLinks = [
   { href: "/hojo-jou/", label: "補助錠の選び方とワンドアツーロック", desc: "工事不要タイプの選び方も解説" },
   { href: "/akisu-shinnyu-teguchi/", label: "空き巣の侵入手口と鍵の関係", desc: "無締り・ガラス破りなど手口別の対策" },
   { href: "/mansion-bouhan/", label: "マンションの防犯対策", desc: "玄関からの侵入と合鍵の管理" },
+  { href: "/ooya-katte-ni-hairu/", label: "大家が勝手に部屋に入るのは認められる？", desc: "承諾が要る場合と緊急時の例外" },
+  { href: "/sharehouse-kagi/", label: "シェアハウスの鍵", desc: "個室の鍵と玄関の施錠ルール" },
   { href: "/door-scope-bouhan/", label: "ドアスコープの防犯対策", desc: "室内側のカバーでのぞき見を防ぐ" },
   { href: "/doorknob-gachagacha/", label: "ドアノブをガチャガチャされたとき", desc: "開けずに110番・#9110" },
   { href: "/smart-lock/", label: "スマートロックの基礎知識", desc: "貼り付け型の仕組みと注意点" },

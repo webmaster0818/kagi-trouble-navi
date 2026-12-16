@@ -91,6 +91,7 @@ const relatedLinks = [
   { href: "/kagi-funshitsu/", label: "鍵をなくしたときの対処法", desc: "金庫の鍵の紛失時もまずこちら" },
   { href: "/ryokin-index/", label: "鍵サービスの料金インデックス", desc: "サービス別の料金の目安を一覧で確認" },
   { href: "/taika-kinko-katei/", label: "家庭用の耐火金庫の選び方", desc: "耐火時間・製造後の年数・持ち去り対策" },
+  { href: "/boudou-kinko/", label: "防盗金庫とは", desc: "TL・TRTLの等級と認定品の数" },
 ];
 
 const faqLd = {

@@ -96,6 +96,7 @@ const relatedLinks = [
   { href: "/genkan-kagi-koukan-dokoni/", label: "玄関の鍵交換はどこに頼む？", desc: "住まい別の連絡先と依頼先の違い" },
   { href: "/bunjo-mansion-kagi-koukan/", label: "分譲マンションの玄関の鍵交換", desc: "管理規約での扱いとオートロック連動の鍵" },
   { href: "/danchi-kagi-koukan/", label: "団地（UR賃貸）の鍵交換", desc: "模様替えの申請と紛失時・退去時の費用" },
+  { href: "/ooya-katte-ni-hairu/", label: "大家が勝手に部屋に入るのは認められる？", desc: "標準契約書の立入りの条件" },
   { href: "/change-key-system/", label: "チェンジキーシステムとは", desc: "シリンダーを替えずに前の鍵を無効にする仕組み" },
   { href: "/post-kagi-koukan/", label: "ポスト（郵便受け）の鍵交換", desc: "集合ポストは管理会社・所有者へ" },
 ];

@@ -166,6 +166,7 @@ export default function Page() {
       related={[
         { href: "/kinko-kaijo/", label: "金庫が開かない時の対処法", desc: "電池切れ・番号忘れ・鍵紛失" },
         { href: "/kinko-shobun/", label: "古い金庫の処分方法", desc: "回収ルートと注意点" },
+        { href: "/boudou-kinko/", label: "防盗金庫とは", desc: "TL・TRTLの等級と認定品の数" },
         { href: "/kokuyo-kinko-anshou-bangou/", label: "コクヨの金庫の暗証番号", desc: "番号を忘れたときの確認先" },
         { href: "/ryokou-bouhan/", label: "旅行中の防犯対策", desc: "留守にする前の鍵と貴重品" },
       ]}
