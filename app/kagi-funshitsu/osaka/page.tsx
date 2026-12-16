@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import SimpleArticle, { Ext, type Faq } from "@/components/SimpleArticle";
 
 const PATH = "/kagi-funshitsu/osaka/";
-const TITLE = "大阪で鍵をなくしたら｜大阪府警の落とし物公開情報と遺失届の出し方";
+const TITLE = "大阪で鍵をなくしたら｜遺失届の出し方と落とし物の探し方（大阪府警察・警察庁ポータル）";
 const DESC =
   "大阪府内で鍵をなくしたときの警察での手続きを、大阪府警察と警察庁の公式ページで確認しました。2026年11月9日から、遺失届は警察庁の「警察国民向けポータル」でオンライン申請もできます。" +
   "府警の「落とし物公開情報」は11月30日で終了と告知されており、検索もポータルで行います（2026年12月16日確認）。";
