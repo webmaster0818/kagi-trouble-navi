@@ -3,11 +3,13 @@ import Link from "next/link";
 import Image from "next/image";
 import type { Metadata } from "next";
 import { AffBanner, AffText, hasAff } from "@/components/AffLink";
+import AreaLocalFacts from "@/components/AreaLocalFacts";
+import facts from "@/data/areaFacts/kawanishi.json";
 
 const SITE = "https://kagi-trouble-navi.com";
 const PATH = "/area/kawanishi/";
-const UPDATED = "2026年11月28日";
-const UPDATED_ISO = "2026-11-28";
+const UPDATED = "2026年12月17日";
+const UPDATED_ISO = "2026-12-17";
 
 export const metadata: Metadata = {
   title: {
@@ -354,9 +356,10 @@ export default function AreaPageKawanishi() {
     { href: "#meikaku", label: "5｜料金を事前に確認したい場合" },
     { href: "#jisha", label: "6｜自社スタッフによる対応を希望する場合" },
     { href: "#kawanishi-tips", label: "7｜川西市で鍵業者に依頼する前の確認事項（交換する錠を「今と同じ型」にするか「別の型」にするかの判断と、取り付け寸法による制約）" },
-    { href: "#erabikata", label: "8｜鍵業者の選び方" },
-    { href: "#faq", label: "9｜川西市の鍵業者でよくある質問" },
-    { href: "#matome", label: "10｜まとめ" },
+    { href: "#chiiki", label: `8｜${facts.title}` },
+    { href: "#erabikata", label: "9｜鍵業者の選び方" },
+    { href: "#faq", label: "10｜川西市の鍵業者でよくある質問" },
+    { href: "#matome", label: "11｜まとめ" },
   ];
 
   return (
@@ -714,8 +717,12 @@ export default function AreaPageKawanishi() {
             交換後のことも考慮が必要です。<Hl>同じ型で交換すると、同程度の年数が経過した時点で再び同じ相談をすることになります</Hl>。別の型に交換すると初期費用は増えますが、その分、選べる性能の幅が広がります。鍵の複製のしにくさを重視する場合は、鍵の面にくぼみが並んだ構造のものが候補となり、部品を追加して補う方法もあります。どこまでの性能を求めるかは各家庭の事情によりますが、寸法の制約の中で何を選べるのかを業者に確認してから決めることをおすすめします。複雑な鍵の特徴は<Link href="/dimple-key/" className="text-primary underline">ディンプルキーの解説</Link>、部品を足す選択肢は<Link href="/hojo-jou/" className="text-primary underline">補助錠の選び方</Link>にまとめています。
           </p>
 
+          {/* 8｜市区の公式情報 */}
+          <H2 id="chiiki" num="8">{facts.title}</H2>
+          <AreaLocalFacts facts={facts} checked="2026年12月17日" />
+
           {/* 7｜選び方 */}
-          <H2 id="erabikata" num="8">川西市の鍵業者の選び方</H2>
+          <H2 id="erabikata" num="9">川西市の鍵業者の選び方</H2>
           <p className="leading-loose mb-6">
             鍵業者を選ぶ際は、次の4つの手順で確認することをおすすめします。錠の交換は、寸法の確認が済んでいるかどうかで進め方が変わります。
           </p>
@@ -733,7 +740,7 @@ export default function AreaPageKawanishi() {
           </p>
 
           {/* 8｜FAQ */}
-          <H2 id="faq" num="9">川西市の鍵業者でよくある質問</H2>
+          <H2 id="faq" num="10">川西市の鍵業者でよくある質問</H2>
           <div className="space-y-4">
             {faqs.map((f) => (
               <div key={f.q} className="rounded-[2px] border border-border">
@@ -758,7 +765,7 @@ export default function AreaPageKawanishi() {
           </div>
 
           {/* 9｜まとめ */}
-          <H2 id="matome" num="10">まとめ</H2>
+          <H2 id="matome" num="11">まとめ</H2>
           <p className="leading-loose mb-4">
             川西市で鍵開け・鍵交換を依頼できる主要4社を、一次確認した料金・受付時間・運営会社の情報で比較しました。到着の早さを重視する場合はカギ110番、深夜・早朝の受付を重視する場合はカギ110番・鍵のレスキュー、料金の明確さを重視する場合は鍵のレスキューというように、目的によって適した業者は異なります。
           </p>

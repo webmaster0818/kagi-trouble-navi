@@ -1,0 +1,85 @@
+{
+ "slug": "shibuya-ku",
+ "title": "渋谷区の3つの警察署の分担と、鍵・スマートロックの補助",
+ "blocks": [
+  {
+   "h3": "原宿は原宿署、初台と笹塚は代々木署",
+   "paras": [
+    "渋谷区は渋谷・原宿・代々木の3つの警察署が受け持ちます。代々木という町名でも、1・2丁目は原宿警察署、3〜5丁目は代々木警察署です。神南は1丁目が渋谷署、2丁目が代々木署に分かれます。",
+    "神宮前5・6丁目は、番地によって渋谷署と原宿署のどちらかになります。5丁目34〜53番と6丁目15〜27番は渋谷署です。"
+   ],
+   "table": {
+    "head": [
+     "警察署",
+     "電話",
+     "主な町"
+    ],
+    "rows": [
+     [
+      "渋谷警察署",
+      "03-3498-0110",
+      "渋谷、道玄坂、宇田川町、恵比寿、恵比寿西、恵比寿南、広尾、東、代官山町、松濤"
+     ],
+     [
+      "原宿警察署",
+      "03-3408-0110",
+      "神宮前1〜4丁目、千駄ケ谷、代々木1・2丁目"
+     ],
+     [
+      "代々木警察署",
+      "03-3375-0110",
+      "初台、本町、幡ケ谷、笹塚、西原、上原、富ケ谷、代々木3〜5丁目"
+     ]
+    ]
+   },
+   "sources": [
+    {
+     "label": "警視庁「渋谷区（住所から検索）」",
+     "url": "https://www.keishicho.metro.tokyo.lg.jp/about_mpd/shokai/ichiran/kensaku/shibuya.html"
+    },
+    {
+     "label": "警視庁渋谷警察署「所在地・管轄区」",
+     "url": "https://www.keishicho.metro.tokyo.lg.jp/about_mpd/shokai/ichiran/kankatsu/shibuya/ps_info.html"
+    },
+    {
+     "label": "警視庁原宿警察署「所在地・管轄区」",
+     "url": "https://www.keishicho.metro.tokyo.lg.jp/about_mpd/shokai/ichiran/kankatsu/harajuku/ps_info.html"
+    },
+    {
+     "label": "警視庁代々木警察署「所在地・管轄区」",
+     "url": "https://www.keishicho.metro.tokyo.lg.jp/about_mpd/shokai/ichiran/kankatsu/yoyogi/ps_info.html"
+    }
+   ]
+  },
+  {
+   "h3": "賃貸の建物は、大家や管理会社も補助を申請できる",
+   "paras": [
+    "渋谷区の防犯機器等購入費用の補助は、防犯性の高い鍵・補助錠・スマートロックを対象品目の例に挙げています。補助額は費用の2分の1、1申請あたり2万円までで、申請期間は令和9年2月28日までです。予算額に達すると、その時点で受付が終わります。",
+    "区民本人のほか、区内の共同住宅を管理または所有する人も、同じ建物につき1回申請できます。賃貸の部屋で錠を替えたいときは、大家や管理会社がこの補助を使えるかを相談の材料にできます。"
+   ],
+   "sources": [
+    {
+     "label": "渋谷区「防犯機器等購入費用の補助について」",
+     "url": "https://www.city.shibuya.tokyo.jp/bosai/bohan/bohan-torikumi/bohankikihojo.html"
+    }
+   ]
+  },
+  {
+   "h3": "区のパトロール車は、24時間365日区内を回る",
+   "paras": [
+    "渋谷区は、青色防犯灯を付けたパトロール車「ハチパト」で、24時間365日、区内全域を巡回しています。渋谷駅の周辺では毎晩、徒歩のパトロールも行っています。",
+    "区内の侵入窃盗は、令和8年1月から11月までの累計で61件、うち空き巣が15件、出店荒しが27件でした。令和7年の1年間は99件で、空き巣が21件、出店荒しが48件です（いずれも公表時点の暫定値）。"
+   ],
+   "sources": [
+    {
+     "label": "渋谷区「防犯対策」",
+     "url": "https://www.city.shibuya.tokyo.jp/bosai/bohan/bohan-torikumi/bohantaisaku.html"
+    },
+    {
+     "label": "警視庁「区市町村の町丁別、罪種別及び手口別認知件数」",
+     "url": "https://www.keishicho.metro.tokyo.lg.jp/about_mpd/jokyo_tokei/jokyo/ninchikensu.html"
+    }
+   ]
+  }
+ ]
+}

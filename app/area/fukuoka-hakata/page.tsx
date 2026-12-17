@@ -3,11 +3,13 @@ import Link from "next/link";
 import Image from "next/image";
 import type { Metadata } from "next";
 import { AffBanner, AffText, hasAff } from "@/components/AffLink";
+import AreaLocalFacts from "@/components/AreaLocalFacts";
+import facts from "@/data/areaFacts/fukuoka-hakata.json";
 
 const SITE = "https://kagi-trouble-navi.com";
 const PATH = "/area/fukuoka-hakata/";
-const UPDATED = "2026年11月27日";
-const UPDATED_ISO = "2026-11-27";
+const UPDATED = "2026年12月17日";
+const UPDATED_ISO = "2026-12-17";
 
 export const metadata: Metadata = {
   title: {
@@ -334,9 +336,10 @@ export default function AreaFukuokaHakataPage() {
     { href: "#meikaku", label: "4｜料金を事前に確認したい場合" },
     { href: "#jisha", label: "5｜自社スタッフによる対応を希望する場合" },
     { href: "#tips", label: "6｜博多区で鍵業者に依頼する前の確認事項（移動中の鍵が荷物のどこにあるかの確認）" },
-    { href: "#erabikata", label: "7｜鍵業者の選び方" },
-    { href: "#faq", label: "8｜博多区の鍵業者でよくある質問" },
-    { href: "#matome", label: "9｜まとめ" },
+    { href: "#chiiki", label: `7｜${facts.title}` },
+    { href: "#erabikata", label: "8｜鍵業者の選び方" },
+    { href: "#faq", label: "9｜博多区の鍵業者でよくある質問" },
+    { href: "#matome", label: "10｜まとめ" },
   ];
 
   return (
@@ -619,8 +622,12 @@ export default function AreaFukuokaHakataPage() {
             帰りの便や列車が決まっている場合は、<Hl>時間から逆算して対応する</Hl>ことも必要です。自宅の鍵を移動中に紛失した可能性が高い場合は、帰宅してから動き出すより、離れているうちに立ち寄り先や交通機関の遺失物窓口へ連絡を入れておくほうが早く進みます。<Hl>帰宅時に家へ入れないと分かっている場合は、到着時刻に合わせて管理会社や鍵業者へ事前に相談</Hl>しておくと、深夜に玄関前で困る事態を避けられます。初動は<Link href="/kagi-funshitsu/" className="text-primary underline">鍵をなくしたときの対処</Link>、交換の判断は<Link href="/kagi-koukan-timing/" className="text-primary underline">鍵交換のタイミング</Link>にまとめています。
           </p>
 
+          {/* 7｜市区の公式情報 */}
+          <H2 id="chiiki" num="7">{facts.title}</H2>
+          <AreaLocalFacts facts={facts} checked="2026年12月17日" />
+
           {/* 7｜選び方 */}
-          <H2 id="erabikata" num="7">博多区の鍵業者の選び方</H2>
+          <H2 id="erabikata" num="8">博多区の鍵業者の選び方</H2>
           <p className="leading-loose mb-6">
             鍵業者を選ぶ際は、次の4つの手順で確認することをおすすめします。移動の予定が迫っている場面ほど即決しがちですが、窓口の確認を先に済ませておくことで、無駄な手配を防げます。
           </p>
@@ -638,7 +645,7 @@ export default function AreaFukuokaHakataPage() {
           </p>
 
           {/* 8｜FAQ */}
-          <H2 id="faq" num="8">博多区の鍵業者でよくある質問</H2>
+          <H2 id="faq" num="9">博多区の鍵業者でよくある質問</H2>
           <div className="space-y-4">
             {faqs.map((f) => (
               <div key={f.q} className="rounded-[2px] border border-border">
@@ -663,7 +670,7 @@ export default function AreaFukuokaHakataPage() {
           </div>
 
           {/* 9｜まとめ */}
-          <H2 id="matome" num="9">まとめ</H2>
+          <H2 id="matome" num="10">まとめ</H2>
           <p className="leading-loose mb-4">
             福岡市博多区で鍵開け・鍵交換を依頼できる主要4社を、一次確認した料金・受付時間・運営会社の情報で比較しました。到着の早さを重視する場合はカギ110番、深夜・早朝の受付を重視する場合はカギ110番・鍵のレスキュー、料金の明確さを重視する場合は鍵のレスキューというように、目的によって適した業者は異なります。
           </p>

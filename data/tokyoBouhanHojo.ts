@@ -31,6 +31,8 @@ export type WardHojo = {
   unit?: "区" | "市"; // 未指定は「区」
   checked?: string; // 公式ページの確認日（未指定は HOJO_CHECKED）
   checkedIso?: string;
+  publishedIso?: string; // 子ページの公開日（未指定は checkedIso）
+  closed?: boolean; // 今年度の受付が終了した制度
 };
 
 export const WARD_HOJO: WardHojo[] = [
@@ -309,13 +311,18 @@ export const WARD_HOJO: WardHojo[] = [
     ward: "足立区",
     program: "令和8年度足立区防犯対策補助事業",
     url: "https://www.city.adachi.tokyo.jp/kikikanri/bosai/bohan/reiwa8bouhanhojyokin.html",
-    pageUpdated: "2026年9月28日",
+    pageTitle: "令和8年度足立区防犯対策補助事業の実施について",
+    pageUpdated: "2026年12月15日",
     lockCovered: "yes",
     lockItems: "防犯性能の高い玄関錠の取付け又は交換（ディンプルキー、電子錠及び指紋認証錠に限る）",
     rate: "3分の2（玄関錠）",
     cap: "3万3,300円（玄関錠）",
-    period: "令和8年5月11日から受付（予算がなくなり次第終了）",
-    note: "9月28日時点で申請額が予算の半分に到達と案内",
+    period: "受付終了（令和8年12月15日17時15分で終了）",
+    note: "令和9年度の実施は「未定」と案内（2026年12月17日確認）",
+    checked: "2026年12月17日",
+    checkedIso: "2026-12-17",
+    publishedIso: "2026-11-01",
+    closed: true,
     subPage: "/area/adachi-ku/bouhan-hojo/",
   },
   {

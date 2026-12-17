@@ -27,7 +27,7 @@ const faqs = [
   },
   {
     q: "申請の期限が早いのはどの区ですか？",
-    a: "2026年11月1日時点で、大田区・世田谷区・杉並区の申請期限が令和8年12月28日で最も早く、次いで千代田区・目黒区の令和9年1月29日（中野区は同日までに購入・設置が完了したものが対象）、新宿区・豊島区の1月31日です。墨田区と足立区は区のページに受付の終了日がなく、予算に達した時点で終了するとしており、足立区は9月28日時点で申請額が予算の半分に達したと案内しています。",
+    a: "2026年11月1日時点で、大田区・世田谷区・杉並区の申請期限が令和8年12月28日で最も早く、次いで千代田区・目黒区の令和9年1月29日（中野区は同日までに購入・設置が完了したものが対象）、新宿区・豊島区の1月31日です。墨田区は区のページに受付の終了日がなく、予算に達した時点で終了するとしています。足立区は令和8年12月15日で受付を終了しました（2026年12月17日確認）。",
   },
   {
     q: "令和7年度に補助を受けた場合はどうなりますか？",
@@ -56,7 +56,7 @@ const articleLd = {
   author: { "@type": "Organization", name: "鍵トラブルナビ編集部" },
   publisher: { "@type": "Organization", name: "鍵トラブルナビ" },
   datePublished: HOJO_CHECKED_ISO,
-  dateModified: TAMA_CHECKED_ISO,
+  dateModified: "2026-12-17",
 };
 
 function Ext({ href, children }: { href: string; children: React.ReactNode }) {
@@ -87,7 +87,7 @@ export default function BouhanHojoTokyoPage() {
 
         <article className="max-w-5xl mx-auto px-4 sm:px-6 py-10">
           <h1 className="text-2xl sm:text-3xl font-bold text-text-primary mb-4 leading-snug">{TITLE}</h1>
-          <p className="text-sm text-text-muted mb-6">最終更新日：{TAMA_CHECKED}（多摩6市を追加・各市の公式ページを同日に確認。東京都と23区は{HOJO_CHECKED}に確認）</p>
+          <p className="text-sm text-text-muted mb-6">最終更新日：2026年12月17日（足立区の受付終了を反映。多摩6市は{TAMA_CHECKED}、東京都と足立区以外の22区は{HOJO_CHECKED}に確認）</p>
 
           <div className="bg-primary/5 border border-primary/20 rounded-2xl p-5 sm:p-6 mb-10">
             <p className="font-bold text-primary mb-2">
@@ -155,7 +155,7 @@ export default function BouhanHojoTokyoPage() {
             </table>
           </div>
           <p className="text-xs text-text-muted leading-relaxed mb-10">
-            出典：各区の公式ページ（表の「区の公式」リンク先、いずれも{HOJO_CHECKED}確認）。港区の品目は区の「助成対象品目」PDF、新宿区の品目は区の「対象となる防犯対策用品とは」PDF、墨田区の品目は区のページの「補助対象物品 定義・要件一覧」で確認しました。港区は助成率4分の3・上限4万円で、費用を支払った日から90日以内の申請が必要です。
+            出典：各区の公式ページ（表の「区の公式」リンク先、足立区は2026年12月17日、ほかは{HOJO_CHECKED}確認）。港区の品目は区の「助成対象品目」PDF、新宿区の品目は区の「対象となる防犯対策用品とは」PDF、墨田区の品目は区のページの「補助対象物品 定義・要件一覧」で確認しました。港区は助成率4分の3・上限4万円で、費用を支払った日から90日以内の申請が必要です。
           </p>
 
           <h2 className="text-xl font-bold text-text-primary mb-4">区ごとの違いで特に注意したい点</h2>

@@ -1,0 +1,88 @@
+{
+ "slug": "adachi-ku",
+ "title": "足立区の4つの警察署の受け持ちと、終了した防犯補助",
+ "blocks": [
+  {
+   "h3": "鍵交換の補助は、12月15日で受付を終えた",
+   "paras": [
+    "足立区の令和8年度防犯対策補助事業は、12月15日17時15分で終了しました。玄関錠の取付け・交換も対象だった制度です。これから替える錠には、今年度の補助は使えません。",
+    "令和9年度に行うかどうかを、区は「未定」としています。同じ内容で行う場合の対象は、令和9年4月1日以降に購入した分です。令和9年3月31日以前の購入分は対象外と案内されています。すでに申請した方も、書類が足りないと交付されない場合があります。問い合わせ先は防犯活動支援係（03-3880-5435）です。"
+   ],
+   "sources": [
+    {
+     "label": "足立区「令和8年度足立区防犯対策補助事業の実施について」（更新日 2026年12月15日）",
+     "url": "https://www.city.adachi.tokyo.jp/kikikanri/bosai/bohan/reiwa8bouhanhojyokin.html"
+    }
+   ]
+  },
+  {
+   "h3": "千住・西新井・竹の塚・綾瀬の4署で区内を分担",
+   "paras": [
+    "鍵を落としたとき、警視庁は心当たりの施設や最寄りの警察署・交番へ問い合わせるよう案内しています。区内の受け持ちは次のとおりです。"
+   ],
+   "table": {
+    "head": [
+     "警察署",
+     "電話",
+     "主な町"
+    ],
+    "rows": [
+     [
+      "千住警察署",
+      "03-3879-0110",
+      "千住の各町、日ノ出町、柳原"
+     ],
+     [
+      "西新井警察署",
+      "03-3852-0110",
+      "西新井、梅島、梅田、島根、関原、本木、江北、鹿浜、新田、谷在家、六月"
+     ],
+     [
+      "竹の塚警察署",
+      "03-3850-0110",
+      "竹の塚、伊興、舎人、入谷、古千谷、保木間、花畑、南花畑"
+     ],
+     [
+      "綾瀬警察署",
+      "03-3620-0110",
+      "綾瀬、東綾瀬、西綾瀬、青井、弘道、中央本町、大谷田、佐野、六木、六町"
+     ]
+    ]
+   },
+   "sources": [
+    {
+     "label": "警視庁「足立区（住所から検索）」",
+     "url": "https://www.keishicho.metro.tokyo.lg.jp/about_mpd/shokai/ichiran/kensaku/adachi.html"
+    },
+    {
+     "label": "警視庁千住警察署「所在地・管轄区」",
+     "url": "https://www.keishicho.metro.tokyo.lg.jp/about_mpd/shokai/ichiran/kankatsu/senju/ps_info.html"
+    },
+    {
+     "label": "警視庁西新井警察署「所在地・管轄区」",
+     "url": "https://www.keishicho.metro.tokyo.lg.jp/about_mpd/shokai/ichiran/kankatsu/nishiarai/ps_info.html"
+    },
+    {
+     "label": "警視庁竹の塚警察署「所在地・管轄区」",
+     "url": "https://www.keishicho.metro.tokyo.lg.jp/about_mpd/shokai/ichiran/kankatsu/takenotsuka/ps_info.html"
+    },
+    {
+     "label": "警視庁綾瀬警察署「所在地・管轄区」",
+     "url": "https://www.keishicho.metro.tokyo.lg.jp/about_mpd/shokai/ichiran/kankatsu/ayase/ps_info.html"
+    }
+   ]
+  },
+  {
+   "h3": "令和8年は空き巣が22件、出店荒しが26件",
+   "paras": [
+    "足立区の侵入窃盗の認知件数は、令和8年1月から11月までの累計で90件でした。内訳は空き巣22件、忍込み4件、居空き2件、出店荒し26件、事務所荒し6件などです。令和7年の1年間は136件で、空き巣が44件、忍込みが19件を占めました。いずれも公表時点の暫定値です。"
+   ],
+   "sources": [
+    {
+     "label": "警視庁「区市町村の町丁別、罪種別及び手口別認知件数」",
+     "url": "https://www.keishicho.metro.tokyo.lg.jp/about_mpd/jokyo_tokei/jokyo/ninchikensu.html"
+    }
+   ]
+  }
+ ]
+}

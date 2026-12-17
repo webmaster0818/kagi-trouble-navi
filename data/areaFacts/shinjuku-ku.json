@@ -1,0 +1,101 @@
+{
+ "slug": "shinjuku-ku",
+ "title": "新宿区の警察署は番地で分かれる｜新宿3丁目・歌舞伎町の担当",
+ "blocks": [
+  {
+   "h3": "新宿3丁目は、17番と31番の中でも署が変わる",
+   "paras": [
+    "新宿駅の東側は、新宿警察署と四谷警察署の境目です。新宿3丁目では、1〜16番、17番1〜2号、30番、31番1〜2号、32番が四谷署の担当です。17番3〜24号、18〜29番、31番3〜9号、33〜38番は新宿署が受け持ちます。歌舞伎町1丁目は1番だけが四谷署で、2〜30番と歌舞伎町2丁目は新宿署です。",
+    "飲食店で鍵をなくしたときは、店の住所を番地まで控えておくと、どちらの署か判断できます。警視庁は、心当たりの施設や最寄りの警察署・交番への問い合わせを案内しています。"
+   ],
+   "sources": [
+    {
+     "label": "警視庁「新宿区（住所から検索）」",
+     "url": "https://www.keishicho.metro.tokyo.lg.jp/about_mpd/shokai/ichiran/kensaku/shinjuku.html"
+    },
+    {
+     "label": "警視庁新宿警察署「所在地・管轄区」",
+     "url": "https://www.keishicho.metro.tokyo.lg.jp/about_mpd/shokai/ichiran/kankatsu/shinjuku/ps_info.html"
+    },
+    {
+     "label": "警視庁四谷警察署「所在地・管轄区」",
+     "url": "https://www.keishicho.metro.tokyo.lg.jp/about_mpd/shokai/ichiran/kankatsu/yotsuya/ps_info.html"
+    }
+   ]
+  },
+  {
+   "h3": "高田馬場は戸塚署、神楽坂は牛込署",
+   "paras": [
+    "区内の4つの警察署の電話と、主な受け持ちは次のとおりです。上落合1丁目30番は中野警察署の管轄です。"
+   ],
+   "table": {
+    "head": [
+     "警察署",
+     "電話",
+     "主な町"
+    ],
+    "rows": [
+     [
+      "新宿警察署（西新宿）",
+      "03-3346-0110",
+      "西新宿、北新宿、大久保、百人町1〜3丁目、歌舞伎町2丁目、新宿6・7丁目"
+     ],
+     [
+      "四谷警察署（左門町）",
+      "03-3357-0110",
+      "新宿1・2丁目、四谷、若葉、荒木町、信濃町、内藤町"
+     ],
+     [
+      "牛込警察署（南山伏町）",
+      "03-3269-0110",
+      "神楽坂、市谷の各町、早稲田鶴巻町、戸山1・2丁目、原町、矢来町"
+     ],
+     [
+      "戸塚警察署（西早稲田）",
+      "03-3207-0110",
+      "高田馬場、下落合、中落合、西落合、上落合、中井、百人町4丁目"
+     ]
+    ]
+   },
+   "sources": [
+    {
+     "label": "警視庁新宿警察署「所在地・管轄区」",
+     "url": "https://www.keishicho.metro.tokyo.lg.jp/about_mpd/shokai/ichiran/kankatsu/shinjuku/ps_info.html"
+    },
+    {
+     "label": "警視庁四谷警察署「所在地・管轄区」",
+     "url": "https://www.keishicho.metro.tokyo.lg.jp/about_mpd/shokai/ichiran/kankatsu/yotsuya/ps_info.html"
+    },
+    {
+     "label": "警視庁牛込警察署「所在地・管轄区」",
+     "url": "https://www.keishicho.metro.tokyo.lg.jp/about_mpd/shokai/ichiran/kankatsu/ushigome/ps_info.html"
+    },
+    {
+     "label": "警視庁戸塚警察署「所在地・管轄区」",
+     "url": "https://www.keishicho.metro.tokyo.lg.jp/about_mpd/shokai/ichiran/kankatsu/totsuka/ps_info.html"
+    },
+    {
+     "label": "警視庁「新宿区（住所から検索）」",
+     "url": "https://www.keishicho.metro.tokyo.lg.jp/about_mpd/shokai/ichiran/kensaku/shinjuku.html"
+    }
+   ]
+  },
+  {
+   "h3": "令和7年の侵入窃盗は184件、前年より38件増えた",
+   "paras": [
+    "新宿区の資料では、令和7年の侵入窃盗は184件で、前年から38件（26.0%）増えました。手口別では出店荒しが75件で25件増、空き巣は39件で4件減、忍込みは5件で3件増です。",
+    "令和8年は11月までの累計で164件、このうち空き巣が35件、出店荒しが57件です（警視庁の集計・公表時点の暫定値）。店舗の鍵を替える場合も、住まいと同じように補助錠を含めて業者に相談できます。"
+   ],
+   "sources": [
+    {
+     "label": "新宿区「区内の犯罪発生状況」（PDF）",
+     "url": "https://www.city.shinjuku.lg.jp/content/000453265.pdf"
+    },
+    {
+     "label": "警視庁「区市町村の町丁別、罪種別及び手口別認知件数」",
+     "url": "https://www.keishicho.metro.tokyo.lg.jp/about_mpd/jokyo_tokei/jokyo/ninchikensu.html"
+    }
+   ]
+  }
+ ]
+}

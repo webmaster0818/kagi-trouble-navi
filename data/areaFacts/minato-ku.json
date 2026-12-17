@@ -1,0 +1,118 @@
+{
+ "slug": "minato-ku",
+ "title": "港区を受け持つ6つの警察署と、オートロックへの助成",
+ "blocks": [
+  {
+   "h3": "台場と港南5丁目の担当は、江東区にある東京湾岸署",
+   "paras": [
+    "港区内の町は6つの警察署が分担しています。虎ノ門は2丁目の一部だけが赤坂警察署、ほかは愛宕警察署です。海岸と港南も、丁目によって担当の署が変わります。"
+   ],
+   "table": {
+    "head": [
+     "警察署",
+     "電話",
+     "受け持ち"
+    ],
+    "rows": [
+     [
+      "愛宕警察署",
+      "03-3437-0110",
+      "新橋、東新橋、西新橋、虎ノ門（2丁目の一部を除く）、浜松町、芝大門、芝公園、愛宕、海岸1丁目"
+     ],
+     [
+      "三田警察署",
+      "03-3454-0110",
+      "芝、芝浦、三田、海岸2・3丁目"
+     ],
+     [
+      "高輪警察署",
+      "03-3440-0110",
+      "高輪、白金、白金台、港南1〜4丁目"
+     ],
+     [
+      "麻布警察署",
+      "03-3479-0110",
+      "六本木、麻布十番、麻布台、西麻布、東麻布、南麻布、元麻布"
+     ],
+     [
+      "赤坂警察署",
+      "03-3475-0110",
+      "赤坂、元赤坂、北青山、南青山、虎ノ門2丁目1・2・10番"
+     ],
+     [
+      "東京湾岸警察署",
+      "03-3570-0110",
+      "台場、港南5丁目"
+     ]
+    ]
+   },
+   "sources": [
+    {
+     "label": "警視庁「港区（住所から検索）」",
+     "url": "https://www.keishicho.metro.tokyo.lg.jp/about_mpd/shokai/ichiran/kensaku/minato.html"
+    },
+    {
+     "label": "警視庁愛宕警察署「所在地・管轄区」",
+     "url": "https://www.keishicho.metro.tokyo.lg.jp/about_mpd/shokai/ichiran/kankatsu/atago/ps_info.html"
+    },
+    {
+     "label": "警視庁赤坂警察署「所在地・管轄区」",
+     "url": "https://www.keishicho.metro.tokyo.lg.jp/about_mpd/shokai/ichiran/kankatsu/akasaka/ps_info.html"
+    },
+    {
+     "label": "警視庁麻布警察署「所在地・管轄区」",
+     "url": "https://www.keishicho.metro.tokyo.lg.jp/about_mpd/shokai/ichiran/kankatsu/azabu/ps_info.html"
+    },
+    {
+     "label": "警視庁三田警察署「所在地・管轄区」",
+     "url": "https://www.keishicho.metro.tokyo.lg.jp/about_mpd/shokai/ichiran/kankatsu/mita/ps_info.html"
+    },
+    {
+     "label": "警視庁高輪警察署「所在地・管轄区」",
+     "url": "https://www.keishicho.metro.tokyo.lg.jp/about_mpd/shokai/ichiran/kankatsu/takanawa/ps_info.html"
+    },
+    {
+     "label": "警視庁東京湾岸警察署「所在地・管轄区」",
+     "url": "https://www.keishicho.metro.tokyo.lg.jp/about_mpd/shokai/ichiran/kankatsu/tokyowangan/ps_info.html"
+    }
+   ]
+  },
+  {
+   "h3": "出店荒しが、令和7年の侵入窃盗83件のうち43件",
+   "paras": [
+    "港区で令和7年に認知された侵入窃盗は83件で、出店荒しが43件、空き巣が14件、事務所荒しが4件でした。令和8年は1月から11月までの累計で74件、出店荒し19件、空き巣17件、事務所荒し4件です（いずれも公表時点の暫定値）。店舗や事務所の鍵を替えるときは、住まいとは別に、閉店後の出入口や裏口の錠も対象に含めて見積もりを取ってください。"
+   ],
+   "sources": [
+    {
+     "label": "警視庁「区市町村の町丁別、罪種別及び手口別認知件数」",
+     "url": "https://www.keishicho.metro.tokyo.lg.jp/about_mpd/jokyo_tokei/jokyo/ninchikensu.html"
+    }
+   ]
+  },
+  {
+   "h3": "マンション共用部のオートロックには別の助成がある",
+   "paras": [
+    "港区には、個人の住まい向けの助成とは別に、共同住宅防犯対策助成事業があります。分譲マンションや賃貸住宅の共用部分に新しく防犯機器を付ける費用が対象で、オートロックシステムも含まれます。助成額は経費総額の2分の1、上限は50万円です。",
+    "問い合わせ先は各地区総合支所の協働推進課で、芝地区は03-3578-3123、麻布地区は03-5114-8802、赤坂地区は03-5413-7272、高輪地区は03-5421-7621、芝浦港南地区は03-6400-0031です。"
+   ],
+   "sources": [
+    {
+     "label": "港区「住まいの防犯対策助成事業」",
+     "url": "https://www.city.minato.tokyo.jp/seikatsuanzen/bosai-anzen/sekatsuanzen/jose/bohantaisaku.html"
+    }
+   ]
+  },
+  {
+   "h3": "ちぃばすの忘れ物は、運行会社の窓口へ",
+   "paras": [
+    "区のコミュニティバス「ちぃばす」に鍵を忘れたときは、運行するフジエクスプレスのちぃばすお客様窓口（03-3455-2213）に問い合わせます。"
+   ],
+   "sources": [
+    {
+     "label": "港区「ちぃばすの忘れ物、定期券販売、ダイヤの遅れ」",
+     "url": "https://www.city.minato.tokyo.jp/koutsuutaisaku/kuse/kocho/faq/toshi/041.html"
+    }
+   ]
+  }
+ ]
+}

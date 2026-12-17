@@ -52,7 +52,7 @@ export default function WardHojoArticle({ w, pagePath, h1, description, answerLe
     description,
     author: { "@type": "Organization", name: "鍵トラブルナビ編集部" },
     publisher: { "@type": "Organization", name: "鍵トラブルナビ" },
-    datePublished: checkedIso,
+    datePublished: w.publishedIso ?? checkedIso,
     dateModified: checkedIso,
   };
 
@@ -106,7 +106,7 @@ export default function WardHojoArticle({ w, pagePath, h1, description, answerLe
           </div>
           <p className="text-xs text-text-muted leading-relaxed mb-10">
             出典：<Ext href={w.url}>{w.ward}公式「{w.pageTitle ?? w.program}」</Ext>
-            {w.pageUpdated ? `（${unit}ページの更新日 ${w.pageUpdated}）` : ""}、{checked}確認。予算に達すると期間内でも受付が終わることがあるため、申請前に{unit}のページで最新の状況を確かめてください。
+            {w.pageUpdated ? `（${unit}ページの更新日 ${w.pageUpdated}）` : ""}、{checked}確認。{w.closed ? `今年度の受付は終了しています。次の年度の実施は${unit}のページで確かめてください。` : `予算に達すると期間内でも受付が終わることがあるため、申請前に${unit}のページで最新の状況を確かめてください。`}
           </p>
 
           {sections.map((s, i) => (
