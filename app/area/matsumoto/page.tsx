@@ -3,11 +3,13 @@ import Link from "next/link";
 import Image from "next/image";
 import type { Metadata } from "next";
 import { AffBanner, AffText, hasAff } from "@/components/AffLink";
+import AreaLocalFacts from "@/components/AreaLocalFacts";
+import facts from "@/data/areaFacts/matsumoto.json";
 
 const SITE = "https://kagi-trouble-navi.com";
 const PATH = "/area/matsumoto/";
-const UPDATED = "2026年11月4日";
-const UPDATED_ISO = "2026-11-04";
+const UPDATED = "2026年12月17日";
+const UPDATED_ISO = "2026-12-17";
 
 export const metadata: Metadata = {
   title: {
@@ -335,9 +337,10 @@ export default function AreaPageMatsumoto() {
     { href: "#meikaku", label: "4｜料金を事前に確認したい場合" },
     { href: "#jisha", label: "5｜自社スタッフによる対応を希望する場合" },
     { href: "#matsumoto-tips", label: "6｜松本市で鍵業者に依頼する前の確認事項（ドアチェーン・ドアガードが原因で開かないときの見分け方）" },
-    { href: "#erabikata", label: "7｜鍵業者の選び方" },
-    { href: "#faq", label: "8｜松本市の鍵業者でよくある質問" },
-    { href: "#matome", label: "9｜まとめ" },
+    { href: "#chiiki", label: `7｜${facts.title}` },
+    { href: "#erabikata", label: "8｜鍵業者の選び方" },
+    { href: "#faq", label: "9｜松本市の鍵業者でよくある質問" },
+    { href: "#matome", label: "10｜まとめ" },
   ];
 
   return (
@@ -603,8 +606,12 @@ export default function AreaPageMatsumoto() {
             解錠後は、再発を防ぐ対策を行ってください。掛かりが甘くなった金具や軸がぐらつくガードは<Hl>消耗した部品のため、締め直しまたは交換で直します</Hl>。外出時にチェーンを掛けない習慣にするだけでも、外から掛かってしまう事故は防げます。自然に落ちてくる場合は、扉の側に原因があることもあります。丁番が緩んで扉が下がっている場合や、ドアクローザーの閉まる勢いが強すぎる場合は、金具を交換しても再発するため、扉の建て付けを調整します。扉の閉まり方の調整は<Link href="/door-closer/" className="text-primary underline">ドアクローザーの不具合</Link>、防犯のために補助錠を追加する場合は<Link href="/hojo-jou/" className="text-primary underline">補助錠の選び方</Link>で解説しています。
           </p>
 
+          {/* 7｜市区の公式情報 */}
+          <H2 id="chiiki" num="7">{facts.title}</H2>
+          <AreaLocalFacts facts={facts} checked="2026年12月17日" />
+
           {/* 7｜選び方 */}
-          <H2 id="erabikata" num="7">松本市の鍵業者の選び方</H2>
+          <H2 id="erabikata" num="8">松本市の鍵業者の選び方</H2>
           <p className="leading-loose mb-6">
             鍵業者を選ぶ際は、次の4つの手順で確認することをおすすめします。原因が錠ではない依頼では、最初に伝える内容によって到着後の作業が大きく変わります。
           </p>
@@ -622,7 +629,7 @@ export default function AreaPageMatsumoto() {
           </p>
 
           {/* 8｜FAQ */}
-          <H2 id="faq" num="8">松本市の鍵業者でよくある質問</H2>
+          <H2 id="faq" num="9">松本市の鍵業者でよくある質問</H2>
           <div className="space-y-4">
             {faqs.map((f) => (
               <div key={f.q} className="rounded-[2px] border border-border">
@@ -647,7 +654,7 @@ export default function AreaPageMatsumoto() {
           </div>
 
           {/* 9｜まとめ */}
-          <H2 id="matome" num="9">まとめ</H2>
+          <H2 id="matome" num="10">まとめ</H2>
           <p className="leading-loose mb-4">
             松本市で鍵開け・鍵交換を依頼できる主要4社を、一次確認した料金・受付時間・運営会社の情報で比較しました。到着の早さを重視する場合はカギ110番、深夜・早朝の受付にはカギ110番・鍵のレスキュー、料金の明確さを重視する場合は鍵のレスキューというように、目的によって適した業者は異なります。
           </p>

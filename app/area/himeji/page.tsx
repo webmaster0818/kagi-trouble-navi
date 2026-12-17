@@ -3,11 +3,13 @@ import Link from "next/link";
 import Image from "next/image";
 import type { Metadata } from "next";
 import { AffBanner, AffText, hasAff } from "@/components/AffLink";
+import AreaLocalFacts from "@/components/AreaLocalFacts";
+import facts from "@/data/areaFacts/himeji.json";
 
 const SITE = "https://kagi-trouble-navi.com";
 const PATH = "/area/himeji/";
-const UPDATED = "2026年11月4日";
-const UPDATED_ISO = "2026-11-04";
+const UPDATED = "2026年12月17日";
+const UPDATED_ISO = "2026-12-17";
 
 export const metadata: Metadata = {
   title: {
@@ -336,9 +338,10 @@ export default function AreaPageHimeji() {
     { href: "#meikaku", label: "4｜料金を事前に確認したい場合" },
     { href: "#jisha", label: "5｜自社スタッフによる対応を希望する場合" },
     { href: "#tips", label: "6｜姫路市で鍵業者に依頼する前の確認事項（「回りにくい」と感じた段階でできること）" },
-    { href: "#erabikata", label: "7｜鍵業者の選び方" },
-    { href: "#faq", label: "8｜姫路市の鍵業者でよくある質問" },
-    { href: "#matome", label: "9｜まとめ" },
+    { href: "#chiiki", label: `7｜${facts.title}` },
+    { href: "#erabikata", label: "8｜鍵業者の選び方" },
+    { href: "#faq", label: "9｜姫路市の鍵業者でよくある質問" },
+    { href: "#matome", label: "10｜まとめ" },
   ];
 
   return (
@@ -607,8 +610,12 @@ export default function AreaPageHimeji() {
             交換の相談をする際は、扉の側面にある金属プレートに刻印された<Hl>錠前のメーカー名・型番</Hl>を控えておくと、相談がスムーズに進みます。同じ規格のシリンダーが選べるか、扉の加工が必要かがここで分かるためです。交換にあわせて防犯性も高めたい場合は、ギザギザの刻みキーから、くぼみが並んだディンプルキーへ交換する方法があります。仕組みは<Link href="/dimple-key/" className="text-primary underline">ディンプルキーの解説</Link>、自分で交換する場合の可否は<Link href="/cylinder-koukan-diy/" className="text-primary underline">シリンダー交換のDIY</Link>で確認できます。賃貸の場合は、交換の前に管理会社・大家の許可が必要です。
           </p>
 
+          {/* 7｜市区の公式情報 */}
+          <H2 id="chiiki" num="7">{facts.title}</H2>
+          <AreaLocalFacts facts={facts} checked="2026年12月17日" />
+
           {/* 7｜選び方 */}
-          <H2 id="erabikata" num="7">姫路市の鍵業者の選び方</H2>
+          <H2 id="erabikata" num="8">姫路市の鍵業者の選び方</H2>
           <p className="leading-loose mb-6">
             鍵業者を選ぶ際は、次の4つの手順で確認することをおすすめします。不具合の段階で相談する場合は、比較する時間も確保しやすくなります。
           </p>
@@ -626,7 +633,7 @@ export default function AreaPageHimeji() {
           </p>
 
           {/* 8｜FAQ */}
-          <H2 id="faq" num="8">姫路市の鍵業者でよくある質問</H2>
+          <H2 id="faq" num="9">姫路市の鍵業者でよくある質問</H2>
           <div className="space-y-4">
             {faqs.map((f) => (
               <div key={f.q} className="rounded-[2px] border border-border">
@@ -651,7 +658,7 @@ export default function AreaPageHimeji() {
           </div>
 
           {/* 9｜まとめ */}
-          <H2 id="matome" num="9">まとめ</H2>
+          <H2 id="matome" num="10">まとめ</H2>
           <p className="leading-loose mb-4">
             姫路市で鍵開け・鍵交換を依頼できる主要4社を、一次確認した料金・受付時間・運営会社の情報で比較しました。到着の早さを重視する場合はカギ110番、深夜・早朝の受付を重視する場合はカギ110番・鍵のレスキュー、料金の明確さを重視する場合は鍵のレスキューというように、目的によって適した業者は異なります。
           </p>

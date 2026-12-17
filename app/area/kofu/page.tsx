@@ -3,11 +3,13 @@ import Link from "next/link";
 import Image from "next/image";
 import type { Metadata } from "next";
 import { AffBanner, AffText, hasAff } from "@/components/AffLink";
+import AreaLocalFacts from "@/components/AreaLocalFacts";
+import facts from "@/data/areaFacts/kofu.json";
 
 const SITE = "https://kagi-trouble-navi.com";
 const PATH = "/area/kofu/";
-const UPDATED = "2026年11月4日";
-const UPDATED_ISO = "2026-11-04";
+const UPDATED = "2026年12月17日";
+const UPDATED_ISO = "2026-12-17";
 
 export const metadata: Metadata = {
   title: {
@@ -323,9 +325,10 @@ export default function AreaKofuPage() {
     { href: "#meikaku", label: "4｜料金を事前に確認したい場合" },
     { href: "#jisha", label: "5｜自社スタッフによる対応を希望する場合" },
     { href: "#kofu-tips", label: "6｜甲府で鍵業者に依頼する前の確認事項（空き家・別荘の管理を頼むときの鍵の預け方）" },
-    { href: "#erabikata", label: "7｜鍵業者の選び方" },
-    { href: "#faq", label: "8｜甲府の鍵業者でよくある質問" },
-    { href: "#matome", label: "9｜まとめ" },
+    { href: "#chiiki", label: `7｜${facts.title}` },
+    { href: "#erabikata", label: "8｜鍵業者の選び方" },
+    { href: "#faq", label: "9｜甲府の鍵業者でよくある質問" },
+    { href: "#matome", label: "10｜まとめ" },
   ];
 
   return (
@@ -588,8 +591,12 @@ export default function AreaKofuPage() {
             管理をやめるとき・頼む相手が変わるときは、<Hl>鍵の返却だけで安心せず、シリンダー交換を選択肢に入れる</Hl>ことをおすすめします。預けていた期間に合鍵が作られていないことを、後から確認する方法はないためです。また、長期間無人の家は錠内部の固着も起きやすいため、訪問時に鍵の抜き差しと施解錠の動作を確認しておくと、いざというときのトラブルを防げます。<Link href="/kagi-koukan-timing/" className="text-primary underline">鍵交換のタイミング</Link>と<Link href="/kagi-mawaranai/" className="text-primary underline">鍵が回らないときの解説記事</Link>も参考にしてください。
           </p>
 
+          {/* 7｜市区の公式情報 */}
+          <H2 id="chiiki" num="7">{facts.title}</H2>
+          <AreaLocalFacts facts={facts} checked="2026年12月17日" />
+
           {/* 7｜選び方 */}
-          <H2 id="erabikata" num="7">甲府の鍵業者の選び方</H2>
+          <H2 id="erabikata" num="8">甲府の鍵業者の選び方</H2>
           <p className="leading-loose mb-6">
             鍵業者を選ぶ際は、次の4つの手順で確認することをおすすめします。緊急時は即決しがちですが、依頼前に数分の確認を行うことで、多くのトラブルを防ぐことができます。
           </p>
@@ -607,7 +614,7 @@ export default function AreaKofuPage() {
           </p>
 
           {/* 8｜FAQ */}
-          <H2 id="faq" num="8">甲府の鍵業者でよくある質問</H2>
+          <H2 id="faq" num="9">甲府の鍵業者でよくある質問</H2>
           <div className="space-y-4">
             {faqs.map((f) => (
               <div key={f.q} className="rounded-[2px] border border-border">
@@ -650,7 +657,7 @@ export default function AreaKofuPage() {
           </div>
 
           {/* 9｜まとめ */}
-          <H2 id="matome" num="9">まとめ</H2>
+          <H2 id="matome" num="10">まとめ</H2>
           <p className="leading-loose mb-4">
             本記事では、甲府で鍵開け・鍵交換を依頼できる主要4社を、一次確認した料金・受付時間・運営会社の情報で比較しました。駆けつけの速さを重視する場合はカギ110番、深夜・早朝のトラブルにはカギ110番・鍵のレスキュー、料金の明確さを重視する場合は鍵のレスキューというように、目的によって適した業者は異なります。
           </p>

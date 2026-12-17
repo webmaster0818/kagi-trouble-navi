@@ -3,11 +3,13 @@ import Link from "next/link";
 import Image from "next/image";
 import type { Metadata } from "next";
 import { AffBanner, AffText, hasAff } from "@/components/AffLink";
+import AreaLocalFacts from "@/components/AreaLocalFacts";
+import facts from "@/data/areaFacts/itabashi-ku.json";
 
 const SITE = "https://kagi-trouble-navi.com";
 const PATH = "/area/itabashi-ku/";
-const UPDATED = "2026年11月4日";
-const UPDATED_ISO = "2026-11-04";
+const UPDATED = "2026年12月17日";
+const UPDATED_ISO = "2026-12-17";
 
 export const metadata: Metadata = {
   title: {
@@ -332,9 +334,10 @@ export default function AreaItabashiKuPage() {
     { href: "#meikaku", label: "4｜料金を事前に確認したい場合" },
     { href: "#jisha", label: "5｜自社スタッフによる対応を希望する場合" },
     { href: "#tips", label: "6｜板橋区で鍵業者に依頼する前の確認事項（宅配・置き配時代のオートロック締め出し予防）" },
-    { href: "#erabikata", label: "7｜鍵業者の選び方" },
-    { href: "#faq", label: "8｜板橋区の鍵業者でよくある質問" },
-    { href: "#matome", label: "9｜まとめ" },
+    { href: "#chiiki", label: `7｜${facts.title}` },
+    { href: "#erabikata", label: "8｜鍵業者の選び方" },
+    { href: "#faq", label: "9｜板橋区の鍵業者でよくある質問" },
+    { href: "#matome", label: "10｜まとめ" },
   ];
 
   return (
@@ -597,8 +600,12 @@ export default function AreaItabashiKuPage() {
             仕組みで締め出しを防ぎたい方には、<Hl>合鍵を信頼できる家族に預ける・暗証番号式キーボックスを活用する・スマートロックを導入する</Hl>といった選択肢があります。スマートロックは締め出し対策として有効な一方、電池切れやスマホを持たずに出るリスクもあるため、物理鍵との併用をおすすめします（<Link href="/smart-lock/" className="text-primary underline">スマートロックの解説</Link>）。合鍵は<Link href="/aikagi/" className="text-primary underline">合鍵の基礎知識</Link>、キーボックスは<Link href="/key-box-kanri/" className="text-primary underline">キーボックスでの鍵管理</Link>をそれぞれ参考にしてください。賃貸では、鍵まわりの変更前に管理会社・大家への相談が基本です。
           </p>
 
+          {/* 7｜市区の公式情報 */}
+          <H2 id="chiiki" num="7">{facts.title}</H2>
+          <AreaLocalFacts facts={facts} checked="2026年12月17日" />
+
           {/* 7｜選び方 */}
-          <H2 id="erabikata" num="7">板橋区の鍵業者の選び方</H2>
+          <H2 id="erabikata" num="8">板橋区の鍵業者の選び方</H2>
           <p className="leading-loose mb-6">
             鍵業者を選ぶ際は、次の4つの手順で確認することをおすすめします。緊急時は即決しがちですが、依頼前に数分の確認を行うことで、多くのトラブルを防ぐことができます。
           </p>
@@ -616,7 +623,7 @@ export default function AreaItabashiKuPage() {
           </p>
 
           {/* 8｜FAQ */}
-          <H2 id="faq" num="8">板橋区の鍵業者でよくある質問</H2>
+          <H2 id="faq" num="9">板橋区の鍵業者でよくある質問</H2>
           <div className="space-y-4">
             {faqs.map((f) => (
               <div key={f.q} className="rounded-[2px] border border-border">
@@ -641,7 +648,7 @@ export default function AreaItabashiKuPage() {
           </div>
 
           {/* 9｜まとめ */}
-          <H2 id="matome" num="9">まとめ</H2>
+          <H2 id="matome" num="10">まとめ</H2>
           <p className="leading-loose mb-4">
             板橋区で鍵開け・鍵交換を依頼できる主要4社を、一次確認した料金・受付時間・運営会社の情報で比較しました。到着の早さを重視する場合はカギ110番、深夜・早朝のトラブルにはカギ110番・鍵のレスキュー、料金の明確さを重視する場合は鍵のレスキューというように、目的によって適した業者は異なります。
           </p>
