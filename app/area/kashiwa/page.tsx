@@ -3,11 +3,13 @@ import Link from "next/link";
 import Image from "next/image";
 import type { Metadata } from "next";
 import { AffBanner, AffText, hasAff } from "@/components/AffLink";
+import AreaLocalFacts from "@/components/AreaLocalFacts";
+import facts from "@/data/areaFacts/kashiwa.json";
 
 const SITE = "https://kagi-trouble-navi.com";
 const PATH = "/area/kashiwa/";
-const UPDATED = "2026年11月4日";
-const UPDATED_ISO = "2026-11-04";
+const UPDATED = "2026年12月17日";
+const UPDATED_ISO = "2026-12-17";
 
 export const metadata: Metadata = {
   title: {
@@ -336,9 +338,10 @@ export default function AreaPageKashiwa() {
     { href: "#meikaku", label: "4｜料金を事前に確認したい場合" },
     { href: "#jisha", label: "5｜自社スタッフによる対応を希望する場合" },
     { href: "#kashiwa-tips", label: "6｜柏市で鍵業者に依頼する前の確認事項（同居人が入れ替わる際の鍵の扱いは退去日より前に決める）" },
-    { href: "#erabikata", label: "7｜鍵業者の選び方" },
-    { href: "#faq", label: "8｜柏市の鍵業者でよくある質問" },
-    { href: "#matome", label: "9｜まとめ" },
+    { href: "#chiiki", label: `7｜${facts.title}` },
+    { href: "#erabikata", label: "8｜鍵業者の選び方" },
+    { href: "#faq", label: "9｜柏市の鍵業者でよくある質問" },
+    { href: "#matome", label: "10｜まとめ" },
   ];
 
   return (
@@ -604,8 +607,12 @@ export default function AreaPageKashiwa() {
             費用の負担者は、<Hl>作業を依頼する前に決めて書面に残しておく</Hl>ことをおすすめします。総額の見積もりを取り、退去する側と残る側でいくらずつ負担するのかを合意してから作業に進めば、後の請求をめぐるトラブルを防ぎやすくなります。番号式の錠やスマートロックを使っている家の場合は、錠そのものを交換しなくても、番号の変更や利用権限の取り消しで足りることがあり、その分費用も時間もかかりません。仕組みは<Link href="/smart-lock/" className="text-primary underline">スマートロックの解説</Link>で整理しています。なお、鍵を返してもらえないまま連絡がつかない、身の安全に不安があるといった場合は、鍵の問題として抱え込まずに、管理会社や警察・自治体の相談窓口に相談することを優先してください。
           </p>
 
+          {/* 7｜市区の公式情報 */}
+          <H2 id="chiiki" num="7">{facts.title}</H2>
+          <AreaLocalFacts facts={facts} checked="2026年12月17日" />
+
           {/* 7｜選び方 */}
-          <H2 id="erabikata" num="7">柏市の鍵業者の選び方</H2>
+          <H2 id="erabikata" num="8">柏市の鍵業者の選び方</H2>
           <p className="leading-loose mb-6">
             鍵業者を選ぶ際は、次の4つの手順で確認することをおすすめします。同居人の入れ替わりに伴う交換は、契約の名義や費用の分担が関係するため、事前に伝える情報と決めておく事項を整理しておくことが重要です。
           </p>
@@ -623,7 +630,7 @@ export default function AreaPageKashiwa() {
           </p>
 
           {/* 8｜FAQ */}
-          <H2 id="faq" num="8">柏市の鍵業者でよくある質問</H2>
+          <H2 id="faq" num="9">柏市の鍵業者でよくある質問</H2>
           <div className="space-y-4">
             {faqs.map((f) => (
               <div key={f.q} className="rounded-[2px] border border-border">
@@ -648,7 +655,7 @@ export default function AreaPageKashiwa() {
           </div>
 
           {/* 9｜まとめ */}
-          <H2 id="matome" num="9">まとめ</H2>
+          <H2 id="matome" num="10">まとめ</H2>
           <p className="leading-loose mb-4">
             柏市で鍵開け・鍵交換を依頼できる主要4社を、一次確認した料金・受付時間・運営会社の情報で比較しました。到着の早さを重視する場合はカギ110番、深夜・早朝の受付を重視する場合はカギ110番・鍵のレスキュー、料金の明確さを重視する場合は鍵のレスキューというように、目的によって適した業者は異なります。
           </p>

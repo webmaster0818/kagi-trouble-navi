@@ -3,11 +3,13 @@ import Link from "next/link";
 import Image from "next/image";
 import type { Metadata } from "next";
 import { AffBanner, AffText, hasAff } from "@/components/AffLink";
+import AreaLocalFacts from "@/components/AreaLocalFacts";
+import facts from "@/data/areaFacts/bunkyo-ku.json";
 
 const SITE = "https://kagi-trouble-navi.com";
 const PATH = "/area/bunkyo-ku/";
-const UPDATED = "2026年11月4日";
-const UPDATED_ISO = "2026-11-04";
+const UPDATED = "2026年12月17日";
+const UPDATED_ISO = "2026-12-17";
 
 export const metadata: Metadata = {
   title: {
@@ -333,9 +335,10 @@ export default function AreaBunkyoKuPage() {
     { href: "#meikaku", label: "4｜料金を事前に確認したい場合" },
     { href: "#jisha", label: "5｜自社スタッフによる対応を希望する場合" },
     { href: "#tips", label: "6｜文京区で鍵業者に依頼する前の確認事項（マンションの鍵交換は「規約確認→届け出→施工」の3ステップ）" },
-    { href: "#erabikata", label: "7｜鍵業者の選び方" },
-    { href: "#faq", label: "8｜文京区の鍵業者でよくある質問" },
-    { href: "#matome", label: "9｜まとめ" },
+    { href: "#chiiki", label: `7｜${facts.title}` },
+    { href: "#erabikata", label: "8｜鍵業者の選び方" },
+    { href: "#faq", label: "9｜文京区の鍵業者でよくある質問" },
+    { href: "#matome", label: "10｜まとめ" },
   ];
 
   return (
@@ -598,8 +601,12 @@ export default function AreaBunkyoKuPage() {
             承認が得られたら業者を手配し、<Hl>工事の記録（いつ・どの部品に替えたか）を残して</Hl>おいてください。売却時や不具合時の説明に役立ちます。一方、エントランスのオートロックや集合ポストなど<Hl>共用部そのものの不具合は管理組合側の管轄</Hl>で、個人で業者に依頼するものではありません。交換を考えるきっかけは<Link href="/kagi-koukan-timing/" className="text-primary underline">鍵交換のタイミング</Link>、オートロック連動の鍵をなくした場合の対処は<Link href="/kagi-funshitsu/" className="text-primary underline">鍵をなくしたときの対処</Link>を参考にしてください。
           </p>
 
+          {/* 7｜市区の公式情報 */}
+          <H2 id="chiiki" num="7">{facts.title}</H2>
+          <AreaLocalFacts facts={facts} checked="2026年12月17日" />
+
           {/* 7｜選び方 */}
-          <H2 id="erabikata" num="7">文京区の鍵業者の選び方</H2>
+          <H2 id="erabikata" num="8">文京区の鍵業者の選び方</H2>
           <p className="leading-loose mb-6">
             鍵業者を選ぶ際は、次の4つの手順で確認することをおすすめします。緊急時は即決しがちですが、依頼前に数分の確認を行うことで、多くのトラブルを防ぐことができます。
           </p>
@@ -617,7 +624,7 @@ export default function AreaBunkyoKuPage() {
           </p>
 
           {/* 8｜FAQ */}
-          <H2 id="faq" num="8">文京区の鍵業者でよくある質問</H2>
+          <H2 id="faq" num="9">文京区の鍵業者でよくある質問</H2>
           <div className="space-y-4">
             {faqs.map((f) => (
               <div key={f.q} className="rounded-[2px] border border-border">
@@ -642,7 +649,7 @@ export default function AreaBunkyoKuPage() {
           </div>
 
           {/* 9｜まとめ */}
-          <H2 id="matome" num="9">まとめ</H2>
+          <H2 id="matome" num="10">まとめ</H2>
           <p className="leading-loose mb-4">
             文京区で鍵開け・鍵交換を依頼できる主要4社を、一次確認した料金・受付時間・運営会社の情報で比較しました。到着の早さを重視する場合はカギ110番、深夜・早朝のトラブルにはカギ110番・鍵のレスキュー、料金の明確さを重視する場合は鍵のレスキューというように、目的によって適した業者は異なります。
           </p>

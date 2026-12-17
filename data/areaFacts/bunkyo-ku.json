@@ -1,0 +1,104 @@
+{
+ "slug": "bunkyo-ku",
+ "title": "文京区で鍵を落としたら｜4つの警察署とBーぐるの窓口",
+ "blocks": [
+  {
+   "h3": "Bーぐるの忘れ物は、24時間の自動応答で受け付け",
+   "paras": [
+    "コミュニティバス「Bーぐる」の車内に鍵を忘れたときは、運行する日立自動車交通（03-5682-1122）に連絡します。電話の受付は平日の9時〜17時ですが、忘れ物だけは24時間の自動応答で受け付けています。令和8年12月30日〜令和9年1月3日は、全ルートが臨時ダイヤで走ります。"
+   ],
+   "sources": [
+    {
+     "label": "文京区「文京区コミュニティバス『Bーぐる（ビーグル）』のご案内」",
+     "url": "https://www.city.bunkyo.lg.jp/b011/p001057/index.html"
+    }
+   ]
+  },
+  {
+   "h3": "本郷・大塚・小石川・本駒込は、丁目だけでは署が決まらない",
+   "paras": [
+    "区内には4つの警察署があります。本郷1・4丁目、大塚3・4丁目、小石川5丁目、小日向4丁目、春日2丁目、水道1丁目、本駒込2・6丁目、向丘1・2丁目は、番地によって担当が分かれます。",
+    "路上で落とした場合は、区外の署の担当になる場所もあります。関口1丁目の一部の江戸川橋通り上は牛込警察署、大塚5丁目40番の日出通り上は目白警察署です。"
+   ],
+   "table": {
+    "head": [
+     "警察署",
+     "主な受け持ち",
+     "電話"
+    ],
+    "rows": [
+     [
+      "富坂警察署（小石川2丁目）",
+      "後楽、春日1丁目、小石川1〜4丁目、白山、千石など",
+      "03-3817-0110"
+     ],
+     [
+      "大塚警察署（音羽2丁目）",
+      "大塚1・2・5・6丁目、音羽、関口、目白台、小日向1〜3丁目、水道2丁目など",
+      "03-3941-0110"
+     ],
+     [
+      "本富士警察署（本郷7丁目）",
+      "湯島、本郷2・3・5〜7丁目、西片、弥生、根津など",
+      "03-3818-0110"
+     ],
+     [
+      "駒込警察署（本駒込2丁目）",
+      "千駄木、本駒込1・3〜5丁目など",
+      "03-3944-0110"
+     ]
+    ]
+   },
+   "sources": [
+    {
+     "label": "警視庁「文京区から探す」",
+     "url": "https://www.keishicho.metro.tokyo.lg.jp/about_mpd/shokai/ichiran/kensaku/bunkyo.html"
+    },
+    {
+     "label": "警視庁「富坂警察署 警察署の案内」",
+     "url": "https://www.keishicho.metro.tokyo.lg.jp/about_mpd/shokai/ichiran/kankatsu/tomisaka/ps_info.html"
+    },
+    {
+     "label": "警視庁「大塚警察署 警察署の案内」",
+     "url": "https://www.keishicho.metro.tokyo.lg.jp/about_mpd/shokai/ichiran/kankatsu/otsuka/ps_info.html"
+    },
+    {
+     "label": "警視庁「本富士警察署 警察署の案内」",
+     "url": "https://www.keishicho.metro.tokyo.lg.jp/about_mpd/shokai/ichiran/kankatsu/motofuji/ps_info.html"
+    },
+    {
+     "label": "警視庁「駒込警察署 警察署の案内」",
+     "url": "https://www.keishicho.metro.tokyo.lg.jp/about_mpd/shokai/ichiran/kankatsu/komagome/ps_info.html"
+    }
+   ]
+  },
+  {
+   "h3": "空き巣は昨年の3件から、今年は11月までに21件",
+   "paras": [
+    "文京区の空き巣は、令和7年の1年間で3件でしたが、令和8年は1〜11月で21件に増えました。このうち7件は千駄木5丁目です。侵入窃盗全体では、昨年の26件に対して今年は11月までに39件あります（いずれも公表時点の暫定値）。留守にする前に、玄関だけでなく窓の鍵もかけたかを確かめてください。"
+   ],
+   "sources": [
+    {
+     "label": "警視庁「区市町村の町丁別、罪種別及び手口別認知件数」",
+     "url": "https://www.keishicho.metro.tokyo.lg.jp/about_mpd/jokyo_tokei/jokyo/ninchikensu.html"
+    }
+   ]
+  },
+  {
+   "h3": "門扉の錠は、区の補助の対象に入らない",
+   "paras": [
+    "区の防犯機器の補助では、玄関や窓に付ける補助錠もCP製品なら対象になります。一方、敷地の入口にある門扉の錠を防犯性能の高いものに替えても、補助は受けられません。玄関と門扉をまとめて頼むときは、費用を分けた見積もりと領収書を業者に出してもらうと、申請する金額をはっきりさせられます。"
+   ],
+   "sources": [
+    {
+     "label": "文京区「防犯機器等購入補助事業 FAQ」",
+     "url": "https://www.city.bunkyo.lg.jp/documents/11034/faq.pdf"
+    },
+    {
+     "label": "文京区「防犯機器等購入補助事業」",
+     "url": "https://www.city.bunkyo.lg.jp/b009/p000221.html"
+    }
+   ]
+  }
+ ]
+}

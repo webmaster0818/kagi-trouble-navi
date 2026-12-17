@@ -1,0 +1,125 @@
+{
+ "slug": "matsuyama",
+ "title": "松山で鍵をなくしたら：東・西・南の3署と市営住宅の連絡先",
+ "blocks": [
+  {
+   "h3": "遺失届は電話でも出せます",
+   "paras": [
+    "愛媛県警察は、警察署・交番・駐在所への遺失の届出を電話でも受け付けています。松山西警察署の窓口案内では届出の受付は終日で、会計課が閉まっている夜間や休日は当直の職員が対応します。同署での受け取りは会計課で、平日の8時30分〜17時15分だけです。",
+    "警察署に届いた落とし物の保管期間は3か月です。過ぎると返してもらえないため、心当たりの施設と警察署へ早めに問い合わせてください。"
+   ],
+   "sources": [
+    {
+     "label": "愛媛県警察「落とし物や忘れ物をした場合」（PDF）",
+     "url": "https://www.police.pref.ehime.jp/kaikei/isitsubutsu/otoshimono/notification.pdf"
+    },
+    {
+     "label": "松山西警察署「窓口案内」",
+     "url": "https://www.police.pref.ehime.jp/nishi/%E6%96%B0HP/00-top/01shisetu-madoguchiannai/shisetu-madoguchi.html"
+    }
+   ]
+  },
+  {
+   "h3": "北条・中島・三津は西署、石井・久米・久谷は南署",
+   "paras": [
+    "松山市内は3つの警察署に分かれます。県警の管轄区域検索には西署と南署の町名が並び、そこに載っていない地域はすべて松山東警察署の管轄です。同じ町名でも丁目で変わる所があり、空港通は三〜七丁目が西署、鴨川は二・三丁目が西署、和泉北は四丁目が南署です。"
+   ],
+   "table": {
+    "head": [
+     "警察署",
+     "受け持ち",
+     "電話"
+    ],
+    "rows": [
+     [
+      "松山東警察署（勝山町）",
+      "西署・南署の区域を除く市内",
+      "089-943-0110"
+     ],
+     [
+      "松山西警察署（須賀町）",
+      "三津、高浜町、古三津、堀江町、和気町、南吉田町、北条、中島大浦、睦月など",
+      "089-952-0110"
+     ],
+     [
+      "松山南警察署（北土居）",
+      "東石井、西石井、古川、森松町、来住町、鷹子町、南梅本町、久谷町など",
+      "089-958-0110"
+     ]
+    ]
+   },
+   "sources": [
+    {
+     "label": "愛媛県警察「管轄区域検索（松山市）」",
+     "url": "https://www.police.pref.ehime.jp/home/kankatsu_matsuyama.html"
+    },
+    {
+     "label": "松山東警察署",
+     "url": "https://www.police.pref.ehime.jp/higashi/top_page/main/main.html"
+    },
+    {
+     "label": "松山西警察署「施設案内」",
+     "url": "https://www.police.pref.ehime.jp/nishi/%E6%96%B0HP/00-top/01shisetu-madoguchiannai/shisetu-madoguchi.html"
+    },
+    {
+     "label": "松山南警察署",
+     "url": "https://www.police.pref.ehime.jp/minami/main.html"
+    }
+   ]
+  },
+  {
+   "h3": "市営住宅は、年末年始も電話がつながる",
+   "paras": [
+    "市営住宅の修繕の相談先は松山市営住宅管理センター（三番町四丁目9-12、089-942-0800）です。窓口は平日8時30分〜17時30分（木曜は19時まで）と第2土曜で、2026年12月30日〜2027年1月3日は休みます。休業中の緊急の用件も同じ番号で、コールセンターが受けます。",
+    "入居のしおりでは、鍵を受け取ったら玄関・物置・ダクトの鍵がそろっているかを確かめ、玄関ドアの開閉の具合を見るよう案内しています。窓の鍵の破損を直す費用は入居者の負担ですが、入居後1か月以内は、必要に応じて指定管理者の負担で直す扱いです。"
+   ],
+   "sources": [
+    {
+     "label": "松山市「指定管理者による市営住宅の維持管理について」",
+     "url": "https://www.city.matsuyama.ehime.jp/kurashi/kurashi/jutaku/shieizyuutaku/jutaku_iji_shitei.html"
+    },
+    {
+     "label": "松山市営住宅管理センター「年末年始のお知らせ」",
+     "url": "https://matsuyama-shijyu.com/news/other/entry-85.html"
+    },
+    {
+     "label": "松山市営住宅管理センター「入居のしおり」（PDF）",
+     "url": "https://matsuyama-shijyu.com/themes/main/assets/docs/nyukyochu/shiori_zen.pdf"
+    }
+   ]
+  },
+  {
+   "h3": "合鍵を預ける見守りと、家族などが駆けつける見守り",
+   "paras": [
+    "松山市の緊急通報体制整備事業は、おおむね65歳以上のひとり暮らしなどで、要介護認定や持病などの条件に当てはまる方の家に通報装置を置く制度です。警備員が駆けつける方式では、合鍵を用意して市の委託業者に預けます。利用料は、市民税の所得割を課税されている人がいる世帯は月2,000円、いない世帯は月1,000円、生活保護世帯は無料です。",
+    "島しょ部では警備員方式を利用できません。もう一つの協力者駆けつけ方式は、登録した協力者に受信センターが連絡します。申し込みと相談は長寿福祉課（089-948-6408）です。"
+   ],
+   "sources": [
+    {
+     "label": "松山市「緊急通報体制整備事業」",
+     "url": "https://www.city.matsuyama.ehime.jp/kurashi/fukushi/korei/koureishakazoku/kinkyuutuuhou.html"
+    },
+    {
+     "label": "松山市「緊急通報体制整備事業のご案内」（PDF）",
+     "url": "https://www.city.matsuyama.ehime.jp/kurashi/fukushi/korei/koureishakazoku/kinkyuutuuhou.files/R8-5goannai.pdf"
+    }
+   ]
+  },
+  {
+   "h3": "令和7年の空き巣は31件、忍込みは8件",
+   "paras": [
+    "愛媛県警察の犯罪統計書によると、松山市の令和7年の侵入盗は122件で、うち空き巣が31件、忍込みが8件、居空きが1件でした。市は、ポストや植木鉢の下など玄関のまわりに鍵を置かないよう呼びかけています。"
+   ],
+   "sources": [
+    {
+     "label": "愛媛県警察「犯罪統計書 令和7年」（PDF）",
+     "url": "https://www.police.pref.ehime.jp/keiki/hanzaitokei/toppage/hanzaitokeishor07.pdf"
+    },
+    {
+     "label": "松山市「家庭で出来る防犯対策」",
+     "url": "https://www.city.matsuyama.ehime.jp/kurashi/bosai/bohan/kateibouhann.html"
+    }
+   ]
+  }
+ ]
+}

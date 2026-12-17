@@ -3,11 +3,13 @@ import Link from "next/link";
 import Image from "next/image";
 import type { Metadata } from "next";
 import { AffBanner, AffText, hasAff } from "@/components/AffLink";
+import AreaLocalFacts from "@/components/AreaLocalFacts";
+import facts from "@/data/areaFacts/hiroshima-naka.json";
 
 const SITE = "https://kagi-trouble-navi.com";
 const PATH = "/area/hiroshima-naka/";
-const UPDATED = "2026年11月4日";
-const UPDATED_ISO = "2026-11-04";
+const UPDATED = "2026年12月17日";
+const UPDATED_ISO = "2026-12-17";
 
 export const metadata: Metadata = {
   title: {
@@ -334,9 +336,10 @@ export default function AreaPageHiroshimaNaka() {
     { href: "#meikaku", label: "4｜料金を事前に確認したい場合" },
     { href: "#jisha", label: "5｜自社スタッフによる対応を希望する場合" },
     { href: "#tips", label: "6｜中区で鍵業者に依頼する前の確認事項（深夜の締め出しでは待機場所を先に決める）" },
-    { href: "#erabikata", label: "7｜鍵業者の選び方" },
-    { href: "#faq", label: "8｜中区の鍵業者でよくある質問" },
-    { href: "#matome", label: "9｜まとめ" },
+    { href: "#chiiki", label: `7｜${facts.title}` },
+    { href: "#erabikata", label: "8｜鍵業者の選び方" },
+    { href: "#faq", label: "9｜中区の鍵業者でよくある質問" },
+    { href: "#matome", label: "10｜まとめ" },
   ];
 
   return (
@@ -620,8 +623,12 @@ export default function AreaPageHiroshimaNaka() {
             飲酒後に依頼する場合は、<Hl>判断力が低下していることを前提に手順を決めておく</Hl>ことが大切です。作業前に、出張料・部材費・深夜割増まで含めた総額を口頭ではなく書面や画面で示してもらい、支払い方法も先に確認してください。金額に納得できなければ、その場で契約せず断る選択肢があります。また、その夜のうちに必要なのは解錠だけで、錠の交換は翌日以降に落ち着いて相談するという分け方も可能です。急ぎでない作業まで一度に決めないことが、深夜の依頼でトラブルを防ぐための基本です。判断の目安は<Link href="/kagi-koukan-timing/" className="text-primary underline">鍵交換のタイミング</Link>を参考にしてください。
           </p>
 
+          {/* 7｜市区の公式情報 */}
+          <H2 id="chiiki" num="7">{facts.title}</H2>
+          <AreaLocalFacts facts={facts} checked="2026年12月17日" />
+
           {/* 7｜選び方 */}
-          <H2 id="erabikata" num="7">中区の鍵業者の選び方</H2>
+          <H2 id="erabikata" num="8">中区の鍵業者の選び方</H2>
           <p className="leading-loose mb-6">
             鍵業者を選ぶ際は、次の4つの手順で確認することをおすすめします。深夜は早く解決したいという気持ちが先に立ちますが、数分間の確認でトラブルの多くは防げます。
           </p>
@@ -639,7 +646,7 @@ export default function AreaPageHiroshimaNaka() {
           </p>
 
           {/* 8｜FAQ */}
-          <H2 id="faq" num="8">中区の鍵業者でよくある質問</H2>
+          <H2 id="faq" num="9">中区の鍵業者でよくある質問</H2>
           <div className="space-y-4">
             {faqs.map((f) => (
               <div key={f.q} className="rounded-[2px] border border-border">
@@ -664,7 +671,7 @@ export default function AreaPageHiroshimaNaka() {
           </div>
 
           {/* 9｜まとめ */}
-          <H2 id="matome" num="9">まとめ</H2>
+          <H2 id="matome" num="10">まとめ</H2>
           <p className="leading-loose mb-4">
             本記事では、広島市中区で鍵開け・鍵交換を依頼できる主要4社を、一次確認した料金・受付時間・運営会社の情報で比較しました。駆けつけの速さを重視する場合はカギ110番、深夜・早朝の受付を重視する場合はカギ110番・鍵のレスキュー、料金の明確さを重視する場合は鍵のレスキューというように、目的によって適した業者は異なります。
           </p>

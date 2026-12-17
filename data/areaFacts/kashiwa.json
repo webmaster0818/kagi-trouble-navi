@@ -1,0 +1,98 @@
+{
+ "slug": "kashiwa",
+ "title": "柏市の住宅侵入、10月は半数が無施錠の玄関から",
+ "blocks": [
+  {
+   "h3": "10月の6件は、ガラス破り3件と無施錠の玄関3件",
+   "paras": [
+    "柏警察署のまとめでは、令和8年10月に市内で起きた住宅への侵入窃盗は6件でした。3件はガラス破り、残る3件は鍵のかかっていない玄関から入られています。署は、家にいる間も出入口や窓を施錠し、補助錠や防犯アラーム、ガラスの補強も使うよう呼びかけています。",
+    "1〜10月の累計では、住宅が対象の侵入窃盗は40件で、前年の同じ時期より9件減りました。住宅以外を含めると145件です。"
+   ],
+   "table": {
+    "head": [
+     "柏市の認知件数",
+     "令和7年1〜10月",
+     "令和8年1〜10月"
+    ],
+    "rows": [
+     [
+      "刑法犯の総数",
+      "2,308件",
+      "2,268件"
+     ],
+     [
+      "侵入窃盗",
+      "173件",
+      "145件"
+     ],
+     [
+      "　うち住宅対象",
+      "49件",
+      "40件"
+     ],
+     [
+      "自転車盗",
+      "486件",
+      "505件"
+     ]
+    ]
+   },
+   "sources": [
+    {
+     "label": "柏市「令和8年犯罪発生概況」（柏警察署生活安全課、令和8年10月末）",
+     "url": "https://www.city.kashiwa.lg.jp/documents/6/810.pdf"
+    },
+    {
+     "label": "柏市「市内の犯罪発生状況」",
+     "url": "https://www.city.kashiwa.lg.jp/bosaianzen/anshinanzen/bohan/furikomesagi.html"
+    }
+   ]
+  },
+  {
+   "h3": "警察署は市内に1つ。遺失届は電話でも出せる",
+   "paras": [
+    "柏市は全域を柏警察署（松ケ崎722番地1、04-7148-0110）が受け持つため、落とした町名で署を調べ分ける必要はありません。千葉県警察は、遺失届を窓口のほか電話とオンラインでも受け付けています。メール・ファックス・郵送では出せません。オンラインは受理までに時間がかかる場合があるため、急ぐときは最寄りの交番か警察署に届け出てください。",
+    "市内の交番・駐在所のうち、富勢駐在所は建て替えのため、令和8年7月18日からしばらくの間閉鎖されています。"
+   ],
+   "sources": [
+    {
+     "label": "千葉県警察「柏警察署」",
+     "url": "https://www.police.pref.chiba.jp/police_department/kashiwa/index.html"
+    },
+    {
+     "label": "千葉県警察「警察署 管轄一覧」",
+     "url": "https://www.police.pref.chiba.jp/keimuka/kankatsuichiran.html"
+    },
+    {
+     "label": "千葉県警察「落とし物や忘れ物をしたり、拾ったら…」",
+     "url": "https://www.police.pref.chiba.jp/kaikeika/window_lost-05_04.html"
+    },
+    {
+     "label": "千葉県警察「遺失・拾得物取扱」",
+     "url": "https://www.police.pref.chiba.jp/kaikeika/window_lost.html"
+    },
+    {
+     "label": "柏警察署「警察署からのお知らせ」",
+     "url": "https://www.police.pref.chiba.jp/police_department/kashiwa/notice_list.html"
+    }
+   ]
+  },
+  {
+   "h3": "ワニバースの車内と市役所は、別々の連絡先へ",
+   "paras": [
+    "コミュニティバス「ワニバース」南部ルートの車内に忘れたときは、運行する染谷交通（04-7164-1919）に問い合わせます。12月29日〜1月3日はバスの運行がありません。",
+    "市役所で落とした場合は、まず総務管財課（04-7167-1114）に電話してください。用事のあった課で保管していることもあるので、立ち寄った窓口を伝えると探しやすくなります。"
+   ],
+   "sources": [
+    {
+     "label": "柏市「ワニバース（南部ルート）」",
+     "url": "https://www.city.kashiwa.lg.jp/kotsuseisaku/wanibaas_jumbo.html"
+    },
+    {
+     "label": "柏市役所 よくある質問と回答「忘れ物をした場合」",
+     "url": "https://faq2.city.kashiwa.lg.jp/faq/show/1197?category_id=149&return_path=%2Fcategory%2Fshow%2F149%3Fpage%3D1&site_domain=default&sort=sort_access&sort_order=desc&site_domain=default"
+    }
+   ]
+  }
+ ]
+}

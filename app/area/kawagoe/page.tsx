@@ -3,11 +3,13 @@ import Link from "next/link";
 import Image from "next/image";
 import type { Metadata } from "next";
 import { AffBanner, AffText, hasAff } from "@/components/AffLink";
+import AreaLocalFacts from "@/components/AreaLocalFacts";
+import facts from "@/data/areaFacts/kawagoe.json";
 
 const SITE = "https://kagi-trouble-navi.com";
 const PATH = "/area/kawagoe/";
-const UPDATED = "2026年11月4日";
-const UPDATED_ISO = "2026-11-04";
+const UPDATED = "2026年12月17日";
+const UPDATED_ISO = "2026-12-17";
 
 export const metadata: Metadata = {
   title: {
@@ -335,9 +337,10 @@ export default function AreaPageKawagoe() {
     { href: "#meikaku", label: "4｜料金を事前に確認したい場合" },
     { href: "#jisha", label: "5｜自社スタッフによる対応を希望する場合" },
     { href: "#tips", label: "6｜川越市で鍵業者に依頼する前の確認事項（古い戸建ての「引き戸・勝手口の錠」と「防犯性の考え方」）" },
-    { href: "#erabikata", label: "7｜鍵業者の選び方" },
-    { href: "#faq", label: "8｜川越市の鍵業者でよくある質問" },
-    { href: "#matome", label: "9｜まとめ" },
+    { href: "#chiiki", label: `7｜${facts.title}` },
+    { href: "#erabikata", label: "8｜鍵業者の選び方" },
+    { href: "#faq", label: "9｜川越市の鍵業者でよくある質問" },
+    { href: "#matome", label: "10｜まとめ" },
   ];
 
   return (
@@ -603,8 +606,12 @@ export default function AreaPageKawagoe() {
             業者に電話するときは、<Hl>扉の種類・材質・厚み、既存の錠のメーカー名・型番、必要な鍵の本数</Hl>を伝えると、見積もりの精度が上がります。古い錠前は後継品がなく、扉に加工が必要になったり、現地での採寸が必要になったりすることがあるため、写真を用意しておくとやり取りが円滑に進みます。親の家などご自身の名義でない住まいの場合は、所有者と相談したうえで進めることが基本です。錠前の型の見分け方は<Link href="/joumae-type-zukan/" className="text-primary underline">錠前タイプ図鑑</Link>、交換時期の目安は<Link href="/kagi-jumyou/" className="text-primary underline">鍵の寿命</Link>と<Link href="/kagi-koukan-timing/" className="text-primary underline">鍵交換のタイミング</Link>にまとめています。
           </p>
 
+          {/* 7｜市区の公式情報 */}
+          <H2 id="chiiki" num="7">{facts.title}</H2>
+          <AreaLocalFacts facts={facts} checked="2026年12月17日" />
+
           {/* 7｜選び方 */}
-          <H2 id="erabikata" num="7">川越市の鍵業者の選び方</H2>
+          <H2 id="erabikata" num="8">川越市の鍵業者の選び方</H2>
           <p className="leading-loose mb-6">
             鍵業者を選ぶ際は、次の4つの手順で確認することをおすすめします。防犯目的の交換は時間に余裕があることが多いため、時間をかけて比較することをおすすめします。
           </p>
@@ -622,7 +629,7 @@ export default function AreaPageKawagoe() {
           </p>
 
           {/* 8｜FAQ */}
-          <H2 id="faq" num="8">川越市の鍵業者でよくある質問</H2>
+          <H2 id="faq" num="9">川越市の鍵業者でよくある質問</H2>
           <div className="space-y-4">
             {faqs.map((f) => (
               <div key={f.q} className="rounded-[2px] border border-border">
@@ -647,7 +654,7 @@ export default function AreaPageKawagoe() {
           </div>
 
           {/* 9｜まとめ */}
-          <H2 id="matome" num="9">まとめ</H2>
+          <H2 id="matome" num="10">まとめ</H2>
           <p className="leading-loose mb-4">
             川越市で鍵開け・鍵交換を依頼できる主要4社を、一次確認した料金・受付時間・運営会社の情報で比較しました。スピードを重視する場合はカギ110番、深夜・早朝の受付を重視する場合はカギ110番・鍵のレスキュー、料金の明確さを重視する場合は鍵のレスキューというように、目的によって向いている業者は変わります。
           </p>

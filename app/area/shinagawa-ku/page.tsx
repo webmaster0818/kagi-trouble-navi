@@ -3,11 +3,13 @@ import Link from "next/link";
 import Image from "next/image";
 import type { Metadata } from "next";
 import { AffBanner, AffText, hasAff } from "@/components/AffLink";
+import AreaLocalFacts from "@/components/AreaLocalFacts";
+import facts from "@/data/areaFacts/shinagawa-ku.json";
 
 const SITE = "https://kagi-trouble-navi.com";
 const PATH = "/area/shinagawa-ku/";
-const UPDATED = "2026年11月4日";
-const UPDATED_ISO = "2026-11-04";
+const UPDATED = "2026年12月17日";
+const UPDATED_ISO = "2026-12-17";
 
 export const metadata: Metadata = {
   title: {
@@ -347,9 +349,10 @@ export default function AreaShinagawaKuPage() {
     { href: "#meikaku", label: "5｜料金を事前に確認したい場合" },
     { href: "#jisha", label: "6｜自社スタッフによる対応を希望する場合" },
     { href: "#tips", label: "7｜品川区で鍵業者に依頼する前の確認事項（単身赴任・転勤族の入退去と鍵の段取り）" },
-    { href: "#erabikata", label: "8｜鍵業者の選び方" },
-    { href: "#faq", label: "9｜品川区の鍵業者でよくある質問" },
-    { href: "#matome", label: "10｜まとめ" },
+    { href: "#chiiki", label: `8｜${facts.title}` },
+    { href: "#erabikata", label: "9｜鍵業者の選び方" },
+    { href: "#faq", label: "10｜品川区の鍵業者でよくある質問" },
+    { href: "#matome", label: "11｜まとめ" },
   ];
 
   return (
@@ -692,8 +695,12 @@ export default function AreaShinagawaKuPage() {
             退去時は、<Hl>入居時に受け取った鍵と、承諾を得て作った合鍵を含む全本数の返却</Hl>が基本です。1本でも欠けていると、防犯上の理由からシリンダー交換費用を請求される場合があります。転勤の慌ただしさの中では、紛失に気づくのが退去直前になりがちです。退去日が決まったら、まず手元の鍵の本数を確認してください。退去時に起きやすいトラブルと対処は<Link href="/taikyo-kagi-trouble/" className="text-primary underline">退去時の鍵トラブル</Link>で詳しく解説しています。
           </p>
 
+          {/* 8｜市区の公式情報 */}
+          <H2 id="chiiki" num="8">{facts.title}</H2>
+          <AreaLocalFacts facts={facts} checked="2026年12月17日" />
+
           {/* 7｜選び方 */}
-          <H2 id="erabikata" num="8">品川区の鍵業者の選び方</H2>
+          <H2 id="erabikata" num="9">品川区の鍵業者の選び方</H2>
           <p className="leading-loose mb-6">
             鍵業者を選ぶ際は、次の4つの手順で確認することをおすすめします。緊急時は即決しがちですが、依頼前に数分の確認を行うことで、多くのトラブルを防ぐことができます。
           </p>
@@ -711,7 +718,7 @@ export default function AreaShinagawaKuPage() {
           </p>
 
           {/* 8｜FAQ */}
-          <H2 id="faq" num="9">品川区の鍵業者でよくある質問</H2>
+          <H2 id="faq" num="10">品川区の鍵業者でよくある質問</H2>
           <div className="space-y-4">
             {faqs.map((f) => (
               <div key={f.q} className="rounded-[2px] border border-border">
@@ -736,7 +743,7 @@ export default function AreaShinagawaKuPage() {
           </div>
 
           {/* 9｜まとめ */}
-          <H2 id="matome" num="10">まとめ</H2>
+          <H2 id="matome" num="11">まとめ</H2>
           <p className="leading-loose mb-4">
             品川区で鍵開け・鍵交換を依頼できる主要4社を、一次確認した料金・受付時間・運営会社の情報で比較しました。到着の早さを重視する場合はカギ110番、深夜・早朝のトラブルにはカギ110番・鍵のレスキュー、料金の明確さを重視する場合は鍵のレスキューというように、目的によって適した業者は異なります。
           </p>

@@ -3,11 +3,13 @@ import Link from "next/link";
 import Image from "next/image";
 import type { Metadata } from "next";
 import { AffBanner, AffText, hasAff } from "@/components/AffLink";
+import AreaLocalFacts from "@/components/AreaLocalFacts";
+import facts from "@/data/areaFacts/kurashiki.json";
 
 const SITE = "https://kagi-trouble-navi.com";
 const PATH = "/area/kurashiki/";
-const UPDATED = "2026年11月4日";
-const UPDATED_ISO = "2026-11-04";
+const UPDATED = "2026年12月17日";
+const UPDATED_ISO = "2026-12-17";
 
 export const metadata: Metadata = {
   title: {
@@ -336,9 +338,10 @@ export default function AreaPageKurashiki() {
     { href: "#meikaku", label: "4｜料金を事前に確認したい場合" },
     { href: "#jisha", label: "5｜自社スタッフによる対応を希望する場合" },
     { href: "#tips", label: "6｜倉敷市で鍵業者に依頼する前の確認事項（引き戸錠は「戸を替えない選択肢」から考える）" },
-    { href: "#erabikata", label: "7｜鍵業者の選び方" },
-    { href: "#faq", label: "8｜倉敷市の鍵業者でよくある質問" },
-    { href: "#matome", label: "9｜まとめ" },
+    { href: "#chiiki", label: `7｜${facts.title}` },
+    { href: "#erabikata", label: "8｜鍵業者の選び方" },
+    { href: "#faq", label: "9｜倉敷市の鍵業者でよくある質問" },
+    { href: "#matome", label: "10｜まとめ" },
   ];
 
   return (
@@ -604,8 +607,12 @@ export default function AreaPageKurashiki() {
             玄関の錠を見直す際は、<Hl>勝手口や縁側の掃き出し窓もあわせて見ておく</Hl>ことをおすすめします。古い住まいでは、玄関より人目に付きにくい裏手のほうが侵入に狙われやすく、窓のクレセント錠だけでは防犯錠として十分でないことがあります。要点は<Link href="/katteguchi-mado-bouhan/" className="text-primary underline">勝手口・窓の鍵の防犯対策</Link>、侵入の手口と鍵の関係は<Link href="/akisu-shinnyu-teguchi/" className="text-primary underline">空き巣の侵入手口と鍵の関係</Link>で扱っています。離れて暮らす家族が実家の鍵を持つ場合は、本数を決めて誰が持つかを記録し、玄関の外に置いておく運用は避けてください。
           </p>
 
+          {/* 7｜市区の公式情報 */}
+          <H2 id="chiiki" num="7">{facts.title}</H2>
+          <AreaLocalFacts facts={facts} checked="2026年12月17日" />
+
           {/* 7｜選び方 */}
-          <H2 id="erabikata" num="7">倉敷市の鍵業者の選び方</H2>
+          <H2 id="erabikata" num="8">倉敷市の鍵業者の選び方</H2>
           <p className="leading-loose mb-6">
             鍵業者を選ぶ際は、次の4つの手順で確認することをおすすめします。引き戸の錠は開き戸より選べる製品が限られるため、事前に情報をそろえておくことで、業者を比較しやすくなります。
           </p>
@@ -623,7 +630,7 @@ export default function AreaPageKurashiki() {
           </p>
 
           {/* 8｜FAQ */}
-          <H2 id="faq" num="8">倉敷市の鍵業者でよくある質問</H2>
+          <H2 id="faq" num="9">倉敷市の鍵業者でよくある質問</H2>
           <div className="space-y-4">
             {faqs.map((f) => (
               <div key={f.q} className="rounded-[2px] border border-border">
@@ -648,7 +655,7 @@ export default function AreaPageKurashiki() {
           </div>
 
           {/* 9｜まとめ */}
-          <H2 id="matome" num="9">まとめ</H2>
+          <H2 id="matome" num="10">まとめ</H2>
           <p className="leading-loose mb-4">
             倉敷市で鍵開け・鍵交換を依頼できる主要4社を、一次確認した料金・受付時間・運営会社の情報で比較しました。到着の早さを重視する場合はカギ110番、深夜・早朝の受付を重視する場合はカギ110番・鍵のレスキュー、料金の明確さを重視する場合は鍵のレスキューというように、目的によって適した業者は異なります。
           </p>
