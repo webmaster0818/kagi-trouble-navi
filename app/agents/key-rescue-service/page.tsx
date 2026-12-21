@@ -9,8 +9,9 @@ import OfficialCta from "@/components/OfficialCta";
 const SITE = "https://kagi-trouble-navi.com";
 const PATH = "/agents/key-rescue-service/";
 const SLUG = "key-rescue-service";
-const UPDATED = "2026年12月10日";
-const UPDATED_ISO = "2026-12-10T00:00:00+09:00";
+const UPDATED = "2026年12月22日";
+const UPDATED_ISO = "2026-12-22T00:00:00+09:00";
+const PUBLISHED_ISO = "2026-12-10T00:00:00+09:00";
 const NAME = "キーレスキューサービス";
 const OFFICIAL_URL = "https://kagiyakeyrescue.com/";
 
@@ -33,15 +34,17 @@ const info: { k: string; v: string }[] = [
   { k: "対応エリア", v: "41都道府県。秋田・福井・鳥取・島根・徳島・宮崎は一覧になく、福井・宮崎のページは「対象エリア外の地域です」と表示" },
   { k: "出張費・見積もり", v: "出張費0円・作業見積もり費0円。現場で確定の料金を見積もり、納得してから作業" },
   { k: "夜間・早朝", v: "21:00〜7:59 は夜間早朝料金 5,500円（税込）が別途（よくある質問）" },
-  { k: "支払方法", v: "現金、クレジットカード（JCB・VISA・Mastercard・AMERICAN EXPRESS・Diners Club）、電子マネー（auPay・メルペイ・PayPay・銀聯）。一部地域ではカード・電子マネーが使えない場合あり" },
+  { k: "支払方法", v: "現金、クレジットカード（JCB・VISA・Mastercard・AMERICAN EXPRESS・Diners Club）、電子マネー（auPay・メルペイ・PayPay・銀聯）。一部地域ではカード・電子マネーが使えない場合あり。トップのよくある質問には「後払い」も挙がっていますが、よくある質問のページ・ご利用の流れには載っておらず、内容の説明もありません" },
   { k: "保証", v: "鍵の交換・取り付けの工事と商品に1年間の無料保証（条件・対象外は記載なし）" },
-  { k: "本人確認", v: "鍵を開けるときは本人の写真付き身分証明書が必要" },
+  { k: "本人確認", v: "鍵を開けるときは身分証明書の提示が必要。問い合わせページは「写真付きの身分証明書（運転免許証・学生証・パスポート・マイナンバーカード等）」、よくある質問は「免許証・保険証・パスポート等」とし、手元にない場合も対応できる場合があるとしています" },
+  { k: "作業後アンケート", v: "公式トップに 4.6／5・394件（★5 254件・★4 125件・★3 15件・★2と★1 0件）。業者が集めた作業後のアンケートの集計です" },
 ];
 
 const faqs = [
   { q: "キーレスキューサービスの料金はいくらですか？", a: "公式サイトのトップでは、玄関の鍵開け8,800円〜（税込）、玄関の鍵交換11,000円〜（税込）＋部品代、室内ドアの鍵取り付け16,500円〜（税込）＋部品代、車の鍵作成16,500円〜（税込）です。21:00〜7:59 の作業は夜間早朝料金5,500円（税込）が別途かかります。公式の新宿区ページには、実際の請求額の中央値（鍵開け19,800円・鍵交換34,100円、税込）も載っています（2026年12月10日確認）。" },
   { q: "キャンセル料はかかりますか？", a: "公式サイトでは、作業スタッフが出張する前なら無料、現場に向かう途中のキャンセルはキャンセル料がかかるとしています。また、見積もりに納得できない場合は無料でキャンセルできる一方、鍵開けの依頼をキャンセルした場合はキャンセル料がかかることがあるとしています。金額はどのページにも書かれていないため、電話で確認してください。" },
   { q: "「鍵のレスキュー」と同じ会社ですか？", a: "いいえ。「鍵のレスキュー（鍵の110番救急車）」は別の事業者です。キーレスキューサービスの運営会社は SLS株式会社（大阪府吹田市）で、公式サイトの運営会社ページに明記されています。" },
+  { q: "キーレスキューサービスの口コミ・評判は？", a: "公式トップには、作業後のお客様アンケートの集計として 4.6／5・394件（★5 254件・★4 125件・★3 15件・★2と★1 0件）と、作業内容ごとの評価（鍵開け4.7・78件、鍵交換4.6・179件など）が載っています。業者自身が集めて掲載している評価で、当サイトでは件数や評点のまとまった第三者の口コミ評価を確認できていません。横浜市戸塚区には同じ名前の別の鍵屋があるため、口コミを読むときは電話番号（0120-201-545）を確かめてください（2026年12月22日確認）。" },
   { q: "深夜でも来てもらえますか？", a: "公式サイトの電話受付は8:00〜23:00で、「24時間」とは書かれていません。21:00〜7:59 の作業には夜間早朝料金がかかります。" },
 ];
 
@@ -68,7 +71,7 @@ const sources = [
 
 export default function KeyRescueServicePage() {
   const ld = [
-    { "@context": "https://schema.org", "@type": "Article", headline: "キーレスキューサービスの料金・対応エリア", description: DESC, image: `${SITE}/images/kv-top.jpg`, datePublished: UPDATED_ISO, dateModified: UPDATED_ISO,
+    { "@context": "https://schema.org", "@type": "Article", headline: "キーレスキューサービスの料金・対応エリア", description: DESC, image: `${SITE}/images/kv-top.jpg`, datePublished: PUBLISHED_ISO, dateModified: UPDATED_ISO,
       author: { "@type": "Organization", name: "鍵トラブルナビ編集部", url: SITE }, publisher: { "@type": "Organization", name: "鍵トラブルナビ", url: SITE }, mainEntityOfPage: { "@type": "WebPage", "@id": `${SITE}${PATH}` } },
     { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: faqs.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) },
     { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [
@@ -128,7 +131,10 @@ export default function KeyRescueServicePage() {
             <div className="mt-6 rounded-2xl border-2 border-amber-300 bg-amber-50 p-5" id="company">
               <p className="font-bold text-slate-800 mb-2">運営会社と「鍵のレスキュー」との違い</p>
               <p className="leading-loose text-slate-700 text-sm mb-2">
-                運営会社は SLS株式会社（大阪府吹田市豊津町1-18 エクラート江坂ビル8F、代表取締役 明石康弘、平成19年9月設立、資本金20百万円）で、公式サイトの運営会社ページと同社の会社概要で確認できます。同社は「鍵屋の鍵猿」なども運営しています。名前の似た「鍵のレスキュー（鍵の110番救急車）」は別の事業者で、2022年に消費者庁の注意喚起の対象になっています。実際に作業するのが社員か協力店かは、公式サイトに書かれていません（{UPDATED}確認）。
+                運営会社は SLS株式会社（大阪府吹田市豊津町1-18 エクラート江坂ビル8F、代表取締役 明石康弘、平成19年9月設立、資本金20百万円）で、公式サイトの運営会社ページと同社の会社概要で確認できます。同社は「鍵屋の鍵猿」なども運営しています（料金・受付時間の示し方は<Link href="/agents/kagizaru/" className="text-blue-700 underline">鍵猿のページ</Link>）。名前の似た「鍵のレスキュー（鍵の110番救急車）」は別の事業者で、2022年に消費者庁の注意喚起の対象になっています。実際に作業するのが社員か協力店かは、公式サイトに書かれていません（{UPDATED}確認・所在地は2026年12月10日確認）。
+              </p>
+              <p className="leading-loose text-slate-700 text-sm mb-2">
+                また、神奈川県横浜市戸塚区にも「キーレスキューサービス」という名前の鍵屋（keyrescueservice.com・電話 045-813-7752）があり、自社サイトで戸塚区を拠点に横浜市内などへ出張するとしています。本ページで紹介しているのは SLS株式会社のキーレスキューサービス（kagiyakeyrescue.com・0120-201-545）です（{UPDATED}確認）。
               </p>
               <p className="text-sm"><Link href="/agents/kagi-rescue/" className="text-amber-800 underline font-semibold">鍵のレスキュー（鍵の110番救急車）のページ</Link>／<Link href="/agents/nitamei-kagiya/" className="text-amber-800 underline font-semibold">名前が似た鍵屋の見分け方</Link></p>
             </div>
@@ -160,7 +166,7 @@ export default function KeyRescueServicePage() {
                 </tbody>
               </table>
             </div>
-            <p className="text-sm text-slate-500 mt-3">※ 出典：キーレスキューサービス 公式サイトのトップ・料金ページ・よくある質問（{UPDATED}確認）。料金ページは見出しに「税込料金」と書く形式です。公式の新宿区ページには、実際の請求額の中央値（税込）として、鍵交換34,100円・鍵開け19,800円・鍵修理22,000円が載っており、最低料金とは差があります。電話・LINE・メールで「クーポンを見た」と伝えると1,000円引きとする案内もあります。</p>
+            <p className="text-sm text-slate-500 mt-3">※ 出典：キーレスキューサービス 公式サイトのトップ・料金ページ・よくある質問（{UPDATED}確認）。料金ページは見出しに「税込料金」と書く形式です。公式の新宿区ページには、実際の請求額の中央値（税込）として、鍵交換34,100円・鍵開け19,800円・鍵修理22,000円が載っており、最低料金とは差があります（新宿区ページは2026年12月10日確認）。電話・LINE・メールで「クーポンを見た」と伝えると1,000円引きとする案内もあります。</p>
           </section>
           <section id="flow" className="scroll-mt-20 mb-14">
             <h2 className={h2}>依頼の流れ</h2>
@@ -179,13 +185,27 @@ export default function KeyRescueServicePage() {
               <li>国民生活センターは、出張解錠サービスで広告の「○○円〜」より高い料金を請求される相談が寄せられているとして、作業前に総額を確認するよう呼びかけています。金額や作業内容が説明と違うときは、消費者ホットライン「188」に相談できます。</li>
               <li>夜間早朝の割増の時間帯は、よくある質問は「21:00〜7:59」、料金ページは「夜9時〜朝8時」と書かれています。</li>
             </ul>
-            <p className="text-sm text-slate-500 mt-3">※ 出典：キーレスキューサービス 公式サイト・国民生活センター（2024年11月19日公表・{UPDATED}確認）。</p>
+            <p className="text-sm text-slate-500 mt-3">※ 出典：キーレスキューサービス 公式サイト・国民生活センター（2024年11月19日公表・2026年12月10日確認）。</p>
           </section>
           <section id="reviews" className="scroll-mt-20 mb-14">
             <h2 className={h2}>口コミ・評判を調べるときは</h2>
             <div className="rounded-2xl bg-amber-50 border border-amber-200 p-6">
-              <p className="text-slate-700 text-sm leading-relaxed">当サイトでは、件数や評点のまとまった第三者の口コミ評価を確認できていないため、口コミの要約は載せていません。名前の似た「鍵のレスキュー」の口コミが混ざっていることがあるため、口コミを読むときは公式サイト（kagiyakeyrescue.com）と電話番号（0120-201-545）が同じかを確かめてください。</p>
+              <p className="text-slate-700 text-sm leading-relaxed">当サイトでは、件数や評点のまとまった第三者の口コミ評価を確認できていないため、口コミの要約は載せていません。名前の似た「鍵のレスキュー」や、横浜市戸塚区の同じ名前の鍵屋の口コミが混ざっていることがあるため、口コミを読むときは公式サイト（kagiyakeyrescue.com）と電話番号（0120-201-545）が同じかを確かめてください。</p>
             </div>
+            <h3 className="font-bold text-lg mt-6 mb-3">公式サイトに載っている作業後アンケートの集計</h3>
+            <p className="leading-loose mb-3 text-slate-700 text-sm">公式トップには「作業後のお客様アンケートより」として次の集計が載っています。業者自身が集めて掲載しているもので、第三者の口コミサイトの評価ではありません。</p>
+            <div className="overflow-x-auto">
+              <table className="table w-full border border-slate-200">
+                <thead><tr className="bg-slate-100 text-slate-700"><th>項目</th><th>公式の表示</th></tr></thead>
+                <tbody>
+                  {[["全体", "4.6／5・394件（★5 254件・★4 125件・★3 15件・★2 0件・★1 0件）"], ["作業内容ごと", "鍵開け4.7（78件）・鍵交換4.6（179件）・鍵作成4.8（17件）・鍵取付4.5（26件）・鍵修理4.6（54件）・ドアノブ4.6（21件）・ドアクローザー4.8（19件）"], ["口コミによく出てくる言葉（公式の集計）", "安心123件・助かった92件・すぐ／早い86件・説明49件・丁寧39件"]].map(([a, b]) => (
+                    <tr key={a} className="border-b border-slate-200"><td className="font-medium whitespace-nowrap">{a}</td><td className="text-sm text-slate-700">{b}</td></tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+            <p className="text-sm text-slate-500 mt-3">※ 出典：キーレスキューサービス 公式トップ「お客様の評価」（{UPDATED}確認）。公式トップには施工事例（群馬県伊勢崎市の戸建ての玄関の非破壊解錠・車の解錠、静岡県三島市の車の鍵の出張作製など。金額の記載なし）も載っています。</p>
+            <p className="text-sm text-slate-700 mt-4">ほかの鍵業者とも比べる場合は、同じ SLS株式会社が運営する<Link href="/agents/kagizaru/" className="text-blue-700 underline">鍵屋の鍵猿</Link>や、電話受付が8:00〜20:00・20都府県対応の<Link href="/agents/machikado-kagi/" className="text-blue-700 underline">街角鍵相談所</Link>のページも参考にしてください。</p>
           </section>
           <section id="faq" className="scroll-mt-20 mb-14">
             <h2 className={h2}>よくある質問</h2>
