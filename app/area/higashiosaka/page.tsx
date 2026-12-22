@@ -3,11 +3,13 @@ import Link from "next/link";
 import Image from "next/image";
 import type { Metadata } from "next";
 import { AffBanner, AffText, hasAff } from "@/components/AffLink";
+import AreaLocalFacts from "@/components/AreaLocalFacts";
+import facts from "@/data/areaFacts/higashiosaka.json";
 
 const SITE = "https://kagi-trouble-navi.com";
 const PATH = "/area/higashiosaka/";
-const UPDATED = "2026年11月4日";
-const UPDATED_ISO = "2026-11-04";
+const UPDATED = "2026年12月22日";
+const UPDATED_ISO = "2026-12-22";
 
 export const metadata: Metadata = {
   title: {
@@ -336,9 +338,10 @@ export default function AreaPageHigashiosaka() {
     { href: "#meikaku", label: "4｜料金を事前に確認したい場合" },
     { href: "#jisha", label: "5｜自社スタッフによる対応を希望する場合" },
     { href: "#tips", label: "6｜東大阪市で鍵業者に依頼する前の確認事項（事業所・店舗の鍵は持ち出し記録の整備から）" },
-    { href: "#erabikata", label: "7｜鍵業者の選び方" },
-    { href: "#faq", label: "8｜東大阪市の鍵業者でよくある質問" },
-    { href: "#matome", label: "9｜まとめ" },
+    { href: "#chiiki", label: `7｜${facts.title}` },
+    { href: "#erabikata", label: "8｜鍵業者の選び方" },
+    { href: "#faq", label: "9｜東大阪市の鍵業者でよくある質問" },
+    { href: "#matome", label: "10｜まとめ" },
   ];
 
   return (
@@ -607,8 +610,12 @@ export default function AreaPageHigashiosaka() {
             交換の相談をするときは、扉の数、鍵の必要本数、扉側面の金属プレートに刻印された<Hl>錠前のメーカー名・型番</Hl>を控えておくと見積もりが具体的になります。複数の扉を同じ鍵で開けられるようにしたい、反対に区画ごとに分けたいといった要望があれば、その場でお伝えください。防犯性を高める方向で検討する場合は、防犯性能の高い建物部品として認定された製品を選ぶ考え方もあります。制度の見方は<Link href="/cp-nintei-jou/" className="text-primary underline">CP認定錠の解説</Link>で扱っています。なお、テナントとして入居している場合は、扉や錠の変更に貸主の許可が必要です。
           </p>
 
-          {/* 7｜選び方 */}
-          <H2 id="erabikata" num="7">東大阪市の鍵業者の選び方</H2>
+          {/* 7｜地域の公的な事実 */}
+          <H2 id="chiiki" num="7">{facts.title}</H2>
+          <AreaLocalFacts facts={facts} checked="2026年12月22日" />
+
+          {/* 8｜選び方 */}
+          <H2 id="erabikata" num="8">東大阪市の鍵業者の選び方</H2>
           <p className="leading-loose mb-6">
             鍵業者を選ぶ際は、次の4つの手順で確認することをおすすめします。事業所の依頼は本数や扉の数によって金額が変わるため、事前に整理しておくことが比較のしやすさにつながります。
           </p>
@@ -625,8 +632,8 @@ export default function AreaPageHigashiosaka() {
             電話で確認する質問（総額・断った場合の費用・運営会社・到着時刻）と、作業前・支払い時の確認事項は、地域を問わない<Link href="/kagiya-erabikata/" className="text-primary underline">鍵屋・鍵業者の選び方チェックリスト</Link>にまとめています（国民生活センターの出張解錠の相談事例にもとづく）。
           </p>
 
-          {/* 8｜FAQ */}
-          <H2 id="faq" num="8">東大阪市の鍵業者でよくある質問</H2>
+          {/* 9｜FAQ */}
+          <H2 id="faq" num="9">東大阪市の鍵業者でよくある質問</H2>
           <div className="space-y-4">
             {faqs.map((f) => (
               <div key={f.q} className="rounded-[2px] border border-border">
@@ -650,8 +657,8 @@ export default function AreaPageHigashiosaka() {
             ))}
           </div>
 
-          {/* 9｜まとめ */}
-          <H2 id="matome" num="9">まとめ</H2>
+          {/* 10｜まとめ */}
+          <H2 id="matome" num="10">まとめ</H2>
           <p className="leading-loose mb-4">
             本記事では、東大阪市で鍵開け・鍵交換を依頼できる主要4社を、一次確認した料金・受付時間・運営会社の情報で比較しました。駆けつけの速さを重視する場合はカギ110番、深夜・早朝の受付を重視する場合はカギ110番・鍵のレスキュー、料金の明確さを重視する場合は鍵のレスキューというように、目的によって適した業者は異なります。
           </p>

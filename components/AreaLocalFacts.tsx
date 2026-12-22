@@ -62,9 +62,14 @@ export default function AreaLocalFacts({ facts, checked }: { facts: AreaFacts; c
             {b.sources.map((s, i) => (
               <span key={s.url + i}>
                 {i > 0 && "、"}
-                <a href={s.url} className="underline" target="_blank" rel="noopener noreferrer">
-                  {s.label}
-                </a>
+                {/* 営利サイトからのリンクを断っている出典は url を空にし、名称だけを出す */}
+                {s.url ? (
+                  <a href={s.url} className="underline" target="_blank" rel="noopener noreferrer">
+                    {s.label}
+                  </a>
+                ) : (
+                  s.label
+                )}
               </span>
             ))}
             （{b.checked ?? checked}確認）

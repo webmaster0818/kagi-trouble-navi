@@ -28,7 +28,7 @@ const SRC = {
   rescuePrice: "https://www.kagi110qq.co.jp/price/price.html",
   rescueTokusho: "https://www.kagi110qq.co.jp/about/transaction.html",
   npa: "https://www.npa.go.jp/safetylife/seianki26/theme_a/a_b_1_main.html",
-  policePdf: "https://www.police.pref.fukuoka.jp/data/open/cnt/3/183/1/R07kakuteiCIty.pdf",
+  policePdf: "https://www.police.pref.fukuoka.jp/",
 };
 
 const agents: CityAgent[] = [

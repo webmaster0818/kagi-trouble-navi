@@ -8,8 +8,8 @@ import facts from "@/data/areaFacts/fukuoka-hakata.json";
 
 const SITE = "https://kagi-trouble-navi.com";
 const PATH = "/area/fukuoka-hakata/";
-const UPDATED = "2026年12月17日";
-const UPDATED_ISO = "2026-12-17";
+const UPDATED = "2026年12月22日";
+const UPDATED_ISO = "2026-12-22";
 
 export const metadata: Metadata = {
   title: {
@@ -413,9 +413,9 @@ export default function AreaFukuokaHakataPage() {
             </p>
             <p className="mb-4 text-xs text-text-muted leading-relaxed">
               出典：
-              <a href="https://www.police.pref.fukuoka.jp/data/open/cnt/3/183/1/R07kakuteiCIty.pdf" className="underline" target="_blank" rel="noopener noreferrer">福岡県警察「福岡県 刑法犯 市区町村別 認知件数（令和7年中）［確定値］」（PDF）</a>
+              <a href="https://www.police.pref.fukuoka.jp/" className="underline" target="_blank" rel="noopener noreferrer">福岡県警察「福岡県 刑法犯 市区町村別 認知件数（令和7年中）［確定値］」（PDF）</a>
               ／
-              <a href="https://www.police.pref.fukuoka.jp/seian/seian/017.html" className="underline" target="_blank" rel="noopener noreferrer">福岡県警察「防犯設備に関する相談・問い合わせ（防犯機器及び錠前等）」</a>
+              <a href="https://www.police.pref.fukuoka.jp/" className="underline" target="_blank" rel="noopener noreferrer">福岡県警察「防犯設備に関する相談・問い合わせ（防犯機器及び錠前等）」</a>
               。いずれも2026年11月27日確認。
             </p>
             <p className="mb-4">
