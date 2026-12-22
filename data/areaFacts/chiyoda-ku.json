@@ -1,0 +1,104 @@
+{
+ "slug": "chiyoda-ku",
+ "title": "千代田区の侵入窃盗は事務所と店舗が中心、鍵の落とし物は4署で分担",
+ "blocks": [
+  {
+   "h3": "76件のうち事務所荒し29件、出店荒し24件",
+   "paras": [
+    "令和8年1〜11月に千代田区で認知された侵入窃盗は76件です。内訳は事務所荒しが29件、出店荒しが24件で、空き巣は一番町と紀尾井町の各1件でした。事務所荒しは29件のうち20件が四番町に集まり、内幸町2丁目でも5件ありました。出店荒しは外神田の1・3・4丁目で4件ずつです。令和7年は1年間で侵入窃盗57件、うち空き巣は1件でした。いずれも公表当時の暫定値です。",
+    "職場の鍵をなくしたときは、勤務先への報告に加えて、その鍵で開く事務所や店舗の出入口がどこかも伝えてください。"
+   ],
+   "sources": [
+    {
+     "label": "警視庁「区市町村の町丁別、罪種別及び手口別認知件数」",
+     "url": "https://www.keishicho.metro.tokyo.lg.jp/about_mpd/jokyo_tokei/jokyo/ninchikensu.html"
+    }
+   ]
+  },
+  {
+   "h3": "霞が関・一ツ橋・内神田3丁目は同じ町でも署が違う",
+   "paras": [
+    "区内は4つの警察署が受け持っています。霞が関は1丁目が丸の内署、2・3丁目が麹町署、一ツ橋は1丁目が麹町署、2丁目が神田署です。内神田3丁目は番地によって神田署と万世橋署に分かれるため、落とした場所の番地まで控えておくと問い合わせ先を決めやすくなります。"
+   ],
+   "table": {
+    "head": [
+     "警察署",
+     "主な町",
+     "電話"
+    ],
+    "rows": [
+     [
+      "麹町警察署（麹町1-4-5）",
+      "麹町、一番町〜六番町、飯田橋、富士見、九段北、九段南、紀尾井町、平河町、永田町、隼町",
+      "03-3234-0110"
+     ],
+     [
+      "丸の内警察署（有楽町1-9-2）",
+      "丸の内、大手町、有楽町、内幸町、日比谷公園、皇居外苑",
+      "03-3213-0110"
+     ],
+     [
+      "神田警察署（神田錦町3-3-2）",
+      "神田神保町、神田駿河台、神田小川町、神田錦町、神田三崎町、西神田、内神田1・2丁目",
+      "03-3295-0110"
+     ],
+     [
+      "万世橋警察署（外神田1-16-5）",
+      "外神田、岩本町、東神田、鍛冶町、神田須田町、神田佐久間町、神田和泉町",
+      "03-3257-0110"
+     ]
+    ]
+   },
+   "sources": [
+    {
+     "label": "警視庁「千代田区から探す」",
+     "url": "https://www.keishicho.metro.tokyo.lg.jp/about_mpd/shokai/ichiran/kensaku/chiyoda.html"
+    },
+    {
+     "label": "警視庁「麹町警察署」",
+     "url": "https://www.keishicho.metro.tokyo.lg.jp/about_mpd/shokai/ichiran/kankatsu/kojimachi/index.html"
+    },
+    {
+     "label": "警視庁「丸の内警察署」",
+     "url": "https://www.keishicho.metro.tokyo.lg.jp/about_mpd/shokai/ichiran/kankatsu/marunouchi/index.html"
+    },
+    {
+     "label": "警視庁「神田警察署」",
+     "url": "https://www.keishicho.metro.tokyo.lg.jp/about_mpd/shokai/ichiran/kankatsu/kanda/index.html"
+    },
+    {
+     "label": "警視庁「万世橋警察署」",
+     "url": "https://www.keishicho.metro.tokyo.lg.jp/about_mpd/shokai/ichiran/kankatsu/manseibashi/index.html"
+    }
+   ]
+  },
+  {
+   "h3": "風ぐるまの忘れ物は、およそ1週間で警察へ移る",
+   "paras": [
+    "区内を走る乗合バス「風ぐるま」の車内で落とした鍵は、おおむね1週間、運行事業者の営業所か本社で保管されます。問い合わせ先は、区役所3階の日立自動車交通 千代田営業所（03-3222-9977、午前9時〜午後5時、12月31日〜1月3日は休み）です。1週間を過ぎると、本社の最寄りの警察署に引き渡されます。"
+   ],
+   "sources": [
+    {
+     "label": "千代田区「『風ぐるま』よくある質問」をもとに作成",
+     "url": "https://www.city.chiyoda.lg.jp/koho/kenko/koresha/gaishutsu/shin-kazaguruma/qa.html"
+    }
+   ]
+  },
+  {
+   "h3": "警察での受け取りは12月28日まで、次は1月4日から",
+   "paras": [
+    "警察署と警視庁遺失物センターの受け取り窓口は、平日の午前8時30分〜午後4時30分です。12月29日〜1月3日は休みになります。センターには休日や夜間に使える返還ロッカーがありますが、身元の分かる記名品が入っていない落とし物は対象外です。鍵だけを落とした場合は、窓口が開いている日に受け取る予定を立ててください。"
+   ],
+   "sources": [
+    {
+     "label": "警視庁「落とし物が見つかった方」",
+     "url": "https://www.keishicho.metro.tokyo.lg.jp/sodan/otoshimono/found.html"
+    },
+    {
+     "label": "警視庁「警視庁遺失物センター案内図」",
+     "url": "https://www.keishicho.metro.tokyo.lg.jp/sodan/otoshimono/annai.html"
+    }
+   ]
+  }
+ ]
+}
