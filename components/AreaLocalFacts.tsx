@@ -9,6 +9,7 @@ export interface AreaFacts {
     paras: string[];
     table?: { head: string[]; rows: string[][] };
     sources: { label: string; url: string }[];
+    checked?: string; // このブロックだけ確認日が違うとき
   }[];
 }
 
@@ -66,7 +67,7 @@ export default function AreaLocalFacts({ facts, checked }: { facts: AreaFacts; c
                 </a>
               </span>
             ))}
-            （{checked}確認）
+            （{b.checked ?? checked}確認）
           </p>
         </section>
       ))}
