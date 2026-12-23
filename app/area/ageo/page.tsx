@@ -3,11 +3,13 @@ import Link from "next/link";
 import Image from "next/image";
 import type { Metadata } from "next";
 import { AffBanner, AffText, hasAff } from "@/components/AffLink";
+import AreaLocalFacts from "@/components/AreaLocalFacts";
+import facts from "@/data/areaFacts/ageo.json";
 
 const SITE = "https://kagi-trouble-navi.com";
 const PATH = "/area/ageo/";
-const UPDATED = "2026年11月4日";
-const UPDATED_ISO = "2026-11-04";
+const UPDATED = "2026年12月23日";
+const UPDATED_ISO = "2026-12-23";
 
 export const metadata: Metadata = {
   title: {
@@ -336,9 +338,10 @@ export default function AreaPageAgeo() {
     { href: "#meikaku", label: "4｜料金を事前に確認したい場合" },
     { href: "#jisha", label: "5｜自社スタッフによる対応を希望する場合" },
     { href: "#ageo-tips", label: "6｜上尾市で鍵業者に依頼する前の確認事項（合鍵を作る際に、店で作れる鍵と作れない鍵）" },
-    { href: "#erabikata", label: "7｜鍵業者の選び方" },
-    { href: "#faq", label: "8｜上尾市の鍵業者でよくある質問" },
-    { href: "#matome", label: "9｜まとめ" },
+    { href: "#chiiki", label: `7｜${facts.title}` },
+    { href: "#erabikata", label: "8｜鍵業者の選び方" },
+    { href: "#faq", label: "9｜上尾市の鍵業者でよくある質問" },
+    { href: "#matome", label: "10｜まとめ" },
   ];
 
   return (
@@ -604,8 +607,12 @@ export default function AreaPageAgeo() {
             郵送やインターネットで注文する場合は、やりとりする情報に注意してください。鍵の写真を送る場合や、鍵に刻印された番号を伝える場合は、<Hl>この番号だけで合鍵が作れてしまう場合があるため、誰に、どのような経路で渡すのかを確認してから</Hl>にしてください。また、賃貸物件では鍵の本数にも注意が必要です。賃貸では、貸主や管理会社が渡した鍵の本数を把握していることが多く、退去時には受け取った本数を返すことになります。無断で増やした合鍵によって本数が合わない場合、退去時の精算でトラブルになることがあります。増やす必要がある場合は、先に管理会社へご相談ください。鍵番号の扱いは<Link href="/key-number-aikagi/" className="text-primary underline">鍵番号からの合鍵作成</Link>、賃貸の費用の考え方は<Link href="/chintai-kagi-koukan-hiyou/" className="text-primary underline">賃貸の鍵交換費用</Link>で整理しています。
           </p>
 
-          {/* 7｜選び方 */}
-          <H2 id="erabikata" num="7">上尾市の鍵業者の選び方</H2>
+          {/* 7｜地域の公的な事実 */}
+          <H2 id="chiiki" num="7">{facts.title}</H2>
+          <AreaLocalFacts facts={facts} checked="2026年12月23日" />
+
+          {/* 8｜選び方 */}
+          <H2 id="erabikata" num="8">上尾市の鍵業者の選び方</H2>
           <p className="leading-loose mb-6">
             鍵業者を選ぶ際は、次の4つの手順で確認することをおすすめします。合鍵に関する相談は日程に余裕があるため、条件をそろえて比較することができます。
           </p>
@@ -622,8 +629,8 @@ export default function AreaPageAgeo() {
             電話で確認する質問（総額・断った場合の費用・運営会社・到着時刻）と、作業前・支払い時の確認事項は、地域を問わない<Link href="/kagiya-erabikata/" className="text-primary underline">鍵屋・鍵業者の選び方チェックリスト</Link>にまとめています（国民生活センターの出張解錠の相談事例にもとづく）。
           </p>
 
-          {/* 8｜FAQ */}
-          <H2 id="faq" num="8">上尾市の鍵業者でよくある質問</H2>
+          {/* 9｜FAQ */}
+          <H2 id="faq" num="9">上尾市の鍵業者でよくある質問</H2>
           <div className="space-y-4">
             {faqs.map((f) => (
               <div key={f.q} className="rounded-[2px] border border-border">
@@ -647,8 +654,8 @@ export default function AreaPageAgeo() {
             ))}
           </div>
 
-          {/* 9｜まとめ */}
-          <H2 id="matome" num="9">まとめ</H2>
+          {/* 10｜まとめ */}
+          <H2 id="matome" num="10">まとめ</H2>
           <p className="leading-loose mb-4">
             上尾市で鍵開け・鍵交換を依頼できる主要4社を、一次確認した料金・受付時間・運営会社の情報で比較しました。到着の早さを重視する場合はカギ110番、深夜・早朝の受付を重視する場合はカギ110番・鍵のレスキュー、料金の明確さを重視する場合は鍵のレスキューというように、目的によって適した業者は異なります。
           </p>

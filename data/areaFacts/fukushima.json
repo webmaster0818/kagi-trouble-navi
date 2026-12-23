@@ -1,0 +1,76 @@
+{
+ "slug": "fukushima",
+ "title": "福島市は警察署が2つ：鍵の遺失届の窓口と盗難の施錠状況",
+ "blocks": [
+  {
+   "h3": "飯坂・瀬上・笹谷は福島北警察署、中心部は福島警察署",
+   "paras": [
+    "福島市は、住んでいる地区によって管轄の警察署が異なります。飯坂町・丸子・瀬上町・宮代・下飯坂・北矢野目・南矢野目・笹谷・大笹生は福島北警察署で、本内と鎌田は字によって2つの署に分かれます。それ以外の地区は、おおむね福島警察署の管轄です。",
+    "鍵を落としたときの遺失届は、最寄りの警察署・交番・駐在所で受け付けており、オンラインでも届け出ができます。見つかった鍵を警察署で受け取る窓口は、平日の午前9時から午後4時までです。仕事の都合で平日に行けない場合は、受け取りの方法を署に確認してください。"
+   ],
+   "table": {
+    "head": [
+     "警察署",
+     "所在地・電話",
+     "主な交番"
+    ],
+    "rows": [
+     [
+      "福島警察署",
+      "上町7番31号 024-522-2121",
+      "駅前 024-522-1221、西部 024-534-1225、大森 024-546-1497、清水 024-557-5226、南部 024-545-1209"
+     ],
+     [
+      "福島北警察署",
+      "飯坂町平野字江合2-8 024-554-0110",
+      "飯坂幹部 024-542-3361、瀬上 024-553-1229、笹谷 024-557-6072"
+     ]
+    ]
+   },
+   "sources": [
+    {
+     "label": "福島県警察「福島警察署 警察署の紹介」",
+     "url": "https://www.police.pref.fukushima.jp/policestation/01_fukushima/shokai.html"
+    },
+    {
+     "label": "同「福島北警察署 警察署の紹介」",
+     "url": "https://www.police.pref.fukushima.jp/policestation/02_fukukita/shokai.html"
+    },
+    {
+     "label": "同「福島警察署 交番・駐在所」",
+     "url": "https://www.police.pref.fukushima.jp/policestation/01_fukushima/koban.html"
+    },
+    {
+     "label": "同「福島北警察署 交番・駐在所」",
+     "url": "https://www.police.pref.fukushima.jp/policestation/02_fukukita/koban.html"
+    },
+    {
+     "label": "同「落とし物」",
+     "url": "https://www.police.pref.fukushima.jp/05_03otoshimono.html"
+    },
+    {
+     "label": "同「警察署等における窓口受付時間のご案内」",
+     "url": "https://www.police.pref.fukushima.jp/02.oshirase/-1keimu/madoguchi_tansyuku.pdf"
+    }
+   ]
+  },
+  {
+   "h3": "自転車盗195件中130件、車上ねらい26件中22件が無施錠",
+   "paras": [
+    "福島市の刑法犯の認知件数は、令和8年11月末の暫定値で1,244件でした。前年同期より84件多く、同じ期間に県全体では7,943件から7,327件に減っています。",
+    "令和6年の公開データで施錠の有無を見ると、自転車盗は195件のうち130件、車上ねらいは26件のうち22件が鍵をかけていない状態での被害でした。自動車盗も10件のうち7件は、エンジンキーが車内や車の周辺に置かれていました。自転車盗の74件は福島駅前の交番の管内で起きています。",
+    "引っ越しの荷物を運ぶ間や、駅前に自転車を短時間止める間も、鍵を抜いて手元に持つようにしてください。"
+   ],
+   "sources": [
+    {
+     "label": "福島県警察「犯罪統計（令和8年11月末・暫定値）」",
+     "url": "https://www.police.pref.fukushima.jp/07.anzen/-hanzaitoukei/r08.pdf"
+    },
+    {
+     "label": "同「犯罪オープンデータ（令和6年）」をもとに集計",
+     "url": "https://www.police.pref.fukushima.jp/seianki/homepage/top_page/R04custom.crime_open_data.html"
+    }
+   ]
+  }
+ ]
+}

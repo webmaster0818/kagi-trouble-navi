@@ -423,7 +423,7 @@ export default function AreaMeguroKuPage() {
             <p className="mb-4 text-xs text-text-muted leading-relaxed">
               出典：
               <a href="https://www.city.meguro.tokyo.jp/seikatsuanzen/bousaianzen/bouhan/tatemonobouhankinkyu.html" className="underline" target="_blank" rel="noopener noreferrer">目黒区「防犯機器等購入費用の一部を補助します」</a>
-              （2026年11月29日確認）。
+              （2026年12月23日確認）。
             </p>
             <p className="mb-4">
               落ち着いた住宅街に戸建てが並ぶ目黒区では、鍵のトラブル対応だけでなく、「現在の玄関の鍵で防犯上問題ないか」「防犯性をさらに高めたい」といった相談も多く見られます。高価な錠前へ交換する前に、現状の弱点の見つけ方と、CPマークやディンプルキーといった部品選びの判断基準を把握しておくことで、費用対効果の高い防犯対策を行うことができます。
