@@ -211,7 +211,7 @@ export default function ChintaiKagiKoukanHiyouPage() {
           {/* 業者に頼む判断と選び方 */}
           <h2 className="text-xl font-bold text-text-primary mb-4">鍵業者に依頼する場合の判断と選び方</h2>
           <p className="text-sm text-text-secondary leading-relaxed mb-4">
-            借主負担で交換することになった場合や、管理会社から「業者は自分で手配してよい」と言われた場合は、鍵の専門業者に依頼することになります。交換費用は<strong>鍵の種類（刻みキー・ディンプルキー・電子錠など）や依頼する時間帯によって大きく変わる</strong>ため、特定の金額だけで判断せず、作業前に「部品代＋作業費＋出張料を含めた総額」の見積もりを必ず確認してください。電話で伝えられる金額は最低料金であることが多い点にも注意が必要です。
+            借主負担で交換することになった場合や、管理会社から「業者は自分で手配してよい」と言われた場合は、鍵の専門業者に依頼することになります。交換費用は<strong>鍵の種類（刻みキー・ディンプルキー・電子錠など）や依頼する時間帯によって大きく変わる</strong>ため、特定の金額だけで判断せず、作業前に「部品代＋作業費＋出張料を含めた総額」の見積もりを必ず確認してください。電話で伝えられる金額は最低料金であることが多い点にも注意が必要です。街角鍵相談所のように、無料の現地調査で見積もりを出し、金額を了承してから作業を始める流れを案内している業者であれば（<a href="/agents/machikado-kagi/" className="text-primary underline">街角鍵相談所の依頼の流れ</a>）、作業前に見積もりを管理会社へ見せて相談できます。
           </p>
           <p className="text-sm text-text-secondary leading-relaxed mb-10">
             料金の目安を事前に把握したい方は<a href="/ryokin/" className="text-primary underline">鍵開け・鍵交換の料金相場</a>を、料金体系や対応エリアで業者を比べたい方は<a href="/agents/" className="text-primary underline">鍵業者の比較</a>をご覧ください。賃貸の場合は、見積もり内容を管理会社に共有してから作業に進むとトラブルを防げます。

@@ -3,11 +3,13 @@ import Link from "next/link";
 import Image from "next/image";
 import type { Metadata } from "next";
 import { AffBanner, AffText, hasAff } from "@/components/AffLink";
+import AreaLocalFacts from "@/components/AreaLocalFacts";
+import facts from "@/data/areaFacts/yokohama-aoba.json";
 
 const SITE = "https://kagi-trouble-navi.com";
 const PATH = "/area/yokohama-aoba/";
-const UPDATED = "2026年11月4日";
-const UPDATED_ISO = "2026-11-04";
+const UPDATED = "2026年12月23日";
+const UPDATED_ISO = "2026-12-23";
 
 export const metadata: Metadata = {
   title: {
@@ -336,9 +338,10 @@ export default function AreaYokohamaAobaPage() {
     { href: "#meikaku", label: "4｜料金を事前に確認したい場合" },
     { href: "#jisha", label: "5｜自社スタッフによる対応を希望する場合" },
     { href: "#tips", label: "6｜青葉区で鍵業者に依頼する前の確認事項（子どもの鍵とスマートロック導入前の確認）" },
-    { href: "#erabikata", label: "7｜鍵業者の選び方" },
-    { href: "#faq", label: "8｜青葉区の鍵業者でよくある質問" },
-    { href: "#matome", label: "9｜まとめ" },
+    { href: "#chiiki", label: `7｜${facts.title}` },
+    { href: "#erabikata", label: "8｜鍵業者の選び方" },
+    { href: "#faq", label: "9｜青葉区の鍵業者でよくある質問" },
+    { href: "#matome", label: "10｜まとめ" },
   ];
 
   return (
@@ -608,8 +611,12 @@ export default function AreaYokohamaAobaPage() {
             家族での使い方も、購入前に検討しておくべき点です。<Hl>誰のスマートフォンから開けられるようにするのか、子どもに専用の解錠手段（暗証番号やカードなど）を渡すのか、家族が増減したときに権限をどう見直すのか</Hl>など、製品によって共有できる人数や権限の細かさが異なります。オートロック機能を有効にすると、ゴミ出しで外に出た瞬間に施錠されて締め出される可能性もあるため、機能を有効にするかどうかも含めて家族で相談しておいてください。あわせて、内側からの不正解錠を防ぐ観点では<Link href="/thumb-turn-taisaku/" className="text-primary underline">サムターン回し対策</Link>も確認しておくと、扉まわりの備えが揃います。
           </p>
 
-          {/* 7｜選び方 */}
-          <H2 id="erabikata" num="7">青葉区の鍵業者の選び方</H2>
+          {/* 7｜地域の公的な事実 */}
+          <H2 id="chiiki" num="7">{facts.title}</H2>
+          <AreaLocalFacts facts={facts} checked="2026年12月23日" />
+
+          {/* 8｜選び方 */}
+          <H2 id="erabikata" num="8">青葉区の鍵業者の選び方</H2>
           <p className="leading-loose mb-6">
             鍵業者を選ぶ際は、次の4つの手順で確認することをおすすめします。緊急時は即決しがちですが、依頼前に数分の確認を行うことで、多くのトラブルを防ぐことができます。
           </p>
@@ -626,8 +633,8 @@ export default function AreaYokohamaAobaPage() {
             電話で確認する質問（総額・断った場合の費用・運営会社・到着時刻）と、作業前・支払い時の確認事項は、地域を問わない<Link href="/kagiya-erabikata/" className="text-primary underline">鍵屋・鍵業者の選び方チェックリスト</Link>にまとめています（国民生活センターの出張解錠の相談事例にもとづく）。
           </p>
 
-          {/* 8｜FAQ */}
-          <H2 id="faq" num="8">青葉区の鍵業者でよくある質問</H2>
+          {/* 9｜FAQ */}
+          <H2 id="faq" num="9">青葉区の鍵業者でよくある質問</H2>
           <div className="space-y-4">
             {faqs.map((f) => (
               <div key={f.q} className="rounded-[2px] border border-border">
@@ -651,8 +658,8 @@ export default function AreaYokohamaAobaPage() {
             ))}
           </div>
 
-          {/* 9｜まとめ */}
-          <H2 id="matome" num="9">まとめ</H2>
+          {/* 10｜まとめ */}
+          <H2 id="matome" num="10">まとめ</H2>
           <p className="leading-loose mb-4">
             本記事では、横浜市青葉区で鍵開け・鍵交換を依頼できる主要4社を、一次確認した料金・受付時間・運営会社の情報で比較しました。駆けつけの速さを重視する場合はカギ110番、深夜・早朝のトラブルにはカギ110番・鍵のレスキュー、料金の明確さを重視する場合は鍵のレスキューというように、目的によって適した業者は異なります。
           </p>

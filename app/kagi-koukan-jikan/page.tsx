@@ -82,7 +82,7 @@ export default function Page() {
           h2: "業者の公式サイトにある作業時間の比較",
           body: (
             <>
-              <p>当サイトで各社の公式サイトを確認し、作業時間の記載があったものを並べました。鍵猿とキーレスキューサービスは、同じSLS株式会社が運営しています。</p>
+              <p>当サイトで各社の公式サイトを確認し、作業時間の記載があったものを並べました。鍵猿とキーレスキューサービスは、同じSLS株式会社が運営しています。交換の料金や夜間の加算は<a href="/agents/key-rescue-service/" className="text-primary underline">キーレスキューサービスの料金・対応エリア</a>で説明しています。</p>
               <SimpleTable head={["業者", "作業時間の記載", "記載の範囲"]} rows={rows} />
               <p className="text-xs text-text-muted">
                 出典：<Ext href={SRC.zaruChange}>鍵猿「鍵の交換」</Ext>、<Ext href={SRC.krs}>キーレスキューサービス「よくある質問」</Ext>、<Ext href={SRC.k110}>カギ110番「玄関の鍵交換費用」</Ext>（いずれも{CHECKED}）。キーレスキューサービスとカギ110番は、当サイトの広告掲載先です。

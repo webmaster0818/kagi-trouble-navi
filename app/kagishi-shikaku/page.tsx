@@ -196,7 +196,7 @@ export default function KagishiShikakuPage() {
             鍵開けや鍵交換を依頼するときの判断軸は、資格の肩書きではなく<strong>作業前に総額を確定できるかどうか</strong>です。部品代・作業費・出張料・時間帯料金をすべて含んだ金額を提示し、キャンセル条件も明示する業者であれば、後から想定外の請求になるリスクを大きく減らせます。作業内容ごとのおおよその費用の目安は<a href="/ryokin/" className="text-primary underline">鍵開け・鍵交換の料金相場</a>で事前に確認しておくと、提示された見積もりが妥当かどうかを判断しやすくなります。
           </p>
           <p className="text-sm text-text-secondary leading-relaxed mb-10">
-            緊急時でも、電話で概算・出張料・キャンセル料の3点を聞くだけで、業者の姿勢をおおむね把握できます。複数の業者を落ち着いて比較する場合は<a href="/agents/" className="text-primary underline">鍵業者の比較</a>を参考にしてください。
+            緊急時でも、電話で概算・出張料・キャンセル料の3点を聞くだけで、業者の姿勢をおおむね把握できます。キャンセル料は時点によって変わることがあり、キーレスキューサービスは、作業スタッフが出張する前は無料、現場へ向かう途中はキャンセル料がかかるとしています（<a href="/agents/key-rescue-service/" className="text-primary underline">キーレスキューサービスのキャンセル条件</a>）。複数の業者を落ち着いて比較する場合は<a href="/agents/" className="text-primary underline">鍵業者の比較</a>を参考にしてください。
           </p>
 
           {/* CTA */}

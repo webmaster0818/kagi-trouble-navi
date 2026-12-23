@@ -150,6 +150,9 @@ export default function Page() {
                 鍵のないドアノブ（空錠）を、表示錠や間仕切錠など鍵付きの室内錠に替える方法です。交換用の製品は、バックセット・ドア厚・フロントの刻印の3点が今のドアに合うものを選びます。採寸の方法は<a href="/doorknob-koukan/" className="text-primary underline">ドアノブ・ラッチの故障と交換の基礎知識</a>で解説しています。
               </p>
               <p>
+                自分での交換が難しい場合は、鍵業者に取り付けを頼む方法もあります。キーレスキューサービスは、室内ドアの鍵取り付けを16,500円〜（税込）と部品代で案内しています（<a href="/agents/key-rescue-service/" className="text-primary underline">キーレスキューサービスの料金</a>）。
+              </p>
+              <p>
                 多くの室内錠には、外側から開けられる非常解錠装置が付いています。中で人が倒れた、子どもが閉じこもったといったときの開け方は<a href="/shitsunai-toilet-kagi/" className="text-primary underline">室内ドア・トイレの鍵が開かないときの対処法</a>をご覧ください。
               </p>
             </>

@@ -207,6 +207,7 @@ export default function NitameiKagiyaPage() {
               <li>電話で「御社の会社名」と「実際に来る方の会社名」を確認する（加盟店方式の業者では、別の会社の作業員が来ます）</li>
               <li>作業前に渡される見積書の<strong>業者名・総額・キャンセル条件</strong>を確認してから署名する</li>
             </ol>
+            <p className="mt-3 text-sm leading-relaxed text-slate-700">名前がまったく同じ鍵屋もあります。キーレスキューサービスには、SLS株式会社（大阪府吹田市）が運営するものと、横浜市戸塚区の鍵屋の2つがあり、電話番号で見分けられます（<Link href="/agents/key-rescue-service/" className="text-blue-700 underline">キーレスキューサービスの運営会社と電話番号</Link>）。公式ページに会社名が見当たらない場合は、同じドメインの総合サイトも確認してください（<Link href="/agents/machikado-kagi/" className="text-blue-700 underline">街角鍵相談所の運営会社について確認した内容</Link>）。</p>
           </section>
 
           <section className="mb-12">

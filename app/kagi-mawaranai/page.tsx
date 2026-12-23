@@ -221,7 +221,7 @@ export default function KagiMawaranaiPage() {
             ))}
           </ul>
           <p className="text-sm text-text-secondary leading-relaxed mb-4">
-            業者選びで最も重要なのは、<strong>作業を始める前に「出張料・部品代・作業費を含めた総額」の見積もりを確認する</strong>ことです。電話で伝えられる金額は最低料金であることが多く、現地で症状を見たうえでの総額提示と、追加料金の有無を必ず確認してください。見積もりに納得できなければ、その場で断って構いません。キャンセル料の条件も作業前に確認しておくと安心です。
+            業者選びで最も重要なのは、<strong>作業を始める前に「出張料・部品代・作業費を含めた総額」の見積もりを確認する</strong>ことです。電話で伝えられる金額は最低料金であることが多く、現地で症状を見たうえでの総額提示と、追加料金の有無を必ず確認してください。見積もりに納得できなければ、その場で断って構いません。キャンセル料の条件も作業前に確認しておくと安心です。総額の一例として、街角鍵相談所の公式の施工事例には、鍵が刺さるが回らない玄関で、開錠と鍵交換を行い40,000円と表示したものがあります（税込・税別の記載なし。<a href="/agents/machikado-kagi/" className="text-primary underline">街角鍵相談所の施工事例と料金</a>）。
           </p>
           <p className="text-sm text-text-secondary leading-relaxed mb-10">
             各社の公式料金は<a href="/ryokin-index/" className="text-primary underline">鍵トラブル料金インデックス</a>を、料金体系や対応エリアで業者を比べたい方は<a href="/agents/" className="text-primary underline">鍵業者の比較</a>をご覧ください。公式の料金表示を確認したうえで見積もりを取ると、高すぎる請求にも気づくことができます。

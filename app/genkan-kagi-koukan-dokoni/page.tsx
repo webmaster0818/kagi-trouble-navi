@@ -114,6 +114,9 @@ export default function GenkanKagiKoukanDokoniPage() {
             </table>
           </div>
           <p className="text-xs text-text-muted leading-relaxed mb-10" dangerouslySetInnerHTML={{ __html: "上記は依頼先を選ぶ際の観点を整理したもので、各店舗・業者の対応内容は個別にご確認ください。" }} />
+          <p className="text-sm text-text-secondary leading-relaxed mb-10">
+            出張の鍵屋は、住まいの地域が対応エリアに入っているかを先に確認します。公式の案内では、キーレスキューサービスが41都道府県（<a href="/agents/key-rescue-service/" className="text-primary underline">キーレスキューサービスの対応エリア</a>）、街角鍵相談所が20都府県です（<a href="/agents/machikado-kagi/" className="text-primary underline">街角鍵相談所の対応エリア</a>）。
+          </p>
           <h2 className="text-xl font-bold text-text-primary mb-4">依頼する前に確認しておくこと</h2>
           <div className="bg-surface-alt rounded-xl p-5 mb-10">
             <p className="text-sm text-text-secondary leading-relaxed mb-3" dangerouslySetInnerHTML={{ __html: "依頼先にかかわらず、<strong>錠前のメーカーと型番</strong>が分かると、適合する部品の確認がスムーズになります。美和ロックの場合、ドアの側面にある金属板（フロントプレート）の「MIWA」の刻印の下に、シリーズ名が刻印されています。ただし、製品を特定するための記号の一部は製品本体にないため、特定が必要な場合はサービス代行店に相談するよう案内されています。錠前の種類の見分け方は<a href=\"/joumae-type-zukan/\" class=\"text-primary underline\">錠前タイプ図鑑</a>をご覧ください。" }} />
