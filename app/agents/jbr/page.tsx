@@ -6,7 +6,7 @@ import type { Metadata } from "next";
 
 const SITE = "https://kagi-trouble-navi.com";
 const PATH = "/agents/jbr/";
-const UPDATED = "2026年12月1日";
+const UPDATED = "2026年12月24日";
 
 export const metadata: Metadata = {
   title: { absolute: "ジャパンベストレスキュー（JBR）の口コミ・評判｜鍵の「生活救急車」は今どこが運営？【2026年10月】｜鍵トラブルナビ" },
@@ -52,7 +52,7 @@ const reviewSources = [
   { kind: "水まわり", site: "みん評「JBR生活救急車（水トラブル）」", url: "https://minhyo.jp/jbr-water", note: "水まわりサービスの口コミ" },
   { kind: "社員の会社評価（サービスの評価ではない）", site: "OpenWork", url: "https://www.openwork.jp/company.php?m_id=a0910000000Fqkw", note: "会社評価スコア2.78（回答者60人・社員クチコミ329件）。掲載先は「存続状況が確認できないためデータの更新を停止」と表示" },
   { kind: "社員の会社評価（サービスの評価ではない）", site: "エン カイシャの評判", url: "https://en-hyouban.com/company/10006015180/", note: "総合評価3.0（回答者 正社員28名・口コミ288件）" },
-  { kind: "社員の会社評価（サービスの評価ではない）", site: "転職会議", url: "https://jobtalk.jp/companies/476/answers", note: "評価3.20（口コミ135件）。「ジャパンベストレスキュー 評判」で上位に出るのは主にこの種類" },
+  { kind: "社員の会社評価（サービスの評価ではない）", site: "転職会議", url: "https://jobtalk.jp/companies/476/answers", note: "評価3.20（口コミ136件）。「ジャパンベストレスキュー 評判」で上位に出るのは主にこの種類" },
 ];
 
 const faqs = [
@@ -70,7 +70,7 @@ export default function JbrPage() {
     description: "JBRの口コミ・評判を鍵・水まわり・社員評価に分けて整理し、鍵サービスの運営移管の経緯と現在の依頼先を一次情報で解説した記事です。",
     image: `${SITE}/images/kv-top.jpg`,
     datePublished: "2026-06-20T00:00:00+09:00",
-    dateModified: "2026-12-01T00:00:00+09:00",
+    dateModified: "2026-12-24T00:00:00+09:00",
     author: { "@type": "Organization", name: "鍵トラブルナビ編集部", url: SITE },
     publisher: { "@type": "Organization", name: "鍵トラブルナビ", url: SITE },
     mainEntityOfPage: { "@type": "WebPage", "@id": `${SITE}${PATH}` },
@@ -158,7 +158,7 @@ export default function JbrPage() {
                   <tr><th className="bg-slate-50">上場</th><td>2024年3月25日に上場廃止（現在は非上場）</td></tr>
                 </tbody>
               </table>
-              <p className="text-xs text-slate-500 mt-2">出典：<a href="https://www.jbr.co.jp/company/" target="_blank" rel="noopener nofollow" className="underline">JBR 企業概要</a>（2026年12月1日確認）・<a href="https://www.jpx.co.jp/news/1023/20240222-11.html" target="_blank" rel="noopener nofollow" className="underline">JPX 上場廃止等の決定</a></p>
+              <p className="text-xs text-slate-500 mt-2">出典：<a href="https://www.jbr.co.jp/company/" target="_blank" rel="noopener nofollow" className="underline">JBR 企業概要</a>（2026年12月24日確認）・<a href="https://www.jpx.co.jp/news/1023/20240222-11.html" target="_blank" rel="noopener nofollow" className="underline">JPX 上場廃止等の決定</a></p>
             </div>
           </section>
 
@@ -207,7 +207,7 @@ export default function JbrPage() {
             <div className="rounded-2xl bg-amber-50 border border-amber-200 p-6">
               <p className="text-slate-700 text-sm leading-relaxed">鍵サービスの口コミ（みん評）を編集部が確認した傾向では、<strong>好意的な声</strong>は「明細・料金を作業前に示してくれた」「全国対応で依頼しやすい」、<strong>否定的な声</strong>は「サイトの表示額と実際の見積もりに差があった」「料金・品質にばらつきがある」です。いずれも承継前のJBR時代の投稿を含みます。</p>
               <p className="text-slate-500 text-xs leading-relaxed mt-3">※ 個別の口コミの引用ではなく、編集部の要約です（2026年7月時点の閲覧に基づく）。件数・平均点は、掲載先で最新の値をご確認ください。</p>
-              <p className="text-slate-500 text-xs leading-relaxed mt-2">※ 表の社員評価（OpenWork・エン カイシャの評判・転職会議）の点数と件数は、2026年12月1日に各掲載ページで確認した値です。働く人から見た会社の評価で、鍵開けなどのサービスの評価ではありません。</p>
+              <p className="text-slate-500 text-xs leading-relaxed mt-2">※ 表の社員評価（OpenWork・エン カイシャの評判・転職会議）の点数と件数は、OpenWork と転職会議が2026年12月24日、エン カイシャの評判が2026年12月1日に各掲載ページで確認した値です。働く人から見た会社の評価で、鍵開けなどのサービスの評価ではありません。</p>
             </div>
           </section>
 
@@ -235,7 +235,7 @@ export default function JbrPage() {
 
           <section id="sources" className="scroll-mt-20 mb-14">
             <h2 className="text-2xl md:text-3xl font-bold border-l-4 border-amber-500 pl-4 mb-5">本記事の出典・参照元</h2>
-            <p className="leading-loose mb-4 text-slate-700">確認日：{UPDATED}</p>
+            <p className="leading-loose mb-4 text-slate-700">確認日：2026年12月1日（企業概要・OpenWork・転職会議は2026年12月24日）</p>
             <ul className="space-y-2 text-sm">
               {[
                 ["JBR 企業概要", "https://www.jbr.co.jp/company/"],
