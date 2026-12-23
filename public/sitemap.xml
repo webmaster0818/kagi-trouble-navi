@@ -43,9 +43,9 @@
   <url><loc>https://kagi-trouble-navi.com/agents/kagizaru/</loc>
     <lastmod>2026-12-16</lastmod><priority>0.8</priority><changefreq>monthly</changefreq></url>
   <url><loc>https://kagi-trouble-navi.com/agents/kagi-kyukyusha/</loc>
-    <lastmod>2026-11-04</lastmod><priority>0.8</priority><changefreq>monthly</changefreq></url>
+    <lastmod>2026-12-23</lastmod><priority>0.8</priority><changefreq>monthly</changefreq></url>
   <url><loc>https://kagi-trouble-navi.com/agents/kagi-24h-kyukyusha/</loc>
-    <lastmod>2026-11-03</lastmod><priority>0.8</priority><changefreq>monthly</changefreq></url>
+    <lastmod>2026-12-23</lastmod><priority>0.8</priority><changefreq>monthly</changefreq></url>
   <url><loc>https://kagi-trouble-navi.com/agents/kagi-trouble-kyukyusha/</loc>
     <lastmod>2026-12-22</lastmod><priority>0.8</priority><changefreq>monthly</changefreq></url>
   <url><loc>https://kagi-trouble-navi.com/agents/key-rescue-service/</loc><lastmod>2026-12-22</lastmod><priority>0.7</priority><changefreq>monthly</changefreq></url>
@@ -61,7 +61,7 @@
     <lastmod>2026-11-30</lastmod><priority>0.9</priority><changefreq>monthly</changefreq></url>
   <url><loc>https://kagi-trouble-navi.com/kagi-koukan-timing/</loc>
     <lastmod>2026-12-11</lastmod><priority>0.8</priority><changefreq>monthly</changefreq></url>
-  <url><loc>https://kagi-trouble-navi.com/shimedashi/</loc><lastmod>2026-11-07</lastmod><priority>0.9</priority><changefreq>monthly</changefreq></url>
+  <url><loc>https://kagi-trouble-navi.com/shimedashi/</loc><lastmod>2026-12-23</lastmod><priority>0.9</priority><changefreq>monthly</changefreq></url>
   <url><loc>https://kagi-trouble-navi.com/kagi-mawaranai/</loc><lastmod>2026-12-23</lastmod><priority>0.9</priority><changefreq>monthly</changefreq></url>
   <url><loc>https://kagi-trouble-navi.com/kagi-funshitsu/</loc><lastmod>2026-12-23</lastmod><priority>0.9</priority><changefreq>monthly</changefreq></url>
   <url><loc>https://kagi-trouble-navi.com/kinko-kaijo/</loc><lastmod>2026-12-23</lastmod><priority>0.9</priority><changefreq>monthly</changefreq></url>
@@ -196,7 +196,7 @@
   <url><loc>https://kagi-trouble-navi.com/area/yokohama-totsuka/</loc><lastmod>2026-11-30</lastmod><priority>0.8</priority><changefreq>monthly</changefreq></url>
   <url><loc>https://kagi-trouble-navi.com/area/yokohama-aoba/</loc><lastmod>2026-12-23</lastmod><priority>0.8</priority><changefreq>monthly</changefreq></url>
   <url><loc>https://kagi-trouble-navi.com/area/osaka-kita/</loc><lastmod>2026-11-30</lastmod><priority>0.8</priority><changefreq>monthly</changefreq></url>
-  <url><loc>https://kagi-trouble-navi.com/area/osaka-chuo/</loc><lastmod>2026-11-30</lastmod><priority>0.8</priority><changefreq>monthly</changefreq></url>
+  <url><loc>https://kagi-trouble-navi.com/area/osaka-chuo/</loc><lastmod>2026-12-23</lastmod><priority>0.8</priority><changefreq>monthly</changefreq></url>
   <url><loc>https://kagi-trouble-navi.com/area/osaka-yodogawa/</loc><lastmod>2026-11-30</lastmod><priority>0.8</priority><changefreq>monthly</changefreq></url>
   <url><loc>https://kagi-trouble-navi.com/area/osaka-hirano/</loc><lastmod>2026-12-23</lastmod><priority>0.8</priority><changefreq>monthly</changefreq></url>
   <url><loc>https://kagi-trouble-navi.com/area/nagoya-naka/</loc><lastmod>2026-11-30</lastmod><priority>0.8</priority><changefreq>monthly</changefreq></url>
@@ -280,7 +280,7 @@
   <url><loc>https://kagi-trouble-navi.com/area/ageo/</loc><lastmod>2026-12-23</lastmod><priority>0.8</priority><changefreq>monthly</changefreq></url>
   <url><loc>https://kagi-trouble-navi.com/area/itami/</loc><lastmod>2026-12-17</lastmod><priority>0.8</priority><changefreq>monthly</changefreq></url>
   <url><loc>https://kagi-trouble-navi.com/area/higashihiroshima/</loc><lastmod>2026-11-30</lastmod><priority>0.8</priority><changefreq>monthly</changefreq></url>
-  <url><loc>https://kagi-trouble-navi.com/area/suzuka/</loc><lastmod>2026-11-30</lastmod><priority>0.8</priority><changefreq>monthly</changefreq></url>
+  <url><loc>https://kagi-trouble-navi.com/area/suzuka/</loc><lastmod>2026-12-23</lastmod><priority>0.8</priority><changefreq>monthly</changefreq></url>
   <url><loc>https://kagi-trouble-navi.com/area/kumagaya/</loc><lastmod>2026-11-30</lastmod><priority>0.8</priority><changefreq>monthly</changefreq></url>
   <url><loc>https://kagi-trouble-navi.com/area/nagareyama/</loc><lastmod>2026-11-30</lastmod><priority>0.8</priority><changefreq>monthly</changefreq></url>
   <url><loc>https://kagi-trouble-navi.com/area/odawara/</loc><lastmod>2026-11-30</lastmod><priority>0.8</priority><changefreq>monthly</changefreq></url>

@@ -3,11 +3,13 @@ import Link from "next/link";
 import Image from "next/image";
 import type { Metadata } from "next";
 import { AffBanner, AffText, hasAff } from "@/components/AffLink";
+import AreaLocalFacts from "@/components/AreaLocalFacts";
+import facts from "@/data/areaFacts/osaka-chuo.json";
 
 const SITE = "https://kagi-trouble-navi.com";
 const PATH = "/area/osaka-chuo/";
-const UPDATED = "2026年11月4日";
-const UPDATED_ISO = "2026-11-04";
+const UPDATED = "2026年12月23日";
+const UPDATED_ISO = "2026-12-23";
 
 export const metadata: Metadata = {
   title: {
@@ -376,9 +378,10 @@ export default function AreaOsakaChuoPage() {
     { href: "#meikaku", label: "4｜料金を事前に確認したい場合" },
     { href: "#jisha", label: "5｜自社スタッフによる対応を希望する場合" },
     { href: "#tips", label: "6｜中央区で鍵業者に依頼する前の確認事項（テナント区画とシャッターの鍵）" },
-    { href: "#erabikata", label: "7｜鍵業者の選び方" },
-    { href: "#faq", label: "8｜中央区の鍵業者でよくある質問" },
-    { href: "#matome", label: "9｜まとめ" },
+    { href: "#chiiki", label: `7｜${facts.title}` },
+    { href: "#erabikata", label: "8｜鍵業者の選び方" },
+    { href: "#faq", label: "9｜中央区の鍵業者でよくある質問" },
+    { href: "#matome", label: "10｜まとめ" },
   ];
 
   return (
@@ -648,8 +651,12 @@ export default function AreaOsakaChuoPage() {
             店舗運営で最も現実的なリスクは、故障よりも<Hl>スタッフの入れ替わりにともなう鍵の所在不明</Hl>です。アルバイトを含めて誰に何本渡したかを台帳で管理し、退職時に必ず回収する運用を決めておいてください。回収できない鍵が出た場合は、その鍵で開く扉をすべて交換対象として検討することになります。閉店時の施錠箇所を確認リストにまとめて、担当者が変わっても同じ手順で確認できるようにしておくと、締め忘れも減ります。管理の具体策は<Link href="/tenpo-office-kagi-kanri/" className="text-primary underline">店舗・オフィスの鍵管理</Link>と<Link href="/key-box-kanri/" className="text-primary underline">鍵の保管・キーボックス管理</Link>で解説しています。
           </p>
 
-          {/* 7｜選び方 */}
-          <H2 id="erabikata" num="7">中央区の鍵業者の選び方</H2>
+          {/* 7｜地域の公的な事実 */}
+          <H2 id="chiiki" num="7">{facts.title}</H2>
+          <AreaLocalFacts facts={facts} checked="2026年12月23日" />
+
+          {/* 8｜選び方 */}
+          <H2 id="erabikata" num="8">中央区の鍵業者の選び方</H2>
           <p className="leading-loose mb-6">
             鍵業者を選ぶ際は、次の4つの手順で確認することをおすすめします。緊急時は即決しがちですが、依頼前に数分の確認を行うことで、多くのトラブルを防ぐことができます。
           </p>
@@ -666,8 +673,8 @@ export default function AreaOsakaChuoPage() {
             電話で確認する質問（総額・断った場合の費用・運営会社・到着時刻）と、作業前・支払い時の確認事項は、地域を問わない<Link href="/kagiya-erabikata/" className="text-primary underline">鍵屋・鍵業者の選び方チェックリスト</Link>にまとめています（国民生活センターの出張解錠の相談事例にもとづく）。
           </p>
 
-          {/* 8｜FAQ */}
-          <H2 id="faq" num="8">中央区の鍵業者でよくある質問</H2>
+          {/* 9｜FAQ */}
+          <H2 id="faq" num="9">中央区の鍵業者でよくある質問</H2>
           <div className="space-y-4">
             {faqs.map((f) => (
               <div key={f.q} className="rounded-[2px] border border-border">
@@ -691,8 +698,8 @@ export default function AreaOsakaChuoPage() {
             ))}
           </div>
 
-          {/* 9｜まとめ */}
-          <H2 id="matome" num="9">まとめ</H2>
+          {/* 10｜まとめ */}
+          <H2 id="matome" num="10">まとめ</H2>
           <p className="leading-loose mb-4">
             本記事では、大阪市中央区で鍵開け・鍵交換を依頼できる主要5社を、一次確認した料金・受付時間・運営会社の情報で比較しました。駆けつけの速さを重視する場合は鍵の生活救急車・鍵猿・カギ110番、深夜・早朝の新規受付を重視する場合はカギ110番・鍵のレスキュー、自社施工と保証を重視する場合は大阪本社の鍵猿、料金の明確さを重視する場合は鍵のレスキューや鍵猿というように、目的によって適した業者は異なります。
           </p>
