@@ -3,6 +3,13 @@
 // textLabel は提供HTML内のアンカーテキスト。表示文言を変える場合はコンポーネント側で置換する（タグ・属性は不変）。
 export interface AffCode { asp: string; name: string; bannerHtml?: string; textHtml: string; textLabel: string }
 export const affiliateCodes: Record<string, AffCode> = {
+  // 2026-12-23 A8 s00000014894018（株式会社アシスト）。専用ページ /agents/kagi-shuriya/ だけで使用
+  "kagi-shuriya": {
+    asp: "A8",
+    name: "鍵修理屋",
+    textHtml: "<a href=\"https://px.a8.net/svt/ejp?a8mat=4BIH3G+CZDXSY+36X8+2Z68LU\" rel=\"nofollow\">鍵開け・鍵紛失にすぐに駆けつけます。【鍵修理屋】</a> <img border=\"0\" width=\"1\" height=\"1\" src=\"https://www15.a8.net/0.gif?a8mat=4BIH3G+CZDXSY+36X8+2Z68LU\" alt=\"\">",
+    textLabel: "鍵開け・鍵紛失にすぐに駆けつけます。【鍵修理屋】",
+  },
   // 2026-12-10 A8 15223019（okina 提供 10/17）→ felmat 9636 に差し替え（tomomi-2 1580449199093186651・MediaXAI 1580448868485570685）
   "kagi110ban": {
     asp: "felmat",

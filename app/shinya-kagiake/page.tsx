@@ -112,7 +112,7 @@ export default function ShinyaKagiakePage() {
           </div>
           <p className="text-xs text-text-muted leading-relaxed mb-4" dangerouslySetInnerHTML={{ __html: "表示の意味は業者ごとに異なります。上記は確認の観点を整理したもので、特定の業者の対応内容を示すものではありません。" }} />
           <p className="text-sm text-text-secondary leading-relaxed mb-10">
-            受付が24時間ではない業者もあります。キーレスキューサービスの電話受付は8:00〜23:00で、21:00〜7:59の作業には夜間早朝料金5,500円（税込）が別途かかります（<a href="/agents/key-rescue-service/" className="text-primary underline">キーレスキューサービスの受付時間と夜間料金</a>）。街角鍵相談所は受付時間を8:00〜20:00と表示する一方、よくある質問では深夜・早朝も対応すると答えているため、夜間に頼めるかは電話で確認してください（<a href="/agents/machikado-kagi/" className="text-primary underline">街角鍵相談所の受付時間</a>）。
+            受付が24時間ではない業者もあります。キーレスキューサービスの電話受付は8:00〜23:00で、21:00〜7:59の作業には夜間早朝料金5,500円（税込）が別途かかります（<a href="/agents/key-rescue-service/" className="text-primary underline">キーレスキューサービスの受付時間と夜間料金</a>）。街角鍵相談所は受付時間を8:00〜20:00と表示する一方、よくある質問では深夜・早朝も対応すると答えているため、夜間に頼めるかは電話で確認してください（<a href="/agents/machikado-kagi/" className="text-primary underline">街角鍵相談所の受付時間</a>）。24時間365日の受付と案内している業者には、加盟店が訪問する鍵修理屋があります。夜間の割増料金の有無は公式ページに記載が見当たらないため、電話で確認してください（<a href="/agents/kagi-shuriya/" className="text-primary underline">鍵修理屋の料金と運営会社</a>）。
           </p>
           <h2 className="text-xl font-bold text-text-primary mb-4">到着まで安全に待つための注意点</h2>
           <div className="space-y-4 mb-10">
