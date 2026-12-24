@@ -3,11 +3,13 @@ import Link from "next/link";
 import Image from "next/image";
 import type { Metadata } from "next";
 import { AffBanner, AffText, hasAff } from "@/components/AffLink";
+import AreaLocalFacts from "@/components/AreaLocalFacts";
+import facts from "@/data/areaFacts/osaka-kita.json";
 
 const SITE = "https://kagi-trouble-navi.com";
 const PATH = "/area/osaka-kita/";
-const UPDATED = "2026年11月4日";
-const UPDATED_ISO = "2026-11-04";
+const UPDATED = "2026年12月24日";
+const UPDATED_ISO = "2026-12-24";
 
 export const metadata: Metadata = {
   title: {
@@ -381,9 +383,10 @@ export default function AreaOsakaKitaPage() {
     { href: "#meikaku", label: "4｜料金を事前に確認したい場合" },
     { href: "#jisha", label: "5｜自社スタッフによる対応を希望する場合" },
     { href: "#tips", label: "6｜北区で鍵業者に依頼する前の確認事項（勤務先と自宅の鍵の切り分け）" },
-    { href: "#erabikata", label: "7｜鍵業者の選び方" },
-    { href: "#faq", label: "8｜北区の鍵業者でよくある質問" },
-    { href: "#matome", label: "9｜まとめ" },
+    { href: "#chiiki", label: `7｜${facts.title}` },
+    { href: "#erabikata", label: "8｜鍵業者の選び方" },
+    { href: "#faq", label: "9｜北区の鍵業者でよくある質問" },
+    { href: "#matome", label: "10｜まとめ" },
   ];
 
   return (
@@ -653,8 +656,12 @@ export default function AreaOsakaKitaPage() {
             問い合わせ先の順番も決めておくと、迷わず対応できます。<Hl>立ち寄った店舗・飲食店へ直接連絡し、利用した鉄道・バスなど交通機関の遺失物窓口に問い合わせ、それでも出てこなければ警察に遺失届を出す</Hl>という流れが基本です。届け出のときに鍵の特徴（本数、キーホルダーの色や形、刻印の有無）を伝えると照合が進みやすくなるため、普段からキーケースの写真を撮っておくと役立ちます。なお、鍵に刻印された番号から合鍵を作れてしまう仕組みがあるため、<Hl>鍵の写真や番号をそのまま人に見せない</Hl>点にも注意してください。仕組みは<Link href="/key-number-aikagi/" className="text-primary underline">鍵番号と合鍵の解説</Link>で扱っています。
           </p>
 
-          {/* 7｜選び方 */}
-          <H2 id="erabikata" num="7">北区の鍵業者の選び方</H2>
+          {/* 7｜地域の公的な事実 */}
+          <H2 id="chiiki" num="7">{facts.title}</H2>
+          <AreaLocalFacts facts={facts} checked="2026年12月24日" />
+
+          {/* 8｜選び方 */}
+          <H2 id="erabikata" num="8">北区の鍵業者の選び方</H2>
           <p className="leading-loose mb-6">
             鍵業者を選ぶ際は、次の4つの手順で確認することをおすすめします。緊急時は即決しがちですが、依頼前に数分の確認を行うことで、多くのトラブルを防ぐことができます。
           </p>
@@ -671,8 +678,8 @@ export default function AreaOsakaKitaPage() {
             電話で確認する質問（総額・断った場合の費用・運営会社・到着時刻）と、作業前・支払い時の確認事項は、地域を問わない<Link href="/kagiya-erabikata/" className="text-primary underline">鍵屋・鍵業者の選び方チェックリスト</Link>にまとめています（国民生活センターの出張解錠の相談事例にもとづく）。
           </p>
 
-          {/* 8｜FAQ */}
-          <H2 id="faq" num="8">北区の鍵業者でよくある質問</H2>
+          {/* 9｜FAQ */}
+          <H2 id="faq" num="9">北区の鍵業者でよくある質問</H2>
           <div className="space-y-4">
             {faqs.map((f) => (
               <div key={f.q} className="rounded-[2px] border border-border">
@@ -696,8 +703,8 @@ export default function AreaOsakaKitaPage() {
             ))}
           </div>
 
-          {/* 9｜まとめ */}
-          <H2 id="matome" num="9">まとめ</H2>
+          {/* 10｜まとめ */}
+          <H2 id="matome" num="10">まとめ</H2>
           <p className="leading-loose mb-4">
             大阪市北区で鍵開け・鍵交換を依頼できる主要5社を、一次確認した料金・受付時間・運営会社の情報で比較しました。到着の早さを重視する場合は鍵の生活救急車・鍵猿・カギ110番、深夜・早朝の新規受付にはカギ110番・鍵のレスキュー、自社施工と保証を重視する場合は大阪本社の鍵猿、料金の明確さを重視する場合は鍵のレスキューや鍵猿というように、目的によって適した業者は異なります。
           </p>

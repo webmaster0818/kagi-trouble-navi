@@ -1,6 +1,7 @@
 import Link from "next/link";
 import Image from "next/image";
 import AgentIntro from "@/components/AgentIntro";
+import AreaLocalFacts, { type AreaFacts } from "@/components/AreaLocalFacts";
 import { AffBanner, AffText, hasAff } from "@/components/AffLink";
 
 // 市単位のエリアページ（2026-11-16 新設分から使用）。
@@ -31,9 +32,12 @@ type Props = {
   description: string;
   updated: string;
   updatedIso: string;
+  publishedIso?: string; // 新設日（省略時は updatedIso）
   tags: string[];
   lead: React.ReactNode[];
   agents: CityAgent[];
+  agentsChecked?: string; // 業者の欄の確認日が updated と違うとき
+  local?: { facts: AreaFacts; checked: string }; // その市区だけの公的な事実の章
   excludedNote?: React.ReactNode;
   themeId: string;
   themeTitle: string;
@@ -93,7 +97,7 @@ export default function CityAreaArticle(p: Props) {
     headline: p.h1,
     description: p.description,
     image: `${SITE}/images/kv-top.jpg`,
-    datePublished: `${p.updatedIso}T00:00:00+09:00`,
+    datePublished: `${p.publishedIso ?? p.updatedIso}T00:00:00+09:00`,
     dateModified: `${p.updatedIso}T00:00:00+09:00`,
     author: { "@type": "Organization", name: "鍵トラブルナビ編集部", url: SITE },
     publisher: { "@type": "Organization", name: "鍵トラブルナビ", url: SITE },
@@ -116,9 +120,10 @@ export default function CityAreaArticle(p: Props) {
   const toc = [
     { href: "#gyosha", label: `1｜${listTitle}`, sub: [{ href: "#hikaku", label: `${p.city}の鍵業者の一覧比較表` }, ...p.agents.map((a, i) => ({ href: `#${a.id}`, label: `1-${i + 1}｜${a.name}` }))] },
     { href: `#${p.themeId}`, label: `2｜${p.themeTitle}` },
-    { href: "#irai", label: "3｜依頼する前に確認すること" },
-    { href: "#faq", label: `4｜${p.city}の鍵業者でよくある質問` },
-    { href: "#matome", label: "5｜まとめ" },
+    ...(p.local ? [{ href: "#chiiki", label: `3｜${p.local.facts.title}` }] : []),
+    { href: "#irai", label: `${p.local ? 4 : 3}｜依頼する前に確認すること` },
+    { href: "#faq", label: `${p.local ? 5 : 4}｜${p.city}の鍵業者でよくある質問` },
+    { href: "#matome", label: `${p.local ? 6 : 5}｜まとめ` },
   ];
 
   return (
@@ -195,7 +200,7 @@ export default function CityAreaArticle(p: Props) {
 
           <H2 id="gyosha" num="1">{listTitle}</H2>
           <p className="leading-loose mb-4">
-            {p.pref}{p.city}への対応を、各社の公式サイトで{p.updated}に確認できた鍵業者{n}社を掲載しています。料金は各社が公式に掲載している最低額で、鍵の種類・時間帯・出張距離によって総額は変わります。作業前に、出張料・部材費を含めた総額の見積もりをご確認ください。
+            {p.pref}{p.city}への対応を、各社の公式サイトで{p.agentsChecked ?? p.updated}に確認できた鍵業者{n}社を掲載しています。料金は各社が公式に掲載している最低額で、鍵の種類・時間帯・出張距離によって総額は変わります。作業前に、出張料・部材費を含めた総額の見積もりをご確認ください。
           </p>
           {p.excludedNote && <p className="text-sm text-text-muted leading-relaxed mb-8">{p.excludedNote}</p>}
 
@@ -232,7 +237,7 @@ export default function CityAreaArticle(p: Props) {
               </tbody>
             </table>
           </div>
-          <p className="text-xs text-text-muted mb-10">※{p.updated}確認。出典は各社の欄に記載しています。掲載順は順位ではありません。</p>
+          <p className="text-xs text-text-muted mb-10">※{p.agentsChecked ?? p.updated}確認。出典は各社の欄に記載しています。掲載順は順位ではありません。</p>
 
           {p.agents.map((a, i) => (
             <section key={a.id} id={a.id} className="scroll-mt-20 mb-16">
@@ -289,7 +294,14 @@ export default function CityAreaArticle(p: Props) {
           <H2 id={p.themeId} num="2">{p.themeTitle}</H2>
           {p.theme}
 
-          <H2 id="irai" num="3">依頼する前に確認すること</H2>
+          {p.local && (
+            <>
+              <H2 id="chiiki" num="3">{p.local.facts.title}</H2>
+              <AreaLocalFacts facts={p.local.facts} checked={p.local.checked} />
+            </>
+          )}
+
+          <H2 id="irai" num={p.local ? "4" : "3"}>依頼する前に確認すること</H2>
           <ul className="list-disc pl-5 space-y-2 leading-loose mb-4">
             <li>賃貸住宅の場合は、業者より先に管理会社・大家へ連絡してください。鍵の交換や費用負担を管理側が決めていることがあります（<Link href="/chintai-kagi-koukan-hiyou/" className="text-primary underline">賃貸の鍵交換費用</Link>）。</li>
             <li>電話では、鍵の種類（刻みキー・ディンプルキーなど）、場所（玄関・車・金庫など）、住所を伝え、出張料・部材費・時間帯の割増を含めた総額を確認してください。</li>
@@ -299,7 +311,7 @@ export default function CityAreaArticle(p: Props) {
             電話で確認する事項と作業前・支払い時の確認事項は、<Link href="/kagiya-erabikata/" className="text-primary underline">鍵屋・鍵業者の選び方チェックリスト</Link>にまとめています。
           </p>
 
-          <H2 id="faq" num="4">{p.city}の鍵業者でよくある質問</H2>
+          <H2 id="faq" num={p.local ? "5" : "4"}>{p.city}の鍵業者でよくある質問</H2>
           <div className="space-y-4">
             {p.faqs.map((f) => (
               <div key={f.q} className="rounded-[2px] border border-border">
@@ -323,7 +335,7 @@ export default function CityAreaArticle(p: Props) {
             ))}
           </div>
 
-          <H2 id="matome" num="5">まとめ</H2>
+          <H2 id="matome" num={p.local ? "6" : "5"}>まとめ</H2>
           {p.summary.map((s, i) => (
             <p key={i} className="leading-loose mb-4">{s}</p>
           ))}

@@ -3,11 +3,13 @@ import Link from "next/link";
 import Image from "next/image";
 import type { Metadata } from "next";
 import { AffBanner, AffText, hasAff } from "@/components/AffLink";
+import AreaLocalFacts from "@/components/AreaLocalFacts";
+import facts from "@/data/areaFacts/atsugi.json";
 
 const SITE = "https://kagi-trouble-navi.com";
 const PATH = "/area/atsugi/";
-const UPDATED = "2026年11月4日";
-const UPDATED_ISO = "2026-11-04";
+const UPDATED = "2026年12月24日";
+const UPDATED_ISO = "2026-12-24";
 
 export const metadata: Metadata = {
   title: {
@@ -336,9 +338,10 @@ export default function AreaPageAtsugi() {
     { href: "#meikaku", label: "4｜料金を事前に確認したい場合" },
     { href: "#jisha", label: "5｜自社スタッフによる対応を希望する場合" },
     { href: "#atsugi-tips", label: "6｜厚木市で鍵業者に依頼する前の確認事項（暗証番号を知っている範囲と、自分で変更できるかどうか）" },
-    { href: "#erabikata", label: "7｜鍵業者の選び方" },
-    { href: "#faq", label: "8｜厚木市の鍵業者でよくある質問" },
-    { href: "#matome", label: "9｜まとめ" },
+    { href: "#chiiki", label: `7｜${facts.title}` },
+    { href: "#erabikata", label: "8｜鍵業者の選び方" },
+    { href: "#faq", label: "9｜厚木市の鍵業者でよくある質問" },
+    { href: "#matome", label: "10｜まとめ" },
   ];
 
   return (
@@ -604,8 +607,12 @@ export default function AreaPageAtsugi() {
             忘れがちなのが、<Hl>非常用の鍵穴と物理鍵の所在</Hl>です。暗証番号式の製品の多くは鍵穴を併設しており、番号が使えないときのための鍵が付属しています。保管場所、本数、所持者を平常時に確認しておくと、いざというときに業者へ依頼せずに済むことがあります。玄関周りに隠して保管することは避け、離れた場所で管理するのが基本です。合鍵の考え方は<Link href="/aikagi/" className="text-primary underline">合鍵の作り方と考え方</Link>、預け方の注意は<Link href="/key-box-kanri/" className="text-primary underline">キーボックスの管理</Link>、番号式と電気式の違いは<Link href="/smart-lock/" className="text-primary underline">スマートロック</Link>で整理しています。
           </p>
 
-          {/* 7｜選び方 */}
-          <H2 id="erabikata" num="7">厚木市の鍵業者の選び方</H2>
+          {/* 7｜地域の公的な事実 */}
+          <H2 id="chiiki" num="7">{facts.title}</H2>
+          <AreaLocalFacts facts={facts} checked="2026年12月24日" />
+
+          {/* 8｜選び方 */}
+          <H2 id="erabikata" num="8">厚木市の鍵業者の選び方</H2>
           <p className="leading-loose mb-6">
             鍵業者を選ぶ際は、次の4つの手順で確認することをおすすめします。暗証番号式の錠は製品ごとに手順が異なるため、伝える情報の正確さが結果を左右します。
           </p>
@@ -622,8 +629,8 @@ export default function AreaPageAtsugi() {
             電話で確認する質問（総額・断った場合の費用・運営会社・到着時刻）と、作業前・支払い時の確認事項は、地域を問わない<Link href="/kagiya-erabikata/" className="text-primary underline">鍵屋・鍵業者の選び方チェックリスト</Link>にまとめています（国民生活センターの出張解錠の相談事例にもとづく）。
           </p>
 
-          {/* 8｜FAQ */}
-          <H2 id="faq" num="8">厚木市の鍵業者でよくある質問</H2>
+          {/* 9｜FAQ */}
+          <H2 id="faq" num="9">厚木市の鍵業者でよくある質問</H2>
           <div className="space-y-4">
             {faqs.map((f) => (
               <div key={f.q} className="rounded-[2px] border border-border">
@@ -647,8 +654,8 @@ export default function AreaPageAtsugi() {
             ))}
           </div>
 
-          {/* 9｜まとめ */}
-          <H2 id="matome" num="9">まとめ</H2>
+          {/* 10｜まとめ */}
+          <H2 id="matome" num="10">まとめ</H2>
           <p className="leading-loose mb-4">
             本記事では、厚木市で鍵開け・鍵交換を依頼できる主要4社を、一次確認した料金・受付時間・運営会社の情報で比較しました。駆けつけの速さを重視する場合はカギ110番、深夜・早朝の受付を重視する場合はカギ110番・鍵のレスキュー、料金の明確さを重視する場合は鍵のレスキューというように、目的によって適した業者は異なります。
           </p>

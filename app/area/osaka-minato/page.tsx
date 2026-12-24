@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import facts from "@/data/areaFacts/osaka-minato.json";
 import CityAreaArticle, { Ext, Hl, type CityAgent, type CityFaq } from "@/components/CityAreaArticle";
 
 const SITE = "https://kagi-trouble-navi.com";
 const PATH = "/area/osaka-minato/";
-const UPDATED = "2026年11月23日";
-const UPDATED_ISO = "2026-11-23";
+const UPDATED = "2026年12月24日";
+const UPDATED_ISO = "2026-12-24";
 const CHECKED = "2026年11月23日確認";
 
 const H1 = "【2026年最新】大阪市港区の鍵開け・鍵交換業者おすすめ3選｜大阪府警の統計で見る港区の空き巣の件数も解説する鍵屋比較";
@@ -152,12 +153,15 @@ export default function AreaOsakaMinatoPage() {
       description={DESC}
       updated={UPDATED}
       updatedIso={UPDATED_ISO}
+      publishedIso="2026-11-23"
       tags={["大阪市港区", "大阪府", "鍵開け", "鍵交換", "空き巣", "業者比較"]}
       lead={[
         <>弁天町・朝潮橋・大阪港周辺など、大阪市港区で鍵をなくした、玄関の鍵を替えたいというときに、公式サイトで港区（または全国）への対応を確認できた鍵業者は3社でした。料金表の最低額に加えて、夜間の時間外料金と出張料の扱いもまとめています。</>,
         <>3社の料金・受付時間は2026年11月23日に公式ページで確認しました。後半では、大阪府警察の犯罪統計（令和7年・令和6年の確定値）から港区の侵入窃盗を手口別に取り出し、隣接する西区・大正区、大阪府全体と比べています。</>,
       ]}
       agents={agents}
+      agentsChecked="2026年11月23日"
+      local={{ facts, checked: "2026年12月24日" }}
       themeId="toukei"
       themeTitle="大阪府警の統計で見る大阪市港区の空き巣・侵入窃盗（令和7年・確定値）"
       theme={

@@ -56,7 +56,7 @@ const articleLd = {
   author: { "@type": "Organization", name: "鍵トラブルナビ編集部" },
   publisher: { "@type": "Organization", name: "鍵トラブルナビ" },
   datePublished: HOJO_CHECKED_ISO,
-  dateModified: "2026-12-23",
+  dateModified: "2026-12-24",
 };
 
 function Ext({ href, children }: { href: string; children: React.ReactNode }) {
@@ -87,7 +87,7 @@ export default function BouhanHojoTokyoPage() {
 
         <article className="max-w-5xl mx-auto px-4 sm:px-6 py-10">
           <h1 className="text-2xl sm:text-3xl font-bold text-text-primary mb-4 leading-snug">{TITLE}</h1>
-          <p className="text-sm text-text-muted mb-6">最終更新日：2026年12月23日（千代田区・中央区・台東区・江東区・目黒区・豊島区・葛飾区・八王子市・町田市は2026年12月23日、大田区・世田谷区・杉並区・立川市は2026年12月22日、文京区・墨田区・品川区・足立区・江戸川区は2026年12月17日、東京都とほかの8区は{HOJO_CHECKED}、武蔵野市・調布市・府中市は{TAMA_CHECKED}に確認）</p>
+          <p className="text-sm text-text-muted mb-6">最終更新日：2026年12月24日（町田市・調布市は2026年12月24日、千代田区・中央区・台東区・江東区・目黒区・豊島区・葛飾区・八王子市は2026年12月23日、大田区・世田谷区・杉並区・立川市は2026年12月22日、文京区・墨田区・品川区・足立区・江戸川区は2026年12月17日、東京都とほかの8区は{HOJO_CHECKED}、武蔵野市・府中市は{TAMA_CHECKED}に確認）</p>
 
           <div className="bg-primary/5 border border-primary/20 rounded-2xl p-5 sm:p-6 mb-10">
             <p className="font-bold text-primary mb-2">
@@ -223,7 +223,7 @@ export default function BouhanHojoTokyoPage() {
 
           <h2 className="text-xl font-bold text-text-primary mb-2">多摩地域6市の鍵（錠）の扱いと補助率・上限・期限</h2>
           <p className="text-sm text-text-secondary leading-relaxed mb-4">
-            当サイトに鍵業者のページがある多摩地域の6市について、各市の公式ページを{TAMA_CHECKED}（八王子市・町田市は2026年12月23日、立川市は2026年12月22日）に確認しました。6市とも錠・補助錠が対象ですが、補助率や条件は市ごとに違います。
+            当サイトに鍵業者のページがある多摩地域の6市について、各市の公式ページを{TAMA_CHECKED}（町田市・調布市は2026年12月24日、八王子市は2026年12月23日、立川市は2026年12月22日）に確認しました。6市とも錠・補助錠が対象ですが、補助率や条件は市ごとに違います。
           </p>
           <div className="overflow-x-auto mb-3">
             <table className="w-full text-sm border-collapse min-w-[760px]">
@@ -259,7 +259,7 @@ export default function BouhanHojoTokyoPage() {
             </table>
           </div>
           <p className="text-xs text-text-muted leading-relaxed mb-10">
-            出典：各市の公式ページ（表の「市の公式」リンク先、八王子市・町田市は2026年12月23日、立川市は2026年12月22日、ほかの3市は{TAMA_CHECKED}確認）。調布市の錠・補助錠の扱いは市の「補助対象機器等一覧」PDFで確認しました。
+            出典：各市の公式ページ（表の「市の公式」リンク先、町田市・調布市は2026年12月24日、八王子市は2026年12月23日、立川市は2026年12月22日、ほかの2市は{TAMA_CHECKED}確認）。調布市の錠・補助錠の扱いは市の「補助対象機器等一覧」PDFで確認しました。
           </p>
 
 
