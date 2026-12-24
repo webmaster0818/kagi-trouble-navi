@@ -312,7 +312,7 @@ export default function CarInlockPage() {
             ))}
           </ul>
           <p className="text-sm text-text-secondary leading-relaxed mb-10">
-            各社が公式サイトに表示している料金は<a href="/ryokin-index/" className="text-primary underline hover:no-underline">料金インデックス</a>で、業者ごとの特徴の比較は<a href="/agents/" className="text-primary underline hover:no-underline">業者比較のページ</a>で詳しく解説しています。
+            各社が公式サイトに表示している料金は<a href="/ryokin-index/" className="text-primary underline hover:no-underline">料金インデックス</a>で、業者ごとの特徴の比較は<a href="/agents/" className="text-primary underline hover:no-underline">業者比較のページ</a>で詳しく解説しています。車の鍵のインロックを24時間365日受け付けている業者には、鍵修理屋があります（<a href="/agents/kagi-shuriya/" className="text-primary underline">鍵修理屋の料金と口コミ</a>）。
           </p>
 
           {/* 業者選び・内部リンク */}

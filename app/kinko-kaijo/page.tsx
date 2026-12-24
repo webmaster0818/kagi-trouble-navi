@@ -151,7 +151,7 @@ export default function KinkoKaijoPage() {
             ))}
           </ul>
           <p className="text-sm text-text-secondary leading-relaxed mb-4">
-            このほか、キーレスキューサービスは金庫の鍵開けを8,800円〜（税込）と表示しています（<a href="/agents/key-rescue-service/" className="text-primary underline">キーレスキューサービスの作業別料金</a>）。街角鍵相談所も、公式ページで金庫の鍵開けを相談例に挙げています（<a href="/agents/machikado-kagi/" className="text-primary underline">街角鍵相談所の対応内容</a>）。
+            このほか、キーレスキューサービスは金庫の鍵開けを8,800円〜（税込）と表示しています（<a href="/agents/key-rescue-service/" className="text-primary underline">キーレスキューサービスの作業別料金</a>）。街角鍵相談所も、公式ページで金庫の鍵開けを相談例に挙げています（<a href="/agents/machikado-kagi/" className="text-primary underline">街角鍵相談所の対応内容</a>）。鍵修理屋は、金庫の鍵の紛失やダイヤル番号忘れに対応すると案内しています（<a href="/agents/kagi-shuriya/" className="text-primary underline">鍵修理屋の料金と運営会社</a>）。
           </p>
           <p className="text-sm text-text-secondary leading-relaxed mb-10">
             業者を選ぶ際は、①金庫のメーカー・型番を伝えて対応できるかを確認する、②非破壊で開けられるか・開けた後に再使用できるかを尋ねる、③出張料を含む総額を作業前に提示してもらう、④所有者確認（身分証など）を行う業者かを確かめる、の4点で比べてください。電話での確認事項は<a href="/kagiya-erabikata/" className="text-primary underline">鍵屋・鍵業者の選び方</a>にまとめています。

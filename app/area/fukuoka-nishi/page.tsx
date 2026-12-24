@@ -3,11 +3,13 @@ import Link from "next/link";
 import Image from "next/image";
 import type { Metadata } from "next";
 import { AffBanner, AffText, hasAff } from "@/components/AffLink";
+import AreaLocalFacts from "@/components/AreaLocalFacts";
+import facts from "@/data/areaFacts/fukuoka-nishi.json";
 
 const SITE = "https://kagi-trouble-navi.com";
 const PATH = "/area/fukuoka-nishi/";
-const UPDATED = "2026年11月4日";
-const UPDATED_ISO = "2026-11-04";
+const UPDATED = "2026年12月24日";
+const UPDATED_ISO = "2026-12-24";
 
 export const metadata: Metadata = {
   title: {
@@ -336,9 +338,10 @@ export default function AreaFukuokaNishiPage() {
     { href: "#meikaku", label: "4｜料金を事前に確認したい場合" },
     { href: "#jisha", label: "5｜自社スタッフによる対応を希望する場合" },
     { href: "#tips", label: "6｜西区で鍵業者に依頼する前の確認事項（家族が家に入れない時間を作らない工夫）" },
-    { href: "#erabikata", label: "7｜鍵業者の選び方" },
-    { href: "#faq", label: "8｜西区の鍵業者でよくある質問" },
-    { href: "#matome", label: "9｜まとめ" },
+    { href: "#chiiki", label: `7｜${facts.title}` },
+    { href: "#erabikata", label: "8｜鍵業者の選び方" },
+    { href: "#faq", label: "9｜西区の鍵業者でよくある質問" },
+    { href: "#matome", label: "10｜まとめ" },
   ];
 
   return (
@@ -608,8 +611,12 @@ export default function AreaFukuokaNishiPage() {
             家族が離れて暮らしている場合は、合鍵の預け先も決めておく必要があります。<Hl>屋外の隠し場所（郵便受け、植木鉢の下、メーターボックス）は、第三者に見られている前提で考える</Hl>必要があります。置く瞬間や取り出す瞬間を一度見られるだけで、その後は誰でも同じ手順で家に入れてしまいます。合鍵は人に預けることが原則であり、近くに住む親族や、事情を共有できる相手を選びます。どうしても物理的な保管が必要な場合は、暗証番号で開けるキーボックスを使い、<Hl>設置場所と番号を分けて管理する</Hl>方法があります。管理の考え方は<Link href="/key-box-kanri/" className="text-primary underline">キーボックスの管理</Link>、子ども向けの備えは<Link href="/kodomo-pet-kagi-taisaku/" className="text-primary underline">子どもとペットの鍵対策</Link>で扱っています。
           </p>
 
-          {/* 7｜選び方 */}
-          <H2 id="erabikata" num="7">西区の鍵業者の選び方</H2>
+          {/* 7｜地域の公的な事実 */}
+          <H2 id="chiiki" num="7">{facts.title}</H2>
+          <AreaLocalFacts facts={facts} checked="2026年12月24日" />
+
+          {/* 8｜選び方 */}
+          <H2 id="erabikata" num="8">西区の鍵業者の選び方</H2>
           <p className="leading-loose mb-6">
             鍵業者を選ぶ際は、次の4つの手順で確認することをおすすめします。家族を待たせている場面では即決しがちですが、依頼前に数分の確認を行うことで、多くのトラブルを防ぐことができます。
           </p>
@@ -626,8 +633,8 @@ export default function AreaFukuokaNishiPage() {
             電話で確認する質問（総額・断った場合の費用・運営会社・到着時刻）と、作業前・支払い時の確認事項は、地域を問わない<Link href="/kagiya-erabikata/" className="text-primary underline">鍵屋・鍵業者の選び方チェックリスト</Link>にまとめています（国民生活センターの出張解錠の相談事例にもとづく）。
           </p>
 
-          {/* 8｜FAQ */}
-          <H2 id="faq" num="8">西区の鍵業者でよくある質問</H2>
+          {/* 9｜FAQ */}
+          <H2 id="faq" num="9">西区の鍵業者でよくある質問</H2>
           <div className="space-y-4">
             {faqs.map((f) => (
               <div key={f.q} className="rounded-[2px] border border-border">
@@ -651,8 +658,8 @@ export default function AreaFukuokaNishiPage() {
             ))}
           </div>
 
-          {/* 9｜まとめ */}
-          <H2 id="matome" num="9">まとめ</H2>
+          {/* 10｜まとめ */}
+          <H2 id="matome" num="10">まとめ</H2>
           <p className="leading-loose mb-4">
             本記事では、福岡市西区で鍵開け・鍵交換を依頼できる主要4社を、一次確認した料金・受付時間・運営会社の情報で比較しました。駆けつけの速さを重視する場合はカギ110番、深夜・早朝の受付を重視する場合はカギ110番・鍵のレスキュー、料金の明確さを重視する場合は鍵のレスキューというように、目的によって適した業者は異なります。
           </p>

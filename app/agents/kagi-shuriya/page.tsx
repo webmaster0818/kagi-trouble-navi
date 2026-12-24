@@ -4,16 +4,18 @@ import VerificationNote from "@/components/VerificationNote";
 import { AffText } from "@/components/AffLink";
 
 // 2026-12-23 新設（A8 s00000014894018・tomomi-2 1585255000416985094）。
-// 事実は公式ページ・運営会社サイト・gBizINFO を 2026-12-23 に開いて確認した記載だけ
+// 事実は公式ページ・運営会社サイト・gBizINFO を開いて確認した記載だけ（公式・会社概要・特商法は 2026-12-24、gBizINFO は 2026-12-23）
 const SITE = "https://kagi-trouble-navi.com";
 const PATH = "/agents/kagi-shuriya/";
 const SLUG = "kagi-shuriya";
-const UPDATED = "2026年12月23日";
-const UPDATED_ISO = "2026-12-23T00:00:00+09:00";
+const UPDATED = "2026年12月24日";
+const UPDATED_ISO = "2026-12-24T00:00:00+09:00";
 const PUBLISHED_ISO = "2026-12-23T00:00:00+09:00";
 const NAME = "鍵修理屋";
 const OFFICIAL_URL = "https://ads.keycar-syuriya.jp/";
 const COMPANY_URL = "https://assist-corp.net/company.html";
+const TOKUSHO_URL = "https://assist-corp.net/terms.html";
+const GBIZ_CHECKED = "2026年12月23日";
 const GBIZ_URL = "https://info.gbiz.go.jp/hojin/ichiran?hojinBango=1011001149072";
 
 const TITLE = "鍵修理屋（株式会社アシスト）の料金と口コミの確かめ方｜8,800円〜・24時間365日受付を公式で確認｜鍵トラブルナビ";
@@ -31,41 +33,54 @@ const info: { k: string; v: string }[] = [
   { k: "サービス名", v: "鍵修理屋" },
   { k: "運営会社", v: "株式会社アシスト（代表取締役 渋谷 雄史）。事業内容はハウスメンテナンス関連仲介とコールセンター運営（会社概要）" },
   { k: "所在地", v: "東京都中央区銀座4-14-15 サントル銀座4丁目803号室" },
+  { k: "会社の規模", v: "創業2013年2月、資本金1,000万円、従業員50名（会社概要）" },
+  { k: "運営会社の連絡先", v: "info@assist-corp.net（特定商取引法に基づく表示）" },
   { k: "法人番号", v: "1011001149072（gBizINFO。所在地と代表者名が会社概要と一致）" },
   { k: "受付時間", v: "24時間365日" },
   { k: "対応エリア", v: "日本全国。各地の加盟店のスタッフが訪問" },
   { k: "対応内容", v: "建物の鍵（紛失・破損による開錠、鍵穴の詰まり、中折れ、交換）、車・バイクの鍵（紛失、インロック、メットイン）、金庫の鍵（紛失、ダイヤル番号忘れなど）" },
   { k: "料金の示し方", v: "基本料金と作業料金を合わせて8,800円（税込）〜。出張費用と現地見積もりは0円" },
   { k: "到着の目安", v: "最短5分" },
-  { k: "キャンセル", v: "施工を依頼する前のキャンセルは無料" },
+  { k: "キャンセル", v: "施工を依頼する前のキャンセルは無料。公式の比較表でも、見積もり後のキャンセルは0円" },
   { k: "支払方法", v: "現金、クレジットカード（JCB・VISA・American Express・Mastercard・DC）。加盟店によってはカードを使えない場合あり。法人の後日請求払いは一定の基準に従って対応" },
   { k: "作業後の対応", v: "防犯に関する無料相談。保証の内容や期間は、公式ページに記載が見当たりませんでした" },
 ];
 
+// 公式「お客様の声」6件を編集部で分類（1件が複数に触れる場合はそれぞれに数える）
+const voices: [string, string, string][] = [
+  ["すぐに来てくれた・対応が早い", "4件", "大阪府・東京都・広島県・群馬県"],
+  ["見積もりが安かった", "1件", "大阪府"],
+  ["対応が丁寧だった", "1件", "東京都"],
+  ["実物を見たうえで交換を提案された", "1件", "神奈川県（浴室の窓）"],
+];
+
 const faqs = [
-  { q: "鍵修理屋の料金はいくらですか？", a: "公式ページは、基本料金と作業料金を合わせて8,800円（税込）〜、出張費用と現地見積もりは0円と表示しています（2026年12月23日確認）。鍵の種類ごとの料金表は公式ページに見当たらないため、総額は現地の見積もりで確認してください。" },
+  { q: "鍵修理屋の口コミ・評判は？", a: "2026年12月24日に検索した範囲では、件数や評点のまとまった第三者の口コミは見つかりませんでした。公式ページの「お客様の声」は6件で、到着の早さに触れた内容が4件です。事業者自身が掲載したもので、投稿日や支払った金額は書かれていません。" },
+  { q: "鍵修理屋の料金はいくらですか？", a: "公式ページは、基本料金と作業料金を合わせて8,800円（税込）〜、出張費用と現地見積もりは0円と表示しています（2026年12月24日確認）。鍵の種類ごとの料金表は公式ページに見当たらないため、総額は現地の見積もりで確認してください。" },
   { q: "鍵修理屋の運営会社はどこですか？", a: "株式会社アシスト（東京都中央区銀座4-14-15、代表取締役 渋谷 雄史）です。同じ社名の会社がほかにもあるため、調べるときは所在地か法人番号（1011001149072）で区別してください。" },
   { q: "作業に来るのは誰ですか？", a: "公式ページは「当社に登録頂いている加盟店のスタッフがお伺いします」と案内しています。作業前に、訪問する加盟店の名前と連絡先を確認してください。" },
-  { q: "見積もりだけで断れますか？", a: "公式ページは、問い合わせから現地での見積もりまでを無料とし、施工を依頼する前のキャンセル料金も不要としています（2026年12月23日確認）。" },
+  { q: "見積もりだけで断れますか？", a: "公式ページは、問い合わせから現地での見積もりまでを無料とし、施工を依頼する前のキャンセル料金も不要としています（2026年12月24日確認）。" },
   { q: "深夜でも依頼できますか？", a: "公式ページは24時間365日の受付と案内しています。夜間の割増料金の有無は公式ページに記載が見当たらないため、電話で確認してください。" },
+  { q: "車やバイク、金庫の鍵も依頼できますか？", a: "公式ページは、車・バイクの鍵の紛失、インロック、メットイン、鍵の中折れと、金庫の鍵の紛失、ダイヤル番号忘れなどを対応内容に挙げています。車種や金庫の型番によって作業が変わるため、受付時に伝えて、対応の可否と総額の目安を確認してください。" },
 ];
 
 const toc: [string, string][] = [
   ["about", "鍵修理屋とは"],
   ["info", "基本情報（公式で確認できた内容）"],
+  ["reviews", "鍵修理屋の口コミ・評判"],
   ["price", "料金の示し方"],
   ["flow", "依頼の流れ"],
   ["compare", "ほかの鍵業者との違い"],
   ["caution", "依頼前の注意点"],
-  ["reviews", "口コミ・評判を調べるときは"],
   ["faq", "よくある質問"],
 ];
 
 const sources = [
   { label: "鍵修理屋 公式ページ（料金・受付時間・対応内容・申し込みの流れ・よくある質問）", url: OFFICIAL_URL },
   { label: "株式会社アシスト「会社概要」", url: COMPANY_URL },
-  { label: "経済産業省 gBizINFO「株式会社アシスト」（法人番号・所在地・代表者名）", url: GBIZ_URL },
-  { label: "国民生活センター「【広告より高額！？】出張解錠サービスの料金トラブルに注意」（2024年11月19日公表）", url: "https://www.kokusen.go.jp/news/data/n-20241119_1.html" },
+  { label: "株式会社アシスト「特定商取引法に基づく表示」", url: TOKUSHO_URL },
+  { label: "経済産業省 gBizINFO「株式会社アシスト」（法人番号・所在地・代表者名。2026年12月23日確認）", url: GBIZ_URL },
+  { label: "国民生活センター「【広告より高額！？】出張解錠サービスの料金トラブルに注意」（2024年11月19日公表。2026年12月23日確認）", url: "https://www.kokusen.go.jp/news/data/n-20241119_1.html" },
 ];
 
 export default function KagiShuriyaPage() {
@@ -183,7 +198,39 @@ export default function KagiShuriyaPage() {
                 </tbody>
               </table>
             </div>
-            <p className="text-sm text-slate-500 mt-3">※ 出典：鍵修理屋 公式ページ、株式会社アシスト「会社概要」、gBizINFO（いずれも{UPDATED}確認）。</p>
+            <p className="text-sm text-slate-500 mt-3">※ 出典：鍵修理屋 公式ページ、株式会社アシスト「会社概要」「特定商取引法に基づく表示」（いずれも{UPDATED}確認）、gBizINFO（{GBIZ_CHECKED}確認）。</p>
+          </section>
+
+          <section id="reviews" className="scroll-mt-20 mb-14">
+            <h2 className={h2}>鍵修理屋の口コミ・評判</h2>
+            <h3 className="text-lg font-bold mb-3 text-slate-900">第三者の口コミサイトの評価は確認できない</h3>
+            <p className="leading-loose mb-6 text-slate-700">
+              {UPDATED}に「鍵修理屋」「株式会社アシスト」の口コミを検索した範囲では、件数や評点のまとまった第三者の口コミは見つかりませんでした。検索結果に出てくる口コミは、「鍵のレスキュー」や「カギ110番」など、名前の似た別の業者に対するものです。鍵修理屋の評判として読まないようご注意ください。
+            </p>
+            <h3 className="text-lg font-bold mb-3 text-slate-900">公式ページの「お客様の声」6件の傾向</h3>
+            <p className="leading-loose mb-4 text-slate-700">
+              公式ページには6件の声が掲載されています。最も多いのは、電話してから到着までの早さに触れた内容です。事業者自身が掲載しているもので、投稿日、支払った金額、鍵の種類は書かれていません。
+            </p>
+            <div className="overflow-x-auto mb-3">
+              <table className="table w-full [&_td]:p-3 [&_th]:p-3 border border-slate-200 text-sm">
+                <thead><tr className="bg-slate-100 text-slate-700"><th>触れている内容</th><th>件数</th><th>投稿者の地域</th></tr></thead>
+                <tbody>
+                  {voices.map((v) => (
+                    <tr key={v[0]} className="border-b border-slate-200"><td className="font-medium">{v[0]}</td><td className="whitespace-nowrap">{v[1]}</td><td>{v[2]}</td></tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+            <p className="text-sm text-slate-500 mb-6">※ 出典：鍵修理屋 公式ページ「お客様の声」（{UPDATED}確認・編集部による要約）。1件が複数の内容に触れている場合は、それぞれに数えています。</p>
+            <p className="leading-loose mb-6 text-slate-700">
+              公式ページの「お客様満足度99％に挑戦中」は目標の表示で、同社の消費者アンケートによるものと注記されています。調査の時期や回答者数は記載が見当たりませんでした。
+            </p>
+            <h3 className="text-lg font-bold mb-3 text-slate-900">口コミを調べるときの確認点</h3>
+            <ol className="list-decimal pl-5 text-sm leading-relaxed text-slate-700 space-y-1">
+              <li>「鍵修理屋」は一般的な言葉でもあるため、運営会社が株式会社アシスト（東京都中央区銀座）かを確認する</li>
+              <li>作業は加盟店が担当するため、投稿の地域と日付を確認する</li>
+              <li>見積額と請求額、到着までの時間について書かれた投稿を参考にする</li>
+            </ol>
           </section>
 
           <section id="price" className="scroll-mt-20 mb-14">
@@ -237,18 +284,6 @@ export default function KagiShuriyaPage() {
             <p className="text-sm text-slate-500 mt-3">※ 高額な請求を受けたときの対処は<Link href="/kagiya-kougaku-seikyuu/" className="text-blue-700 underline">鍵屋の高額請求の対処</Link>で解説しています。</p>
           </section>
 
-          <section id="reviews" className="scroll-mt-20 mb-14">
-            <h2 className={h2}>口コミ・評判を調べるときは</h2>
-            <p className="leading-loose mb-4 text-slate-700">
-              公式ページの「お客様の声」には6件が掲載されています。事業者自身が掲載しているもので、都府県名はありますが日付はありません。6件のうち2件は、車の窓と浴室の窓に関する内容です。件数や評点のまとまった第三者の口コミは、当サイトでは確認できていません。
-            </p>
-            <ol className="list-decimal pl-5 text-sm leading-relaxed text-slate-700 space-y-1">
-              <li>「鍵修理屋」は一般的な言葉でもあるため、運営会社が株式会社アシスト（東京都中央区銀座）かを確認する</li>
-              <li>作業は加盟店が担当するため、投稿の地域と日付を確認する</li>
-              <li>見積額と請求額、到着までの時間について書かれた投稿を参考にする</li>
-            </ol>
-          </section>
-
           <section id="faq" className="scroll-mt-20 mb-14">
             <h2 className={h2}>よくある質問</h2>
             <div className="space-y-3">
@@ -263,7 +298,7 @@ export default function KagiShuriyaPage() {
           </section>
 
           <section className="my-10">
-            <h2 className="text-xl font-bold mb-3 text-slate-900">出典（{UPDATED}確認）</h2>
+            <h2 className="text-xl font-bold mb-3 text-slate-900">出典（日付の記載がないものは{UPDATED}確認）</h2>
             <ul className="text-sm text-slate-700 space-y-1.5 list-disc pl-5">
               {sources.map((s) => (
                 <li key={s.url}>

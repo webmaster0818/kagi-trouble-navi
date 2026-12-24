@@ -245,7 +245,7 @@ export default function KagiOrePage() {
             ))}
           </ol>
           <p className="text-sm text-text-secondary leading-relaxed mb-10">
-            国民生活センターは、「○○円～」などのインターネット上の広告をうのみにせず、出張料やキャンセルした場合の金額も確認するよう案内しています。広告の表示額と実際の請求額が大きく異なる場合などは、クーリング・オフを適用できる可能性があるとして、消費者ホットライン「188」などへの相談を呼びかけています。各社の公式料金は<a href="/ryokin-index/" className="text-primary underline">料金インデックス</a>で確認し、複数社を比べたい場合は<a href="/agents/" className="text-primary underline">鍵業者の比較ページ</a>を活用してください。
+            国民生活センターは、「○○円～」などのインターネット上の広告をうのみにせず、出張料やキャンセルした場合の金額も確認するよう案内しています。広告の表示額と実際の請求額が大きく異なる場合などは、クーリング・オフを適用できる可能性があるとして、消費者ホットライン「188」などへの相談を呼びかけています。各社の公式料金は<a href="/ryokin-index/" className="text-primary underline">料金インデックス</a>で確認し、複数社を比べたい場合は<a href="/agents/" className="text-primary underline">鍵業者の比較ページ</a>を活用してください。鍵の中折れを対応内容に挙げる業者の一例として、<a href="/agents/kagi-shuriya/" className="text-primary underline">鍵修理屋の料金と依頼の流れ</a>も掲載しています。
           </p>
 
           <p className="text-xs text-text-muted -mt-6 mb-10">{SRC_ORDER}</p>

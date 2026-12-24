@@ -109,7 +109,7 @@ export default function KagiyaErabikataPage() {
           </div>
           <h2 className="text-xl font-bold text-text-primary mb-4">複数の業者を比較するときの考え方</h2>
           <div className="bg-surface-alt rounded-xl p-5 mb-10">
-            <p className="text-sm text-text-secondary leading-relaxed mb-3" dangerouslySetInnerHTML={{ __html: "比較するときは、最低料金ではなく、<strong>同じ条件（鍵の種類・時間帯・作業内容）で聞いた総額</strong>を並べてください。主要な鍵業者の公式料金は<a href=\"/ryokin-index/\" class=\"text-primary underline\">鍵トラブル料金インデックス</a>、業者ごとの運営会社と料金は<a href=\"/agents/\" class=\"text-primary underline\">鍵業者の比較一覧</a>にまとめています。" }} />
+            <p className="text-sm text-text-secondary leading-relaxed mb-3" dangerouslySetInnerHTML={{ __html: "比較するときは、最低料金ではなく、<strong>同じ条件（鍵の種類・時間帯・作業内容）で聞いた総額</strong>を並べてください。主要な鍵業者の公式料金は<a href=\"/ryokin-index/\" class=\"text-primary underline\">鍵トラブル料金インデックス</a>、業者ごとの運営会社と料金は<a href=\"/agents/\" class=\"text-primary underline\">鍵業者の比較一覧</a>にまとめています。受付の会社と作業に来る会社が違う場合もあります。たとえば鍵修理屋は、加盟店のスタッフが訪問すると案内しています（<a href=\"/agents/kagi-shuriya/\" class=\"text-primary underline\">鍵修理屋の運営会社と口コミ</a>）。" }} />
             <p className="text-sm text-text-secondary leading-relaxed" dangerouslySetInnerHTML={{ __html: "鍵師の資格は国家資格ではないため、資格の有無だけで判断せず、料金の説明や書面の対応とあわせて確認することをおすすめします。詳しくは<a href=\"/kagishi-shikaku/\" class=\"text-primary underline\">鍵師とは</a>をご覧ください。" }} />
           </div>
 

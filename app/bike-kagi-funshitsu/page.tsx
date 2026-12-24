@@ -195,7 +195,7 @@ export default function BikeKagiFunshitsuPage() {
               費用は<strong>出張料・作業費・部品代を含む総額</strong>で確認し、「開けてみないと分からない」と金額の目安すら示さない業者は避けるのが無難です。バイク販売店やディーラーで鍵を取り寄せる選択肢もあり、急ぎでない場合は両方の見積もりを比較することをおすすめします。
             </p>
             <p className="text-sm text-text-secondary leading-relaxed">
-              料金の目安の考え方は<a href="/ryokin/" className="text-primary underline">料金相場ページ</a>、業者の比較ポイントは<a href="/agents/" className="text-primary underline">業者比較ページ</a>にまとめています。
+              料金の目安の考え方は<a href="/ryokin/" className="text-primary underline">料金相場ページ</a>、業者の比較ポイントは<a href="/agents/" className="text-primary underline">業者比較ページ</a>にまとめています。鍵修理屋は、バイクの鍵の紛失やメットインの閉じ込みを公式ページの対応内容に挙げています（<a href="/agents/kagi-shuriya/" className="text-primary underline">鍵修理屋の対応内容と口コミ</a>）。
             </p>
           </div>
 

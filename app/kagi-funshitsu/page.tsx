@@ -215,7 +215,7 @@ export default function KagiFunshitsuPage() {
             <li>見積もりに納得できない場合は断ることができる。キャンセル料の条件は電話の時点で確認しておく</li>
           </ul>
           <p className="text-sm text-text-secondary leading-relaxed mb-4">
-            身分証もかばんごとなくした場合は、電話でその旨を伝えてください。キーレスキューサービスは、身分証明書が手元にない場合も対応できることがあるとしています（<a href="/agents/key-rescue-service/" className="text-primary underline">キーレスキューサービスの本人確認と依頼の流れ</a>）。金額の一例では、街角鍵相談所の公式の施工事例に、鍵の紛失で開かない玄関の開錠が15,000円と載っています（<a href="/agents/machikado-kagi/" className="text-primary underline">街角鍵相談所の料金と施工事例</a>）。
+            身分証もかばんごとなくした場合は、電話でその旨を伝えてください。キーレスキューサービスは、身分証明書が手元にない場合も対応できることがあるとしています（<a href="/agents/key-rescue-service/" className="text-primary underline">キーレスキューサービスの本人確認と依頼の流れ</a>）。金額の一例では、街角鍵相談所の公式の施工事例に、鍵の紛失で開かない玄関の開錠が15,000円と載っています（<a href="/agents/machikado-kagi/" className="text-primary underline">街角鍵相談所の料金と施工事例</a>）。深夜や早朝に相談したい場合は、24時間365日受付の鍵修理屋も候補になります（<a href="/agents/kagi-shuriya/" className="text-primary underline">鍵修理屋の口コミと料金の示し方</a>）。
           </p>
           <p className="text-sm text-text-secondary leading-relaxed mb-10">
             賃貸の場合は、業者を手配する前に管理会社・大家への連絡を優先してください。夜間・早朝は割増料金が設定されていることが多いため、緊急でなければ日中に依頼するほうが費用を抑えやすくなります。解錠にかかる費用の考え方は<a href="/ryokin/" className="text-primary underline hover:no-underline">料金相場ページ</a>を、業者ごとの特徴や対応範囲は<a href="/agents/" className="text-primary underline hover:no-underline">業者比較ページ</a>を参考にしてください。
