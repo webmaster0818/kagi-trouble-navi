@@ -7,7 +7,7 @@ import { AffBanner, AffText } from "@/components/AffLink";
 
 const SITE = "https://kagi-trouble-navi.com";
 const PATH = "/agents/kagi110ban/";
-const UPDATED = "2026年12月5日";
+const UPDATED = "2026年12月25日";
 
 export const metadata: Metadata = {
   title: {
@@ -48,6 +48,15 @@ const ratings = [
   { site: "セーフリー", value: "3.3", count: "6件", url: "https://safely.co.jp/ky/vendor/sharing-tech/", note: "2026年7月確認" },
 ];
 
+// 公式「口コミ・評判」ページのアンケート（2,239件）の点数別の割合。2026-12-25 確認
+const scoreDist: [string, string, string[]][] = [
+  ["総合", "4.6", ["80.4%", "9.2%", "5.2%", "2.1%", "3.0%"]],
+  ["費用", "3.9", ["54.7%", "11.7%", "15.4%", "7.5%", "10.7%"]],
+  ["対応品質", "4.7", ["82.9%", "8.3%", "4.5%", "1.9%", "2.4%"]],
+  ["対応スピード", "4.6", ["79.8%", "8.9%", "6.6%", "2.2%", "2.5%"]],
+  ["コールセンター", "4.6", ["72.4%", "15.9%", "7.8%", "2.1%", "1.8%"]],
+];
+
 const officialDemerits = ["想像以上に金額が高くなることがある", "現地スタッフによって施工品質がまちまち", "事前の説明が不十分なときがある"];
 
 const faqs = [
@@ -56,7 +65,8 @@ const faqs = [
   { q: "見積もりや出張は無料ですか", a: "相談・見積もりは無料です。ただし公式料金表には「交通費、お客様都合でのキャンセル料は別途発生する場合があります」「対応エリア・加盟店・現場状況により、事前に確認したうえで調査・見積りに費用をいただく場合がございます」と注記があります。依頼時に、交通費とキャンセル料の有無を確認してください。" },
   { q: "見積もりを聞いてから断ることはできますか", a: "できます。公式料金表のページには「お見積り後のキャンセルも可能で、お見積り確定後の追加料金は発生しません」「他社と比較検討するための相見積りもお気軽にご相談ください」と記載されています（2026年11月20日確認）。ただし、交通費やお客様都合のキャンセル料が別途発生する場合がある旨も併記されているため、電話の段階で条件をご確認ください。" },
   { q: "支払い方法は何がありますか", a: "公式サイトには「各種クレジットカードご利用OK」とあり、あわせて「一部加盟店・エリアによりカードが使えない場合がございます」と記載されています。支払いは作業完了後に見積もりの金額を支払う流れですが、加盟店によっては作業前の支払いを求める場合があると公式に記載されています（2026年11月20日確認）。カードを使う予定の方は、電話の際に利用できるかをご確認ください。" },
-  { q: "どのくらいの時間で来てくれますか", a: "24時間365日の受付で、全国415社の加盟店（2026年10月確認）から近くの業者を手配する仕組みです。到着時間は加盟店と地域によって変わるため、電話の際に到着の目安をご確認ください。" },
+  { q: "どのくらいの時間で来てくれますか", a: "24時間365日の受付で、全国415社の加盟店（2026年10月確認）から近くの業者を手配する仕組みです。公式アンケートの対応スピードは5点満点中4.6点ですが、低い評価には「50キロ以上離れた場所から来て1時間半かかった」という趣旨の声もあり、公式も地域や加盟店の状況によって時間がかかる場合があると説明しています（2026年12月25日確認）。到着時間は、電話の際に目安をご確認ください。" },
+  { q: "鍵が開かなかった場合も料金はかかりますか", a: "かかった例があります。公式の口コミ・評判ページには、作業しても開けられず、11,000円を支払ったという利用者の声が載っています（2026年12月25日確認）。作業の前に、開かなかった場合の費用と、出張料・調査費用の有無を確認してください。" },
   { q: "カギ110番は悪質ですか？消費者庁の注意喚起の対象ですか", a: "2022年2月に消費者庁が注意喚起した「カギの110番」は、株式会社110番の名義で開設されたサイトで、シェアリングテクノロジー株式会社が運営する「カギ110番」とは別の事業者です。シェアリングテクノロジーに対する行政処分は、当編集部が消費者庁サイト等で確認した範囲（2026年10月14日）では見当たりませんでした。" },
   { q: "どんな鍵トラブルに対応していますか", a: "玄関などの鍵開け・鍵交換・鍵修理に加え、金庫、車の鍵、バイクの鍵まで幅広く対応しています。対応可否が不明な場合は、問い合わせ時にご確認ください。" },
 ];
@@ -69,7 +79,7 @@ export default function Kagi110banPage() {
     description: "カギ110番の公式料金表・公式集計と第三者サイトの評価・加盟店の仕組み・消費者庁の注意喚起との関係を、出典を明記して整理した記事です。",
     image: `${SITE}/images/kv-top.jpg`,
     datePublished: "2026-06-10T00:00:00+09:00",
-    dateModified: "2026-12-05T00:00:00+09:00",
+    dateModified: "2026-12-25T00:00:00+09:00",
     author: { "@type": "Organization", name: "鍵トラブルナビ編集部", url: SITE },
     publisher: { "@type": "Organization", name: "鍵トラブルナビ", url: SITE },
     mainEntityOfPage: { "@type": "WebPage", "@id": `${SITE}${PATH}` },
@@ -141,7 +151,7 @@ export default function Kagi110banPage() {
               <li><strong>運営会社：</strong>東証上場のシェアリングテクノロジー株式会社（証券コード3989）。公式サイトは kagi110ban.jp です。</li>
               <li><strong>受付：</strong>電話は24時間365日受付です。電話で状況を伝えるとおおよその見積もりが示され、現地に着いた加盟店のスタッフが状況を確認して改めて金額を提示します。支払いは作業後が基本ですが、加盟店によっては作業前の支払いを求める場合があると公式に記載されています。相談・見積もりは無料ですが、対応エリア・加盟店・現場の状況により、事前に了承を得たうえで調査費用がかかる場合があると公式に記載されています。</li>
               <li><strong>料金：</strong>公式料金表では、自宅の鍵開け11,000円〜、鍵修理6,600円〜、鍵交換（部材費込）14,300円〜、車の鍵開け13,200円〜（いずれも税込）です。交通費やお客様都合のキャンセル料は別途発生する場合があります。</li>
-              <li><strong>実際の請求額の例：</strong>公式サイトの「最新の施工事例」には、玄関の鍵開け27,500円・車の鍵開け42,900円・玄関の鍵交換40,700円（いずれも税込・2026年11月28日掲載）が掲載されています。料金表の金額は最低額のため、総額は作業前の見積もりで確認してください（<a href="#price-cases" className="underline">詳しくはこちら</a>）。</li>
+              <li><strong>実際の請求額の例：</strong>公式サイトの「最新の施工事例」には、車の鍵開け27,000円・玄関の鍵修理26,400円（税込・2026年12月23日掲載）などが掲載されています。11月28日掲載分には、玄関の鍵開け27,500円・玄関の鍵交換40,700円の例がありました。料金表の金額は最低額のため、総額は作業前の見積もりで確認してください（<a href="#price-cases" className="underline">詳しくはこちら</a>）。</li>
               <li><strong>名前が似た別のサイト：</strong>消費者庁が2022年2月に注意喚起した「鍵の110番24時間」「カギの110番」「鍵の110番救急車」は、いずれも別の事業者の名義で開設されたサイトです（<a href="#gyosei" className="underline">詳しくはこちら</a>）。</li>
             </ul>
             <p className="text-xs text-slate-500 mt-3">出典：<a href="https://www.kagi110ban.jp/" target="_blank" rel="noopener noreferrer" className="underline">カギ110番 公式サイト</a>・<a href="https://www.kagi110ban.jp/price/" target="_blank" rel="noopener noreferrer" className="underline">公式料金表</a>（2026年10月23日確認）、<a href="https://www.caa.go.jp/notice/entry/027673/" target="_blank" rel="noopener nofollow" className="underline">消費者庁 注意喚起（2022年2月25日）</a></p>
@@ -165,7 +175,7 @@ export default function Kagi110banPage() {
           <section id="about" className="scroll-mt-20 mb-14">
             <h2 className="text-2xl md:text-3xl font-bold border-l-4 border-amber-500 pl-4 mb-5">カギ110番とはどんなサービスか</h2>
             <p className="leading-loose mb-4 text-slate-700">
-              カギ110番は、東証グロース上場のシェアリングテクノロジー株式会社（証券コード3989・本社：名古屋市、法人番号2180001061708。「生活110番」と同じ運営会社）が運営する全国対応の鍵トラブル解決サービスです。自社で職人を抱えるのではなく、全国に415社ある加盟店（提携業者。主な加盟店として鍵ラボ・株式会社SUN・株式会社AKWow・ようこそようこそ株式会社を公式が掲載）を通じて、依頼者の近くにいる鍵業者を手配する仕組みです。公式の運営企業ページによると、鍵の相談は年間17万件以上、作業は年間12万件以上（2025年）です。同ページでは、加盟店に日本ロックセキュリティ協同組合の加盟店や美和ロックのサービス代行店などが在籍し、作業員には防犯設備士・錠前師・鍵師の資格保有者が「多数」いると説明しています（運営会社の説明で、どの加盟店が来るかは依頼ごとに異なります）。
+              カギ110番は、東証グロース上場のシェアリングテクノロジー株式会社（証券コード3989・本社：名古屋市、法人番号2180001061708。「生活110番」と同じ運営会社）が運営する全国対応の鍵トラブル解決サービスです。自社で職人を抱えるのではなく、全国に415社ある加盟店（提携業者。主な加盟店として鍵ラボ・株式会社SUN・株式会社AKWow・ようこそようこそ株式会社を公式が掲載）を通じて、依頼者の近くにいる鍵業者を手配する仕組みです。公式の運営企業ページによると、鍵の相談は年間17万件以上、作業は年間12万件以上（2025年）です。同ページでは、加盟店に日本ロックセキュリティ協同組合の加盟店や美和ロックのサービス代行店などが在籍し、作業員には防犯設備士・錠前師・鍵師の資格保有者が「多数」いると説明しています（運営会社の説明で、どの加盟店が来るかは依頼ごとに異なります）。運営会社のグループ会社であるアズサポート株式会社も、鍵の交換・修理などの作業を行っています。。
             </p>
             <p className="leading-loose text-slate-700">
               受付は24時間365日です。見積もりは無料ですが、公式料金表には「対応エリア・加盟店により記載価格や条件では対応できない場合がございます」「交通費、お客様都合でのキャンセル料は別途発生する場合があります」と注記があります。実際に作業するのは加盟店のため、到着時間・品質・総額は加盟店によって異なることを前提にご利用ください。
@@ -201,7 +211,7 @@ export default function Kagi110banPage() {
           {/* price */}
           <section id="price" className="scroll-mt-20 mb-14">
             <h2 className="text-2xl md:text-3xl font-bold border-l-4 border-amber-500 pl-4 mb-5">カギ110番の料金体系と相場</h2>
-            <p className="leading-loose mb-5 text-slate-700">公式トップに出ている「6,600円〜」は、鍵修理を含む「ご自宅に関する鍵のトラブル」全体の最低額です。<strong>鍵開けは11,000円〜（税込）</strong>のため、締め出しで依頼する場合はこの金額が目安の下限となります。公式料金表（2026年11月20日確認・すべて税込）は次のとおりです。</p>
+            <p className="leading-loose mb-5 text-slate-700">公式トップに出ている「6,600円〜」は、鍵修理を含む「ご自宅に関する鍵のトラブル」全体の最低額です。<strong>鍵開けは11,000円〜（税込）</strong>のため、締め出しで依頼する場合はこの金額が目安の下限となります。公式料金表（2026年12月25日確認・すべて税込）は次のとおりです。</p>
             <div className="overflow-x-auto">
               <table className="table w-full border border-slate-200">
                 <thead><tr className="bg-slate-100 text-slate-700"><th>対象</th><th>作業</th><th>料金（税込）</th></tr></thead>
@@ -226,12 +236,15 @@ export default function Kagi110banPage() {
             <p className="text-xs text-slate-500 mt-2">出典：<a href="https://www.kagi110ban.jp/price/" target="_blank" rel="noopener nofollow" className="underline">カギ110番 料金のご案内</a></p>
 
             <h3 id="price-cases" className="scroll-mt-20 font-bold text-lg mt-8 mb-3">公式の施工事例に載っている実際の金額</h3>
-            <p className="leading-loose mb-4 text-slate-700">料金表の「〜」は最低額です。公式トップの「最新の施工事例」には、実際に作業した加盟店・作業内容・金額が掲載されており、鍵開け・鍵交換とも料金表の下限の2〜3倍程度になっている例があります（2026年12月5日確認）。2026年11月20日の確認時点では、玄関の鍵開け44,000円・車の鍵開け30,800円・金庫の鍵開け28,600円の例が掲載されていました。</p>
+            <p className="leading-loose mb-4 text-slate-700">料金表の「〜」は最低額です。公式トップの「最新の施工事例」には、実際に作業した加盟店・作業内容・金額が掲載されており、料金表の下限の2〜4倍程度になっている例があります（2026年12月25日確認）。表の下3件は、12月5日の確認時点で掲載されていた例です。2026年11月20日の確認時点では、玄関の鍵開け44,000円・車の鍵開け30,800円・金庫の鍵開け28,600円の例が掲載されていました。</p>
             <div className="overflow-x-auto">
               <table className="table w-full border border-slate-200 text-sm">
                 <thead><tr className="bg-slate-100 text-slate-700"><th>掲載日</th><th>作業・場所</th><th>状況（公式の記載）</th><th>金額（税込）</th><th>料金表の下限</th></tr></thead>
                 <tbody>
                   {[
+                    ["2026年12月24日", "物置の鍵開け（福岡市博多区）", "鍵を忘れた。コンテナの南京錠を30分程度で開錠", "16,500円", "—"],
+                    ["2026年12月23日", "車の鍵開け（北九州市門司区・トヨタ FJクルーザー）", "車内に鍵を閉じ込めた", "27,000円", "13,200円〜"],
+                    ["2026年12月23日", "玄関の鍵修理（名古屋市緑区・一軒家）", "鍵が固くなって抜けない。戸車の調整で修理（2時間程度）", "26,400円", "6,600円〜"],
                     ["2026年11月28日", "玄関の鍵開け（東京都三鷹市・一軒家）", "深夜0時ごろ・締め出し。ドアガードの開錠", "27,500円", "11,000円〜"],
                     ["2026年11月28日", "車の鍵開け（長崎県大村市・ホンダ フィット）", "深夜3時ごろ・鍵を紛失", "42,900円", "13,200円〜"],
                     ["2026年11月28日", "玄関の鍵交換（大阪府枚方市・集合住宅）", "朝7時ごろ・鍵を紛失。MIWAのディスクシリンダー錠を交換", "40,700円", "14,300円〜"],
@@ -241,8 +254,8 @@ export default function Kagi110banPage() {
                 </tbody>
               </table>
             </div>
-            <p className="text-sm text-slate-700 mt-3 leading-relaxed">3件とも施工会社は加盟店の株式会社AKWowで、いずれも電話で概算を伝えてから現場に向かったと記載されています。公式の口コミ・評判ページでも、施工事例をもとにした鍵開けの費用相場を「約3万円」、破壊開錠で鍵交換が必要になる場合は「3万円より大幅に高額になるおそれ」と説明しています。</p>
-            <p className="text-xs text-slate-500 mt-2">出典：<a href="https://www.kagi110ban.jp/" target="_blank" rel="noopener nofollow" className="underline">カギ110番 公式トップ「最新の施工事例」</a>・<a href="https://www.kagi110ban.jp/kagi110-reviews/" target="_blank" rel="noopener nofollow" className="underline">公式「口コミ・評判」ページ</a>（2026年12月5日確認）。施工事例は随時入れ替わります。ほかの鍵業者の公式料金は<Link href="/ryokin-index/" className="underline">鍵業者の公式料金一覧</Link>で比較できます。</p>
+            <p className="text-sm text-slate-700 mt-3 leading-relaxed">施工会社は、12月の3件が運営会社のグループ会社であるアズサポート株式会社、11月の3件が加盟店の株式会社AKWowです。電話で概算を伝えてから現場に向かったと書かれている例が多く、依頼の電話でも概算を聞けます。公式の口コミ・評判ページでも、施工事例をもとにした鍵開けの費用相場を「約3万円」、破壊開錠で鍵交換が必要になる場合は「3万円より大幅に高額になるおそれ」と説明しています。</p>
+            <p className="text-xs text-slate-500 mt-2">出典：<a href="https://www.kagi110ban.jp/" target="_blank" rel="noopener nofollow" className="underline">カギ110番 公式トップ「最新の施工事例」</a>・<a href="https://www.kagi110ban.jp/kagi110-reviews/" target="_blank" rel="noopener nofollow" className="underline">公式「口コミ・評判」ページ</a>（2026年12月25日確認）。施工事例は随時入れ替わります。ほかの鍵業者の公式料金は<Link href="/ryokin-index/" className="underline">鍵業者の公式料金一覧</Link>で比較できます。</p>
             <p className="text-sm text-slate-700 mt-4">最新の料金・受付状況は公式サイトでご確認ください：<AffText slug="kagi110ban" label="カギ110番の公式サイト" /></p>
           </section>
 
@@ -260,12 +273,12 @@ export default function Kagi110banPage() {
               <table className="table w-full border border-slate-200 text-sm">
                 <tbody>
                   <tr className="border-b border-slate-200"><th className="bg-slate-50 w-40">見積もり後の取りやめ</th><td>可能。「お見積り確定後の追加料金は発生しません」と公式に記載。他社と比べるための相見積もりも受け付けています</td></tr>
-                  <tr className="border-b border-slate-200"><th className="bg-slate-50">別途かかる場合がある費用</th><td>交通費、お客様都合のキャンセル料、見積もり後に追加の要望を出した場合の追加料金（事前に確認あり）</td></tr>
+                  <tr className="border-b border-slate-200"><th className="bg-slate-50">別途かかる場合がある費用</th><td>交通費、出張料（加盟店による）、お客様都合のキャンセル料、見積もり後に追加の要望を出した場合の追加料金（事前に確認あり）</td></tr>
                   <tr><th className="bg-slate-50">支払い方法</th><td>各種クレジットカード可。ただし一部の加盟店・エリアではカードが使えない場合があります</td></tr>
                 </tbody>
               </table>
             </div>
-            <p className="text-xs text-slate-500 mb-5">出典：<a href="https://www.kagi110ban.jp/" target="_blank" rel="noopener nofollow" className="underline">カギ110番 公式トップ「ご利用の流れ」</a>・<a href="https://www.kagi110ban.jp/price/" target="_blank" rel="noopener nofollow" className="underline">料金のご案内</a>（2026年11月20日確認）</p>
+            <p className="text-xs text-slate-500 mb-5">出典：<a href="https://www.kagi110ban.jp/" target="_blank" rel="noopener nofollow" className="underline">カギ110番 公式トップ「ご利用の流れ」</a>・<a href="https://www.kagi110ban.jp/price/" target="_blank" rel="noopener nofollow" className="underline">料金のご案内</a>・<a href="https://www.kagi110ban.jp/kagi110-reviews/" target="_blank" rel="noopener nofollow" className="underline">「口コミ・評判」ページの利用の流れ</a>（2026年12月25日確認）</p>
             <div className="rounded-2xl border border-slate-200 bg-slate-50 p-5">
               <p className="font-bold text-slate-800 mb-2">電話の段階で確認しておくこと</p>
               <ul className="list-disc pl-5 space-y-1 text-sm text-slate-700">
@@ -294,6 +307,20 @@ export default function Kagi110banPage() {
                 </tbody>
               </table>
             </div>
+            <h3 id="reviews-score" className="scroll-mt-20 font-bold text-lg mb-3">点数の内訳：費用に「1点」を付けた方は10.7%</h3>
+            <p className="leading-loose mb-4 text-slate-700">公式アンケート（2,239件）は、点数ごとの割合も公表されています。総合では5点が80.4%を占める一方、費用は5点が54.7%にとどまり、1点が10.7%あります。対応の速さや丁寧さより、<strong>請求額への納得感で評価が分かれている</strong>ことが読み取れます。</p>
+            <div className="overflow-x-auto mb-4">
+              <table className="table w-full border border-slate-200 text-sm">
+                <thead><tr className="bg-slate-100 text-slate-700"><th>項目</th><th>平均</th><th>5点</th><th>4点</th><th>3点</th><th>2点</th><th>1点</th></tr></thead>
+                <tbody>
+                  {scoreDist.map(([k, avg, ds]) => (
+                    <tr key={k} className="border-b border-slate-200"><td className="font-medium whitespace-nowrap">{k}</td><td className="font-bold">{avg}</td>{ds.map((d, i) => (<td key={i}>{d}</td>))}</tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+            <p className="leading-loose mb-4 text-slate-700">同じページの口コミには請求額が付いているものがあります。建物の鍵開けでは、費用に満足した方の例が20,900円と42,000円、不満だった方の例が65,000円と84,700円です。不満の理由は、請求の内訳が分かりにくいこと、想定より高かったことでした。電話で概算を聞くときは、<strong>壊さずに開けた場合と、壊して鍵交換まで行う場合の両方の総額</strong>を確認しておくと、請求時の差を減らせます。</p>
+            <p className="text-xs text-slate-500 mb-6">出典：<a href="https://www.kagi110ban.jp/kagi110-reviews/" target="_blank" rel="noopener nofollow" className="underline">カギ110番 公式「口コミ・評判」ページ</a>（調査期間 2025年1月1日〜9月20日・2026年12月25日確認）。運営会社の自社調査です。</p>
             <h3 className="font-bold text-lg mb-3">公式が挙げているデメリット</h3>
             <ul className="space-y-2 mb-6 text-slate-700">
               {officialDemerits.map((d) => (<li key={d} className="rounded-xl border border-slate-200 bg-slate-50 p-4 text-sm">「{d}」</li>))}
@@ -388,7 +415,7 @@ export default function Kagi110banPage() {
           </section>
 
                     <AgentCompareTable current="kagi110ban" />
-          <VerificationNote officialUrl="https://kagi110ban.jp/" officialLabel="カギ110番 公式サイト" checkedNote="2026年11月20日確認" />
+          <VerificationNote officialUrl="https://kagi110ban.jp/" officialLabel="カギ110番 公式サイト" checkedNote="公式サイトは2026年12月25日確認" />
 
           {/* summary */}
           <section id="summary" className="scroll-mt-20">

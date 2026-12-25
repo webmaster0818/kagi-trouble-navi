@@ -6,7 +6,7 @@ import type { Metadata } from "next";
 
 const SITE = "https://kagi-trouble-navi.com";
 const PATH = "/agents/seikatsu-kyukyusha/";
-const UPDATED = "2026年12月5日";
+const UPDATED = "2026年12月25日";
 
 export const metadata: Metadata = {
   title: { absolute: "鍵の生活救急車（カギの生活救急車）の口コミ・評判は？料金表・時間外料金・運営会社【2026年11月】｜鍵トラブルナビ" },
@@ -54,7 +54,8 @@ const faqs = [
     {"q": "支払いにクレジットカードは使えますか", "a": "現在の公式トップの画像には「クレジット支払OK!」とあります。旧公式トップ（2026年10月確認）には一部エリアでカードが使えない場合があるとの注記があったため、依頼時に支払い方法を確認してください。"},
     {"q": "受付時間と夜間の料金を教えてください", "a": "受付は24時間・年中無休（土・日・祝日も営業）です。20:00〜7:59の作業には時間外料金8,800円がかかります（公式の問い合わせページ・料金ページ 2026年11月24日確認）。"},
     {"q": "合鍵だけ作ってもらえますか", "a": "公式のサービスページでは、合鍵のみの依頼には対応していないとされています。部品のみの販売も行っていません（2026年11月24日確認）。"}
-    ,{"q": "実際に作業に来るのは生活救急車のスタッフですか", "a": "生活救急車が依頼を受け、現場の近くで対応できるパートナーの鍵業者を手配する仕組みです。運営会社の案内サイト（生活救急車×レスキューなび）の地域ページでは、手配先の業者ごとに口コミ件数と評価が表示されています。対応エリアの一覧に載っている地域でも、対応できる業者がいない場合は断ることがあるとされています（2026年12月5日確認）。"},
+    ,{"q": "鍵交換は部品代を含めていくらですか", "a": "公式サイトが過去の事例をもとに示している玄関の鍵交換の目安は、刻みキーや簡易錠のシリンダー交換が1〜2.5万円、ディンプルキーのシリンダー交換が2〜3.5万円、錠前の丸ごと交換が3〜5万円、引き戸の錠が2.5〜4万円です。料金を保証するものではなく、正確な金額は無料の現場見積もりで決まります（2026年12月25日確認）。"},
+    {"q": "実際に作業に来るのは生活救急車のスタッフですか", "a": "生活救急車が依頼を受け、現場の近くで対応できるパートナーの鍵業者を手配する仕組みです。運営会社の案内サイト（生活救急車×レスキューなび）の地域ページでは、手配先の業者ごとに口コミ件数と評価が表示されています。対応エリアの一覧に載っている地域でも、対応できる業者がいない場合は断ることがあるとされています（2026年12月5日確認）。"},
     {"q": "鍵以外のトラブルも頼めますか", "a": "運営会社の生活救急車は、鍵のほか、トイレのつまりや水漏れなどの水まわり、ガラスの修理・交換、蜂などの害虫、ねずみなどの害獣、庭木の剪定、雨漏りの修理を、サービスごとの公式サイトで受け付けています（生活救急車 公式ポータル・運営企業サイト 2026年12月5日確認）。"}
   ];
 
@@ -67,7 +68,7 @@ export default function SeikatsuKyukyushaPage() {
     description: "鍵の生活救急車の料金・対応スピード・実績・利用者の口コミを中立的な立場で調査し、利用前に確認すべきメリットと注意点を解説します。",
     image: `${SITE}/images/kv-top.jpg`,
     datePublished: "2026-06-20T00:00:00+09:00",
-    dateModified: "2026-12-05T00:00:00+09:00",
+    dateModified: "2026-12-25T00:00:00+09:00",
     author: { "@type": "Organization", name: "鍵トラブルナビ編集部", url: SITE },
     publisher: { "@type": "Organization", name: "鍵トラブルナビ", url: SITE },
     mainEntityOfPage: { "@type": "WebPage", "@id": `${SITE}${PATH}` },
@@ -113,7 +114,7 @@ export default function SeikatsuKyukyushaPage() {
               <span className="inline-flex items-center rounded border border-border bg-white px-3 py-1.5 text-sm font-bold text-foreground">鍵開け 8,800円〜</span>
               <span className="inline-flex items-center rounded border border-border bg-white px-3 py-1.5 text-sm font-bold text-foreground">24時間受付・年中無休</span>
               <span className="inline-flex items-center rounded border border-border bg-white px-3 py-1.5 text-sm font-bold text-foreground">運営：株式会社生活救急車</span>
-              <span className="inline-flex items-center rounded border border-border bg-white px-3 py-1.5 text-sm font-bold text-foreground">2026年11月24日 公式確認</span>
+              <span className="inline-flex items-center rounded border border-border bg-white px-3 py-1.5 text-sm font-bold text-foreground">2026年12月25日 公式確認</span>
             </div>
             <AgentShot slug="seikatsu-kyukyusha" name="鍵の生活救急車" priority className="mt-8 md:max-w-[640px]" sizes="(min-width: 768px) 640px, 100vw" />
           </div>
@@ -175,7 +176,7 @@ export default function SeikatsuKyukyushaPage() {
 
           <section id="price" className="scroll-mt-20 mb-14">
             <h2 className="text-2xl md:text-3xl font-bold border-l-4 border-amber-500 pl-4 mb-5">鍵の生活救急車の料金体系と相場</h2>
-            <p className="leading-loose mb-5 text-slate-700">現在の公式の料金ページ（kagi-help.com）では、<strong>鍵開けは8,800円〜</strong>、ハイセキュリティの鍵開けは29,700円〜です。表の金額は標準価格で、最終価格は作業前に渡される見積書の金額とされています（2026年11月24日確認）。</p>
+            <p className="leading-loose mb-5 text-slate-700">現在の公式の料金ページ（kagi-help.com）では、<strong>鍵開けは8,800円〜</strong>、ハイセキュリティの鍵開けは29,700円〜です。表の金額は標準価格で、最終価格は作業前に渡される見積書の金額とされています（2026年12月25日確認）。</p>
             <div className="overflow-x-auto">
               <table className="table w-full border border-slate-200">
                 <thead><tr className="bg-slate-100 text-slate-700"><th>対象</th><th>作業</th><th>一般</th><th>ハイセキュリティ</th></tr></thead>
@@ -207,18 +208,43 @@ export default function SeikatsuKyukyushaPage() {
                 </tbody>
               </table>
             </div>
+            <h3 id="price-koukan" className="scroll-mt-20 font-bold text-lg mt-8 mb-3">部品代を含めた鍵交換の総額の目安（公式）</h3>
+            <p className="leading-loose mb-4 text-slate-700">料金表の「11,000円＋部品代」だけでは総額が分かりません。公式サイトは、過去の作業事例をもとに、玄関の鍵交換の総額の目安を種類別に示しています。<strong>一般的な刻みキーなら1〜2.5万円、ディンプルキーなら2〜3.5万円</strong>です。</p>
+            <div className="overflow-x-auto mb-4">
+              <table className="table w-full border border-slate-200 text-sm">
+                <thead><tr className="bg-slate-100 text-slate-700"><th>交換の内容</th><th>公式の料金目安</th><th>公式の事例（税込の合計）</th></tr></thead>
+                <tbody>
+                  {[
+                    ["刻みキー・簡易錠（シリンダーのみ）", "1〜2.5万円", "23,100円（作業11,000円＋MIWAの部品12,100円）"],
+                    ["ディンプルキー（シリンダーのみ）", "2〜3.5万円", "36,300円（作業11,000円＋WESTの部品22,000円＋スペアキー3,300円）"],
+                    ["錠前の丸ごと交換", "3〜5万円", "48,400円（作業25,300円＋GOALの部品23,100円）"],
+                    ["引き戸の錠", "2.5〜4万円", "30,800円（作業16,500円＋MIWAの部品14,300円）"],
+                    ["暗証番号錠", "2.5〜10万円", "75,000円（作業27,500円＋ロックマンの部品47,500円）"],
+                    ["電子錠", "5〜10万円", "107,250円（会社の通用口に新設。作業と加工38,500円＋部品68,750円）"],
+                  ].map(([a, b, c]) => (
+                    <tr key={a} className="border-b border-slate-200"><td className="font-medium">{a}</td><td className="font-bold text-amber-700 whitespace-nowrap">{b}</td><td className="text-xs text-slate-600">{c}</td></tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+            <ul className="text-sm text-slate-600 space-y-1 list-disc pl-5">
+              <li>目安は料金を保証するものではなく、事例には目安の上限を超えるものもあります</li>
+              <li>上下2か所に鍵がある玄関で両方を交換すると、作業料金は2か所分かかります。1か所だけの交換も相談できますが、部品によってはできない場合があります</li>
+              <li>電話やメールだけでの見積もりは受け付けておらず、無料の現場見積もりで金額が決まります</li>
+            </ul>
+            <p className="text-xs text-slate-500 mt-2 mb-6">出典：<a href="https://kagi-help.com/column/757" target="_blank" rel="noopener nofollow" className="underline">カギの生活救急車「玄関の鍵交換の費用・料金相場」</a>（2026年12月25日確認）</p>
             <ul className="text-sm text-slate-600 mt-3 space-y-1 list-disc pl-5">
               <li>公式トップの画像には「出張見積り無料・キャンセル料無料」とあります</li>
-              <li>旧公式の料金ページ（kagi-seikatsukyukyusya.com・2026年10月27日確認）には「価格表記は全て税込」とありましたが、現在の料金ページで税込と明記されているのは有料道路の加算（3,300円）だけです。税込かどうかは見積もりの際にご確認ください</li>
+              <li>旧公式の料金ページ（kagi-seikatsukyukyusya.com・2026年10月27日確認）には「価格表記は全て税込」とありましたが、現在の料金ページで税込と明記されているのは有料道路の加算（3,300円）だけです。ただし、公式の鍵交換の事例では、シリンダー交換の作業料金11,000円が「10％税込」の金額として記載されています</li>
               <li>旧公式にあった「エリア・パートナー店・現場状況により調査・見積もりに費用をいただく場合がある」「一部エリアでカードが使えない場合がある」との注記は、現在の公式サイトでは確認できません（2026年11月24日確認）</li>
             </ul>
-            <p className="text-xs text-slate-500 mt-2">出典：<a href="https://kagi-help.com/price" target="_blank" rel="noopener nofollow" className="underline">カギの生活救急車 料金ページ</a>・<a href="https://kagi-help.com/" target="_blank" rel="noopener nofollow" className="underline">公式トップ</a>（2026年12月5日確認）</p>
+            <p className="text-xs text-slate-500 mt-2">出典：<a href="https://kagi-help.com/price" target="_blank" rel="noopener nofollow" className="underline">カギの生活救急車 料金ページ</a>・<a href="https://kagi-help.com/" target="_blank" rel="noopener nofollow" className="underline">公式トップ</a>（2026年12月25日確認）</p>
           </section>
 
           <section id="flow" className="scroll-mt-20 mb-14">
             <h2 className="text-2xl md:text-3xl font-bold border-l-4 border-amber-500 pl-4 mb-5">受付時間・依頼の流れ・対応エリア</h2>
             <ul className="space-y-3 text-slate-700 mb-6">
-              <li className="flex gap-3"><span className="text-amber-600 font-bold">●</span><span><strong>受付時間</strong>：24時間受付・年中無休（土・日・祝日も営業）。20:00〜7:59の作業には時間外料金8,800円がかかります</span></li>
+              <li className="flex gap-3"><span className="text-amber-600 font-bold">●</span><span><strong>受付時間</strong>：24時間受付・年中無休（土・日・祝日も営業）。20:00〜7:59の作業には時間外料金8,800円がかかります。公式サイトのコラムには「08:00〜22:00」という受付時間が残っているページもあるため、深夜は電話がつながるかを先に確かめてください（2026年12月25日確認）</span></li>
               <li className="flex gap-3"><span className="text-amber-600 font-bold">●</span><span><strong>見積もり</strong>：作業前に必ず見積もりが渡され、納得できなければその場で断れます。出張見積もり・キャンセル料は無料とされています</span></li>
               <li className="flex gap-3"><span className="text-amber-600 font-bold">●</span><span><strong>対応エリア</strong>：公式の一覧は39都道府県で、岩手・秋田・山形・鳥取・島根・宮崎・鹿児島・沖縄は載っていません。一覧はリアルタイムに更新されず、対応できる業者がいない場合は断ることがあるとされています</span></li>
               <li className="flex gap-3"><span className="text-amber-600 font-bold">●</span><span><strong>作業する業者</strong>：生活救急車が依頼を受け、現場の近くで対応できるパートナーの鍵業者を手配する仕組みです。運営会社の案内サイト（生活救急車×レスキューなび）の地域ページには、手配先となる業者ごとの口コミ件数と評価が表示されています。訪問する業者名は依頼時や到着時に確認しておくと安心です</span></li>
@@ -350,7 +376,7 @@ export default function SeikatsuKyukyushaPage() {
           </section>
 
           <AgentCompareTable current="seikatsu-kyukyusha" />
-          <VerificationNote officialUrl="https://kagi-help.com/price" officialLabel="カギの生活救急車 料金ページ" checkedNote="2026年11月24日確認・国税庁法人番号公表サイト照合済み" />
+          <VerificationNote officialUrl="https://kagi-help.com/price" officialLabel="カギの生活救急車 料金ページ" checkedNote="公式サイトは2026年12月25日確認・国税庁法人番号公表サイト照合済み" />
 
           <section id="summary" className="scroll-mt-20">
             <h2 className="text-2xl md:text-3xl font-bold border-l-4 border-amber-500 pl-4 mb-5">まとめ</h2>
