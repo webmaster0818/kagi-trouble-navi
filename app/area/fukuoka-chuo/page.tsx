@@ -3,11 +3,13 @@ import Link from "next/link";
 import Image from "next/image";
 import type { Metadata } from "next";
 import { AffBanner, AffText, hasAff } from "@/components/AffLink";
+import AreaLocalFacts from "@/components/AreaLocalFacts";
+import facts from "@/data/areaFacts/fukuoka-chuo.json";
 
 const SITE = "https://kagi-trouble-navi.com";
 const PATH = "/area/fukuoka-chuo/";
-const UPDATED = "2026年11月4日";
-const UPDATED_ISO = "2026-11-04";
+const UPDATED = "2026年12月25日";
+const UPDATED_ISO = "2026-12-25";
 
 export const metadata: Metadata = {
   title: {
@@ -335,9 +337,10 @@ export default function AreaFukuokaChuoPage() {
     { href: "#meikaku", label: "4｜料金を事前に確認したい場合" },
     { href: "#jisha", label: "5｜自社スタッフによる対応を希望する場合" },
     { href: "#tips", label: "6｜中央区で鍵業者に依頼する前の確認事項（問い合わせ先は回答の早い順に当たる）" },
-    { href: "#erabikata", label: "7｜鍵業者の選び方" },
-    { href: "#faq", label: "8｜中央区の鍵業者でよくある質問" },
-    { href: "#matome", label: "9｜まとめ" },
+    { href: "#chiiki", label: `7｜${facts.title}` },
+    { href: "#erabikata", label: "8｜鍵業者の選び方" },
+    { href: "#faq", label: "9｜中央区の鍵業者でよくある質問" },
+    { href: "#matome", label: "10｜まとめ" },
   ];
 
   return (
@@ -607,8 +610,12 @@ export default function AreaFukuokaChuoPage() {
             一方で、<Hl>すぐに交換を決めるべきケース</Hl>もあります。目安は、失われた鍵から住所にたどり着けるかどうかです。免許証や社員証、宛名入りの書類と同じケースに入れていた場合は、鍵と住所がセットで他人の手に渡った可能性を考える必要があります。また、鍵に刻印された番号から合鍵を作れてしまう仕組みがあるため、<Hl>特徴を伝えるときも、番号や写真を不特定の相手に見せない</Hl>よう注意してください。判断の目安は<Link href="/kagi-koukan-timing/" className="text-primary underline">鍵交換のタイミング</Link>、仕組みは<Link href="/key-number-aikagi/" className="text-primary underline">鍵番号と合鍵の解説</Link>で扱っています。
           </p>
 
-          {/* 7｜選び方 */}
-          <H2 id="erabikata" num="7">中央区の鍵業者の選び方</H2>
+          {/* 7｜地域の公的な事実 */}
+          <H2 id="chiiki" num="7">{facts.title}</H2>
+          <AreaLocalFacts facts={facts} checked="2026年12月25日" />
+
+          {/* 8｜選び方 */}
+          <H2 id="erabikata" num="8">中央区の鍵業者の選び方</H2>
           <p className="leading-loose mb-6">
             鍵業者を選ぶ際は、次の4つの手順で確認することをおすすめします。鍵を探しながら業者を選ぶ場合ほど焦りやすいため、確認する順番を決めておくことをおすすめします。
           </p>
@@ -625,8 +632,8 @@ export default function AreaFukuokaChuoPage() {
             電話で確認する質問（総額・断った場合の費用・運営会社・到着時刻）と、作業前・支払い時の確認事項は、地域を問わない<Link href="/kagiya-erabikata/" className="text-primary underline">鍵屋・鍵業者の選び方チェックリスト</Link>にまとめています（国民生活センターの出張解錠の相談事例にもとづく）。
           </p>
 
-          {/* 8｜FAQ */}
-          <H2 id="faq" num="8">中央区の鍵業者でよくある質問</H2>
+          {/* 9｜FAQ */}
+          <H2 id="faq" num="9">中央区の鍵業者でよくある質問</H2>
           <div className="space-y-4">
             {faqs.map((f) => (
               <div key={f.q} className="rounded-[2px] border border-border">
@@ -650,8 +657,8 @@ export default function AreaFukuokaChuoPage() {
             ))}
           </div>
 
-          {/* 9｜まとめ */}
-          <H2 id="matome" num="9">まとめ</H2>
+          {/* 10｜まとめ */}
+          <H2 id="matome" num="10">まとめ</H2>
           <p className="leading-loose mb-4">
             本記事では、福岡市中央区で鍵開け・鍵交換を依頼できる主要4社を、一次確認した料金・受付時間・運営会社の情報で比較しました。駆けつけの速さを重視する場合はカギ110番、深夜・早朝の受付を重視する場合はカギ110番・鍵のレスキュー、料金の明確さを重視する場合は鍵のレスキューというように、目的によって適した業者は異なります。
           </p>

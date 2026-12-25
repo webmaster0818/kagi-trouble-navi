@@ -3,11 +3,13 @@ import Link from "next/link";
 import Image from "next/image";
 import type { Metadata } from "next";
 import { AffBanner, AffText, hasAff } from "@/components/AffLink";
+import AreaLocalFacts from "@/components/AreaLocalFacts";
+import facts from "@/data/areaFacts/chigasaki.json";
 
 const SITE = "https://kagi-trouble-navi.com";
 const PATH = "/area/chigasaki/";
-const UPDATED = "2026年11月4日";
-const UPDATED_ISO = "2026-11-04";
+const UPDATED = "2026年12月25日";
+const UPDATED_ISO = "2026-12-25";
 
 export const metadata: Metadata = {
   title: {
@@ -336,9 +338,10 @@ export default function AreaPageChigasaki() {
     { href: "#meikaku", label: "4｜料金を事前に確認したい場合" },
     { href: "#jisha", label: "5｜自社スタッフによる対応を希望する場合" },
     { href: "#chigasaki-tips", label: "6｜茅ヶ崎市で鍵業者に依頼する前の確認事項（置き配を受け取る家の玄関まわりの施錠と鍵の置き場所）" },
-    { href: "#erabikata", label: "7｜鍵業者の選び方" },
-    { href: "#faq", label: "8｜茅ヶ崎市の鍵業者でよくある質問" },
-    { href: "#matome", label: "9｜まとめ" },
+    { href: "#chiiki", label: `7｜${facts.title}` },
+    { href: "#erabikata", label: "8｜鍵業者の選び方" },
+    { href: "#faq", label: "9｜茅ヶ崎市の鍵業者でよくある質問" },
+    { href: "#matome", label: "10｜まとめ" },
   ];
 
   return (
@@ -604,8 +607,12 @@ export default function AreaPageChigasaki() {
             最後に、避けるべき行動として<Hl>植木鉢の下、メーターボックスの中、郵便受けの裏に鍵を隠すこと</Hl>が挙げられます。置き配の受け取りや家族の出入りを楽にする目的であっても、隠し場所は限られており、探す側は数か所を確認すれば見つけられます。屋外に鍵があると知られた時点で、その住宅は侵入しやすい住宅になります。家族の出入りのために鍵を用意する場合は、暗証番号式のキーボックスを見えにくい位置に設置して番号を定期的に変更する、補助錠を追加して鍵一本では開かないようにする、といった方法が現実的です。侵入の手口は<Link href="/akisu-shinnyu-teguchi/" className="text-primary underline">空き巣の侵入手口</Link>、補助錠の選び方は<Link href="/hojo-jou/" className="text-primary underline">補助錠の選び方</Link>で解説しています。
           </p>
 
-          {/* 7｜選び方 */}
-          <H2 id="erabikata" num="7">茅ヶ崎市の鍵業者の選び方</H2>
+          {/* 7｜地域の公的な事実 */}
+          <H2 id="chiiki" num="7">{facts.title}</H2>
+          <AreaLocalFacts facts={facts} checked="2026年12月25日" />
+
+          {/* 8｜選び方 */}
+          <H2 id="erabikata" num="8">茅ヶ崎市の鍵業者の選び方</H2>
           <p className="leading-loose mb-6">
             鍵業者を選ぶ際は、次の4つの手順で確認することをおすすめします。締め出しで依頼する場合は、手元の情報が限られるため、最初の電話で伝える内容が結果を左右します。
           </p>
@@ -622,8 +629,8 @@ export default function AreaPageChigasaki() {
             電話で確認する質問（総額・断った場合の費用・運営会社・到着時刻）と、作業前・支払い時の確認事項は、地域を問わない<Link href="/kagiya-erabikata/" className="text-primary underline">鍵屋・鍵業者の選び方チェックリスト</Link>にまとめています（国民生活センターの出張解錠の相談事例にもとづく）。
           </p>
 
-          {/* 8｜FAQ */}
-          <H2 id="faq" num="8">茅ヶ崎市の鍵業者でよくある質問</H2>
+          {/* 9｜FAQ */}
+          <H2 id="faq" num="9">茅ヶ崎市の鍵業者でよくある質問</H2>
           <div className="space-y-4">
             {faqs.map((f) => (
               <div key={f.q} className="rounded-[2px] border border-border">
@@ -647,8 +654,8 @@ export default function AreaPageChigasaki() {
             ))}
           </div>
 
-          {/* 9｜まとめ */}
-          <H2 id="matome" num="9">まとめ</H2>
+          {/* 10｜まとめ */}
+          <H2 id="matome" num="10">まとめ</H2>
           <p className="leading-loose mb-4">
             茅ヶ崎市で鍵開け・鍵交換を依頼できる主要4社を、一次確認した料金・受付時間・運営会社の情報で比較しました。駆けつけの速さを重視する場合はカギ110番、深夜・早朝の受付を重視する場合はカギ110番・鍵のレスキュー、料金の明確さを重視する場合は鍵のレスキューというように、目的によって適した業者は異なります。
           </p>
