@@ -15,7 +15,7 @@ const ROWS = [
   {
     slug: "seikatsu-kyukyusha",
     name: "鍵の生活救急車",
-    price: "鍵開け（刻みキー）8,800円〜（税込・公式料金ページ）",
+    price: "鍵開け 8,800円〜（公式料金ページ）",
     uketsuke: "24時間365日",
     mitsumori: "出張・見積もり・キャンセル無料",
     operator: "株式会社生活救急車（2022年11月にJBRから事業承継）",
