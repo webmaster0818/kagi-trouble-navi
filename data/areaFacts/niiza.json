@@ -1,0 +1,194 @@
+{
+ "slug": "niiza",
+ "title": "新座市の空き巣は12件から22件に：令和8年の被害と、合鍵の置き場所",
+ "blocks": [
+  {
+   "h3": "野火止5丁目では、玄関の鍵を開けて入られた",
+   "paras": [
+    "令和8年12月5日、野火止5丁目の集合住宅の1階で、男が玄関の鍵を開けて部屋に入り、家の人に見つかって逃げる事件がありました。新座警察署は12月12日に男を検挙しています。",
+    "同署がこの事件を受けて最初に挙げた対策は、「合鍵は敷地内に隠さず、肌身離さず携行する」ことでした。郵便受けや植木鉢の下に合鍵を置いている家は、すぐに回収してください。置いていた合鍵が見当たらないときは、シリンダーの交換を検討する段階です。"
+   ],
+   "sources": [
+    {
+     "label": "新座警察署「新座市内で住居侵入被害が発生（12月7日）」",
+     "url": "https://www.police.pref.saitama.lg.jp/p0110/kenke/261207.html"
+    },
+    {
+     "label": "新座警察署「住居侵入検挙」（2026年12月15日更新）",
+     "url": "https://www.police.pref.saitama.lg.jp/p0110/kenke/1214kenkyo.html"
+    }
+   ]
+  },
+  {
+   "h3": "侵入窃盗5件の入り口は、割られた窓が3件、閉め忘れた窓が2件",
+   "paras": [
+    "新座警察署の注意喚起の一覧にある令和8年の侵入窃盗は、次の5件です。すべて一戸建て住宅で起き、片山2丁目では1月と9月の2回ありました。10月の大和田4丁目の事件は、12月8日に犯人が検挙されています。"
+   ],
+   "table": {
+    "head": [
+     "時期",
+     "地区",
+     "状況"
+    ],
+    "rows": [
+     [
+      "1月13日 午前8時〜午後6時ごろ",
+      "片山2丁目",
+      "留守中に1階の窓ガラスを割られた"
+     ],
+     [
+      "3月18日 午前10時〜午後7時ごろ",
+      "西堀1丁目",
+      "留守中に1階の窓ガラスを割られた"
+     ],
+     [
+      "9月17日 午前0時〜3時ごろ",
+      "片山2丁目",
+      "就寝中に無施錠の窓から入られた"
+     ],
+     [
+      "10月8日 午前4時ごろ",
+      "大和田4丁目",
+      "就寝中に1階の窓ガラスを割られた"
+     ],
+     [
+      "11月29日 午後5時〜10時ごろ",
+      "北野2丁目",
+      "留守中に無施錠の窓から入られた"
+     ]
+    ]
+   },
+   "sources": [
+    {
+     "label": "新座警察署 1月13日の発生情報",
+     "url": "https://www.police.pref.saitama.lg.jp/p0110/kenke/r8sinnyuu.html"
+    },
+    {
+     "label": "3月18日の発生情報",
+     "url": "https://www.police.pref.saitama.lg.jp/p0110/kenke/080318.html"
+    },
+    {
+     "label": "9月17日の発生情報",
+     "url": "https://www.police.pref.saitama.lg.jp/p0110/kenke/260918.html"
+    },
+    {
+     "label": "10月8日の発生情報",
+     "url": "https://www.police.pref.saitama.lg.jp/p0110/kenke/261009.html"
+    },
+    {
+     "label": "11月29日の発生情報",
+     "url": "https://www.police.pref.saitama.lg.jp/p0110/kenke/261130.html"
+    },
+    {
+     "label": "侵入窃盗検挙（2026年12月11日更新）",
+     "url": "https://www.police.pref.saitama.lg.jp/p0110/kenke/1209kenkyo.html"
+    }
+   ]
+  },
+  {
+   "h3": "空き巣は前年同期の12件から22件に",
+   "paras": [
+    "新座市の空き巣は、令和8年11月末までに22件となり、前年同期の12件から10件増えました。忍込みも2件から4件に増えています。刑法犯全体は900件から1,056件になりました（令和8年は暫定値）。"
+   ],
+   "sources": [
+    {
+     "label": "埼玉県警察「刑法犯認知件数（令和8年11月末・暫定値）市町村別」",
+     "url": "https://www.police.pref.saitama.lg.jp/documents/23975/si11.pdf"
+    }
+   ]
+  },
+  {
+   "h3": "自転車盗の情報12回のうち、11回に東北2丁目",
+   "paras": [
+    "新座警察署は、自転車を盗まれたという届け出が多かった日の情報を、町名つきで公表しています。令和8年7月から12月に公表された12回のうち、11回に東北2丁目が入っていました。駅前の駐輪場だけでなく、店舗の駐輪場や駐車場、マンション・アパート、一戸建ての敷地でも盗まれています。10月以降の6回は次のとおりです。",
+    "自宅の敷地に置くときも鍵をかけ、ワイヤー錠を足して2か所で施錠してください。自転車の鍵を自宅の鍵と同じキーホルダーに付けている場合、鍵を差したまま離れると、自宅の鍵まで一緒に失うことになります。市内の自転車盗は、令和8年11月末までで279件（前年同期269件）です。"
+   ],
+   "table": {
+    "head": [
+     "日付",
+     "町名"
+    ],
+    "rows": [
+     [
+      "11月5日",
+      "野火止4丁目・栄3丁目・新堀3丁目"
+     ],
+     [
+      "11月15日",
+      "片山1丁目・東北2丁目"
+     ],
+     [
+      "11月19日",
+      "大和田1丁目・野火止5丁目・東北2丁目"
+     ],
+     [
+      "12月1日",
+      "栗原4丁目・東北2丁目・道場2丁目"
+     ],
+     [
+      "12月13日",
+      "大和田2丁目・東北2丁目・栄4丁目"
+     ],
+     [
+      "12月19日",
+      "野火止4丁目・道場2丁目・東北2丁目"
+     ]
+    ]
+   },
+   "sources": [
+    {
+     "label": "埼玉県警察「刑法犯認知件数（令和8年11月末・暫定値）市町村別」",
+     "url": "https://www.police.pref.saitama.lg.jp/documents/23975/si11.pdf"
+    },
+    {
+     "label": "新座警察署「新座市内で自転車盗難被害が発生」7月22日",
+     "url": "https://www.police.pref.saitama.lg.jp/p0110/kenke/260727.html"
+    },
+    {
+     "label": "7月29日",
+     "url": "https://www.police.pref.saitama.lg.jp/p0110/kenke/260730.html"
+    },
+    {
+     "label": "8月3日",
+     "url": "https://www.police.pref.saitama.lg.jp/p0110/kenke/260804.html"
+    },
+    {
+     "label": "8月5日",
+     "url": "https://www.police.pref.saitama.lg.jp/p0110/kenke/260806.html"
+    },
+    {
+     "label": "9月27日",
+     "url": "https://www.police.pref.saitama.lg.jp/p0110/kenke/260928.html"
+    },
+    {
+     "label": "9月28日",
+     "url": "https://www.police.pref.saitama.lg.jp/p0110/kenke/260929.html"
+    },
+    {
+     "label": "11月5日",
+     "url": "https://www.police.pref.saitama.lg.jp/p0110/kenke/261106.html"
+    },
+    {
+     "label": "11月15日",
+     "url": "https://www.police.pref.saitama.lg.jp/p0110/kenke/261116.html"
+    },
+    {
+     "label": "11月19日",
+     "url": "https://www.police.pref.saitama.lg.jp/p0110/kenke/261120.html"
+    },
+    {
+     "label": "12月1日",
+     "url": "https://www.police.pref.saitama.lg.jp/p0110/kenke/261201.html"
+    },
+    {
+     "label": "12月13日",
+     "url": "https://www.police.pref.saitama.lg.jp/p0110/kenke/261214.html"
+    },
+    {
+     "label": "12月19日",
+     "url": "https://www.police.pref.saitama.lg.jp/p0110/kenke/261221.html"
+    }
+   ]
+  }
+ ]
+}
