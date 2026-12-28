@@ -3,11 +3,13 @@ import Link from "next/link";
 import Image from "next/image";
 import type { Metadata } from "next";
 import { AffBanner, AffText, hasAff } from "@/components/AffLink";
+import AreaLocalFacts from "@/components/AreaLocalFacts";
+import facts from "@/data/areaFacts/fujisawa.json";
 
 const SITE = "https://kagi-trouble-navi.com";
 const PATH = "/area/fujisawa/";
-const UPDATED = "2026年11月4日";
-const UPDATED_ISO = "2026-11-04";
+const UPDATED = "2026年12月28日";
+const UPDATED_ISO = "2026-12-28";
 
 export const metadata: Metadata = {
   title: {
@@ -335,9 +337,10 @@ export default function AreaPageFujisawa() {
     { href: "#meikaku", label: "4｜料金を事前に確認したい場合" },
     { href: "#jisha", label: "5｜自社スタッフによる対応を希望する場合" },
     { href: "#tips", label: "6｜藤沢市で鍵業者に依頼する前の確認事項（海辺での車・自転車の鍵紛失と潮風による鍵の不調）" },
-    { href: "#erabikata", label: "7｜鍵業者の選び方" },
-    { href: "#faq", label: "8｜藤沢市の鍵業者でよくある質問" },
-    { href: "#matome", label: "9｜まとめ" },
+    { href: "#chiiki", label: `7｜${facts.title}` },
+    { href: "#erabikata", label: "8｜鍵業者の選び方" },
+    { href: "#faq", label: "9｜藤沢市の鍵業者でよくある質問" },
+    { href: "#matome", label: "10｜まとめ" },
   ];
 
   return (
@@ -603,8 +606,12 @@ export default function AreaPageFujisawa() {
             海に近い住まいで玄関の鍵が回りにくくなったとき、潮風の影響を疑う方は少なくありません。海に近い環境は金属部品に影響が出やすいと一般に言われていますが、<Hl>鍵の不調の原因は鍵穴の汚れ、部品の摩耗、扉の建て付けなどさまざまで、潮風だけとは断定できません</Hl>。応急処置として鍵穴に一般的な潤滑油を差すのは避けてください。内部にほこりが固まり、かえって不調が進むことがあります。鍵穴専用の潤滑剤で改善しなければ、無理に回さず業者に点検を依頼するのが安全です。鍵を無理に回して折れると、解錠に加えて折れた鍵の抜き取りまで必要になります。不調の切り分けは<Link href="/kagi-mawaranai/" className="text-primary underline">鍵が回らないときの対処</Link>、寿命の目安は<Link href="/kagi-jumyou/" className="text-primary underline">鍵の寿命</Link>にまとめています。
           </p>
 
-          {/* 7｜選び方 */}
-          <H2 id="erabikata" num="7">藤沢市の鍵業者の選び方</H2>
+          {/* 7｜地域の公的な事実 */}
+          <H2 id="chiiki" num="7">{facts.title}</H2>
+          <AreaLocalFacts facts={facts} checked="2026年12月28日" />
+
+          {/* 8｜選び方 */}
+          <H2 id="erabikata" num="8">藤沢市の鍵業者の選び方</H2>
           <p className="leading-loose mb-6">
             鍵業者を選ぶ際は、次の4つの手順で確認することをおすすめします。屋外で困っているときほど確認を省略しがちですが、確認すべき点は多くありません。
           </p>
@@ -621,8 +628,8 @@ export default function AreaPageFujisawa() {
             電話で確認する質問（総額・断った場合の費用・運営会社・到着時刻）と、作業前・支払い時の確認事項は、地域を問わない<Link href="/kagiya-erabikata/" className="text-primary underline">鍵屋・鍵業者の選び方チェックリスト</Link>にまとめています（国民生活センターの出張解錠の相談事例にもとづく）。
           </p>
 
-          {/* 8｜FAQ */}
-          <H2 id="faq" num="8">藤沢市の鍵業者でよくある質問</H2>
+          {/* 9｜FAQ */}
+          <H2 id="faq" num="9">藤沢市の鍵業者でよくある質問</H2>
           <div className="space-y-4">
             {faqs.map((f) => (
               <div key={f.q} className="rounded-[2px] border border-border">
@@ -646,8 +653,8 @@ export default function AreaPageFujisawa() {
             ))}
           </div>
 
-          {/* 9｜まとめ */}
-          <H2 id="matome" num="9">まとめ</H2>
+          {/* 10｜まとめ */}
+          <H2 id="matome" num="10">まとめ</H2>
           <p className="leading-loose mb-4">
             本記事では、藤沢市で鍵開け・鍵交換を依頼できる主要4社を、一次確認した料金・受付時間・運営会社の情報で比較しました。駆けつけの速さを重視する場合はカギ110番、深夜・早朝の受付を重視する場合はカギ110番・鍵のレスキュー、料金の明確さを重視する場合は鍵のレスキューというように、目的によって適した業者は異なります。
           </p>

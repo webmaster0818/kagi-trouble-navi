@@ -3,11 +3,13 @@ import Link from "next/link";
 import Image from "next/image";
 import type { Metadata } from "next";
 import { AffBanner, AffText, hasAff } from "@/components/AffLink";
+import AreaLocalFacts from "@/components/AreaLocalFacts";
+import facts from "@/data/areaFacts/fuchu.json";
 
 const SITE = "https://kagi-trouble-navi.com";
 const PATH = "/area/fuchu/";
-const UPDATED = "2026年11月4日";
-const UPDATED_ISO = "2026-11-04";
+const UPDATED = "2026年12月28日";
+const UPDATED_ISO = "2026-12-28";
 
 export const metadata: Metadata = {
   title: {
@@ -335,9 +337,10 @@ export default function AreaPageFuchu() {
     { href: "#meikaku", label: "4｜料金を事前に確認したい場合" },
     { href: "#jisha", label: "5｜自社スタッフによる対応を希望する場合" },
     { href: "#fuchu-tips", label: "6｜府中市で鍵業者に依頼する前の確認事項（錠のメーカー名・型番の見つけ方と、写真で伝える手順）" },
-    { href: "#erabikata", label: "7｜鍵業者の選び方" },
-    { href: "#faq", label: "8｜府中市の鍵業者でよくある質問" },
-    { href: "#matome", label: "9｜まとめ" },
+    { href: "#chiiki", label: `7｜${facts.title}` },
+    { href: "#erabikata", label: "8｜鍵業者の選び方" },
+    { href: "#faq", label: "9｜府中市の鍵業者でよくある質問" },
+    { href: "#matome", label: "10｜まとめ" },
   ];
 
   return (
@@ -603,8 +606,12 @@ export default function AreaPageFuchu() {
             賃貸物件にお住まいの場合は、型番を調べる前に管理会社へご連絡ください。<Hl>賃貸の玄関錠は貸主の所有物</Hl>のため、入居者の判断で交換することはできず、費用の負担者も物件ごとに異なります。管理会社に指定業者がおり、そちらに依頼するほうが早く安く済む場合もあります。持ち家の場合は、今回調べた型番と写真を保存しておくことをおすすめします。次に不調が出た場合や、勝手口・物置の錠を揃える場合に、改めて調べる手間を省けます。扉ごとに型番を控えた一覧があると、複数社から見積もりを取るときも同じ条件で比べられます。費用の考え方は<Link href="/chintai-kagi-koukan-hiyou/" className="text-primary underline">賃貸の鍵交換費用</Link>で整理しています。
           </p>
 
-          {/* 7｜選び方 */}
-          <H2 id="erabikata" num="7">府中市の鍵業者の選び方</H2>
+          {/* 7｜地域の公的な事実 */}
+          <H2 id="chiiki" num="7">{facts.title}</H2>
+          <AreaLocalFacts facts={facts} checked="2026年12月28日" />
+
+          {/* 8｜選び方 */}
+          <H2 id="erabikata" num="8">府中市の鍵業者の選び方</H2>
           <p className="leading-loose mb-6">
             鍵業者を選ぶ際は、次の4つの手順で確認することをおすすめします。錠の種類が分かっているかどうかで、見積もりの精度も比較のしやすさも変わります。
           </p>
@@ -621,8 +628,8 @@ export default function AreaPageFuchu() {
             電話で確認する質問（総額・断った場合の費用・運営会社・到着時刻）と、作業前・支払い時の確認事項は、地域を問わない<Link href="/kagiya-erabikata/" className="text-primary underline">鍵屋・鍵業者の選び方チェックリスト</Link>にまとめています（国民生活センターの出張解錠の相談事例にもとづく）。
           </p>
 
-          {/* 8｜FAQ */}
-          <H2 id="faq" num="8">府中市の鍵業者でよくある質問</H2>
+          {/* 9｜FAQ */}
+          <H2 id="faq" num="9">府中市の鍵業者でよくある質問</H2>
           <div className="space-y-4">
             {faqs.map((f) => (
               <div key={f.q} className="rounded-[2px] border border-border">
@@ -646,8 +653,8 @@ export default function AreaPageFuchu() {
             ))}
           </div>
 
-          {/* 9｜まとめ */}
-          <H2 id="matome" num="9">まとめ</H2>
+          {/* 10｜まとめ */}
+          <H2 id="matome" num="10">まとめ</H2>
           <p className="leading-loose mb-4">
             府中市で鍵開け・鍵交換を依頼できる主要4社を、一次確認した料金・受付時間・運営会社の情報で比較しました。到着の早さを重視する場合はカギ110番、深夜・早朝の受付を重視する場合はカギ110番・鍵のレスキュー、料金の明確さを重視する場合は鍵のレスキューというように、目的によって適した業者は異なります。
           </p>
