@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import CityAreaArticle, { Ext, Hl, type CityAgent, type CityFaq } from "@/components/CityAreaArticle";
+import facts from "@/data/areaFacts/kokubunji.json";
 
 const SITE = "https://kagi-trouble-navi.com";
 const PATH = "/area/kokubunji/";
-const UPDATED = "2026年11月23日";
-const UPDATED_ISO = "2026-11-23";
+const UPDATED = "2026年12月29日";
+const UPDATED_ISO = "2026-12-29";
 const CHECKED = "2026年11月23日確認";
 
 const H1 = "【2026年最新】国分寺市の鍵開け・鍵交換業者おすすめ3選｜警視庁の統計で見る国分寺市の空き巣・侵入窃盗の件数も解説する鍵屋比較";
@@ -117,7 +118,7 @@ const faqs: CityFaq[] = [
   },
   {
     q: "国分寺市では空き巣が増えていますか？",
-    a: "警視庁の統計では、国分寺市の空き巣は令和7年に9件で、令和6年の3件から増えました。忍込み（4件）・居空き（3件）を合わせた住宅をねらう手口は16件で、前年の6件から増えています。侵入窃盗の全体は11件から25件です。",
+    a: "警視庁の統計では、国分寺市の空き巣は令和7年に9件で、令和6年の3件から増えました。忍込み（4件）・居空き（3件）を合わせた住宅をねらう手口は16件で、前年の6件から増えています。侵入窃盗の全体は11件から25件です。令和8年は11月までで空き巣が9件、侵入窃盗の全体が32件になりました（2026年12月29日確認）。",
   },
   {
     q: "小平市・国立市と比べるとどうですか？",
@@ -199,6 +200,7 @@ export default function AreaKokubunjiPage() {
           </p>
         </>
       }
+      local={{ facts, checked: "2026年12月29日" }}
       faqs={faqs}
       summary={[
         <>国分寺市への対応を公式に確認できた鍵業者は、カギ110番（鍵開け11,000円〜・国分寺市の一覧に58件を掲載）、鍵の生活救急車（鍵開け8,800円〜・20:00〜7:59は時間外料金8,800円）、鍵のレスキュー（鍵開け6,600円〜＋出張料4,400〜8,800円）の3社でした。</>,

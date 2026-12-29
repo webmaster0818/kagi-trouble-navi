@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import CityAreaArticle, { Ext, Hl, type CityAgent, type CityFaq } from "@/components/CityAreaArticle";
+import facts from "@/data/areaFacts/koganei.json";
 
 const SITE = "https://kagi-trouble-navi.com";
 const PATH = "/area/koganei/";
-const UPDATED = "2026年11月22日";
-const UPDATED_ISO = "2026-11-22";
+const UPDATED = "2026年12月29日";
+const UPDATED_ISO = "2026-12-29";
 const CHECKED = "2026年11月22日確認";
 
 const H1 = "【2026年最新】小金井市の鍵開け・鍵交換業者おすすめ3選｜警視庁の町丁別統計で見る小金井市の侵入窃盗と自転車盗の件数も解説する鍵屋比較";
@@ -117,7 +118,7 @@ const faqs: CityFaq[] = [
   },
   {
     q: "小金井市は空き巣が多い地域ですか？",
-    a: "警視庁の町丁別認知件数では、小金井市の空き巣は令和7年に2件、令和6年に3件でした。侵入窃盗の全体も11件で、隣の武蔵野市（26件）・府中市（32件）より少なくなっています。",
+    a: "警視庁の町丁別認知件数では、小金井市の空き巣は令和7年に2件、令和6年に3件でした。侵入窃盗の全体も11件で、隣の武蔵野市（26件）・府中市（32件）より少なくなっています。令和8年は11月までで空き巣が4件、侵入窃盗の全体が26件に増えました（2026年12月29日確認）。",
   },
   {
     q: "小金井市で多い犯罪は何ですか？",
@@ -199,6 +200,7 @@ export default function AreaKoganeiPage() {
           </p>
         </>
       }
+      local={{ facts, checked: "2026年12月29日" }}
       faqs={faqs}
       summary={[
         <>小金井市への対応を公式に確認できた鍵業者は、カギ110番（鍵開け11,000円〜・小金井市の一覧に62件）、鍵の生活救急車（鍵開け8,800円〜・20:00〜7:59は時間外料金8,800円）、鍵のレスキュー（鍵開け6,600円〜＋出張料4,400〜8,800円）の3社でした。</>,

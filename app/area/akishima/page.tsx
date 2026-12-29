@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import CityAreaArticle, { Ext, Hl, type CityAgent, type CityFaq } from "@/components/CityAreaArticle";
+import facts from "@/data/areaFacts/akishima.json";
 
 const SITE = "https://kagi-trouble-navi.com";
 const PATH = "/area/akishima/";
-const UPDATED = "2026年11月24日";
-const UPDATED_ISO = "2026-11-24";
+const UPDATED = "2026年12月29日";
+const UPDATED_ISO = "2026-12-29";
 const CHECKED = "2026年11月24日確認";
 
 const H1 = "【2026年最新】昭島市の鍵開け・鍵交換業者おすすめ3選｜警視庁の統計で見る昭島市の空き巣・侵入窃盗の増加も解説する鍵屋比較";
@@ -117,7 +118,7 @@ const faqs: CityFaq[] = [
   },
   {
     q: "昭島市では空き巣が増えていますか？",
-    a: "警視庁の統計では、昭島市の空き巣は令和6年の1件から令和7年は14件に増えました。侵入窃盗の全体も7件から29件に増えています。一方で、刑法犯の総数は948件から818件に減っています。",
+    a: "警視庁の統計では、昭島市の空き巣は令和6年の1件から令和7年は14件に増えました。侵入窃盗の全体も7件から29件に増えています。一方で、刑法犯の総数は948件から818件に減っています。令和8年は11月までの空き巣が6件、侵入窃盗の全体が32件です（2026年12月29日確認）。",
   },
   {
     q: "立川市・福生市と比べるとどうですか？",
@@ -200,6 +201,7 @@ export default function AreaAkishimaPage() {
           </p>
         </>
       }
+      local={{ facts, checked: "2026年12月29日" }}
       faqs={faqs}
       summary={[
         <>昭島市への対応を公式に確認できた鍵業者は、カギ110番（鍵開け11,000円〜・昭島市の一覧に52件を掲載）、鍵の生活救急車（鍵開け8,800円〜・20:00〜7:59は時間外料金8,800円）、鍵のレスキュー（鍵開け6,600円〜＋出張料4,400〜8,800円）の3社でした。</>,
