@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import CityAreaArticle, { Ext, Hl, type CityAgent, type CityFaq } from "@/components/CityAreaArticle";
+import facts from "@/data/areaFacts/nagahama.json";
 
 const SITE = "https://kagi-trouble-navi.com";
 const PATH = "/area/nagahama/";
-const UPDATED = "2026年11月25日";
-const UPDATED_ISO = "2026-11-25";
+const UPDATED = "2026年12月29日";
+const UPDATED_ISO = "2026-12-29";
 const CHECKED = "2026年11月25日確認";
 
 const H1 = "【2026年最新】長浜市の鍵開け・鍵交換業者おすすめ2選｜滋賀県の統計で見る長浜市の侵入盗の件数も解説する鍵屋比較";
@@ -178,6 +179,7 @@ export default function AreaNagahamaPage() {
           </p>
         </>
       }
+      local={{ facts, checked: "2026年12月29日" }}
       faqs={faqs}
       summary={[
         <>長浜市への対応を公式に確認できた鍵業者は、カギ110番（鍵開け11,000円〜・長浜市の一覧に19件を掲載）と鍵のレスキュー（鍵開け6,600円〜＋出張料4,400〜8,800円・24時間365日体制）の2社でした。</>,

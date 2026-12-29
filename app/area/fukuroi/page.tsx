@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import CityAreaArticle, { Ext, Hl, type CityAgent, type CityFaq } from "@/components/CityAreaArticle";
+import facts from "@/data/areaFacts/fukuroi.json";
 
 const SITE = "https://kagi-trouble-navi.com";
 const PATH = "/area/fukuroi/";
-const UPDATED = "2026年12月15日";
-const UPDATED_ISO = "2026-12-15";
+const UPDATED = "2026年12月29日";
+const UPDATED_ISO = "2026-12-29";
 const CHECKED = "2026年12月15日確認";
 
 const H1 = "【2026年最新】袋井市の鍵開け・鍵交換業者おすすめ3選｜静岡県警の統計で見る袋井市の空き巣・自動車盗の件数も解説する鍵屋比較";
@@ -200,6 +201,7 @@ export default function AreaFukuroiPage() {
           </p>
         </>
       }
+      local={{ facts, checked: "2026年12月29日" }}
       faqs={faqs}
       summary={[
         <>袋井市への対応を公式に確認できた鍵業者は、カギ110番（鍵開け11,000円〜・袋井市の一覧に19件）、鍵の生活救急車（鍵開け8,800円〜・20:00〜7:59は時間外料金8,800円）、鍵のレスキュー（鍵開け6,600円〜＋出張料4,400〜8,800円）の3社でした。</>,

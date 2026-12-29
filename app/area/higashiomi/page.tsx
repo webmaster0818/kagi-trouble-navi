@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import CityAreaArticle, { Ext, Hl, type CityAgent, type CityFaq } from "@/components/CityAreaArticle";
+import facts from "@/data/areaFacts/higashiomi.json";
 
 const SITE = "https://kagi-trouble-navi.com";
 const PATH = "/area/higashiomi/";
-const UPDATED = "2026年11月24日";
-const UPDATED_ISO = "2026-11-24";
+const UPDATED = "2026年12月29日";
+const UPDATED_ISO = "2026-12-29";
 const CHECKED = "2026年11月24日確認";
 
 const H1 = "【2026年最新】東近江市の鍵開け・鍵交換業者おすすめ2選｜滋賀県の統計で見る東近江市の侵入盗の件数も解説する鍵屋比較";
@@ -175,6 +176,7 @@ export default function AreaHigashiomiPage() {
           </p>
         </>
       }
+      local={{ facts, checked: "2026年12月29日" }}
       faqs={faqs}
       summary={[
         <>東近江市への対応を公式に確認できた鍵業者は、カギ110番（鍵開け11,000円〜・東近江市の一覧に18件を掲載）と鍵のレスキュー（鍵開け6,600円〜＋出張料4,400〜8,800円・24時間365日体制）の2社でした。</>,
