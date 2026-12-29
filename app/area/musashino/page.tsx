@@ -3,11 +3,13 @@ import Link from "next/link";
 import Image from "next/image";
 import type { Metadata } from "next";
 import { AffBanner, AffText, hasAff } from "@/components/AffLink";
+import AreaLocalFacts from "@/components/AreaLocalFacts";
+import facts from "@/data/areaFacts/musashino.json";
 
 const SITE = "https://kagi-trouble-navi.com";
 const PATH = "/area/musashino/";
-const UPDATED = "2026年11月4日";
-const UPDATED_ISO = "2026-11-04";
+const UPDATED = "2026年12月29日";
+const UPDATED_ISO = "2026-12-29";
 
 export const metadata: Metadata = {
   title: {
@@ -335,9 +337,10 @@ export default function AreaPageMusashino() {
     { href: "#meikaku", label: "4｜料金を事前に確認したい場合" },
     { href: "#jisha", label: "5｜自社スタッフによる対応を希望する場合" },
     { href: "#musashino-tips", label: "6｜武蔵野市で鍵業者に依頼する前の確認事項（解錠のみか錠の交換までかの確認と、1回の訪問で完了しない場合の備え）" },
-    { href: "#erabikata", label: "7｜鍵業者の選び方" },
-    { href: "#faq", label: "8｜武蔵野市の鍵業者でよくある質問" },
-    { href: "#matome", label: "9｜まとめ" },
+    { href: "#chiiki", label: `7｜${facts.title}` },
+    { href: "#erabikata", label: "8｜鍵業者の選び方" },
+    { href: "#faq", label: "9｜武蔵野市の鍵業者でよくある質問" },
+    { href: "#matome", label: "10｜まとめ" },
   ];
 
   return (
@@ -602,8 +605,12 @@ export default function AreaPageMusashino() {
           <p className="leading-loose mb-4">
             費用の区分も事前にご確認ください。確認すべき点は、<Hl>解錠と交換で金額が分かれるのか、再訪時に出張料が再度かかるのか</Hl>です。この点が曖昧なままだと、2回目の訪問時に想定より費用が高くなることがあります。今回紹介した4社のうち、カギの救急車は作業前に総額を見積もり承諾のない追加料金は発生しないと公式に明記しており、鍵のレスキューは鍵開け料金と出張料を公式サイトで分けて公開しています。料金の考え方は<Link href="/ryokin/" className="text-primary underline">鍵開け・鍵交換の料金相場</Link>で整理しています。
           </p>
-          {/* 7｜選び方 */}
-          <H2 id="erabikata" num="7">武蔵野市の鍵業者の選び方</H2>
+          {/* 7｜地域の公的な事実 */}
+          <H2 id="chiiki" num="7">{facts.title}</H2>
+          <AreaLocalFacts facts={facts} checked="2026年12月29日" />
+
+          {/* 8｜選び方 */}
+          <H2 id="erabikata" num="8">武蔵野市の鍵業者の選び方</H2>
           <p className="leading-loose mb-6">
             鍵業者を選ぶ際は、次の4つの手順で確認することをおすすめします。まず、解錠のみか交換までかを決めてください。
           </p>
@@ -620,8 +627,8 @@ export default function AreaPageMusashino() {
             電話で確認する質問（総額・断った場合の費用・運営会社・到着時刻）と、作業前・支払い時の確認事項は、地域を問わない<Link href="/kagiya-erabikata/" className="text-primary underline">鍵屋・鍵業者の選び方チェックリスト</Link>にまとめています（国民生活センターの出張解錠の相談事例にもとづく）。
           </p>
 
-          {/* 8｜FAQ */}
-          <H2 id="faq" num="8">武蔵野市の鍵業者でよくある質問</H2>
+          {/* 9｜FAQ */}
+          <H2 id="faq" num="9">武蔵野市の鍵業者でよくある質問</H2>
           <div className="space-y-4">
             {faqs.map((f) => (
               <div key={f.q} className="rounded-[2px] border border-border">
@@ -645,8 +652,8 @@ export default function AreaPageMusashino() {
             ))}
           </div>
 
-          {/* 9｜まとめ */}
-          <H2 id="matome" num="9">まとめ</H2>
+          {/* 10｜まとめ */}
+          <H2 id="matome" num="10">まとめ</H2>
           <p className="leading-loose mb-4">
             本記事では、武蔵野市で鍵開け・鍵交換を依頼できる主要4社を、一次確認した料金・受付時間・運営会社の情報で比較しました。駆けつけの速さを重視する場合はカギ110番、深夜・早朝の受付を重視する場合はカギ110番・鍵のレスキュー、料金の明確さを重視する場合は鍵のレスキューというように、目的によって適した業者は異なります。
           </p>
