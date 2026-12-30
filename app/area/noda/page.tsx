@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import CityAreaArticle, { Ext, Hl, type CityAgent, type CityFaq } from "@/components/CityAreaArticle";
+import facts from "@/data/areaFacts/noda.json";
 
 const SITE = "https://kagi-trouble-navi.com";
 const PATH = "/area/noda/";
-const UPDATED = "2026年11月20日";
-const UPDATED_ISO = "2026-11-20";
+const UPDATED = "2026年12月30日";
+const UPDATED_ISO = "2026-12-30";
 const CHECKED = "2026年11月20日確認";
 
 const H1 = "【2026年最新】野田市の鍵開け・鍵交換業者おすすめ3選｜千葉県警の統計で見る野田市の侵入盗の増減も解説する鍵屋比較";
@@ -149,6 +150,8 @@ export default function AreaNodaPage() {
       description={DESC}
       updated={UPDATED}
       updatedIso={UPDATED_ISO}
+      publishedIso="2026-11-20"
+      agentsChecked="2026年11月20日"
       tags={["野田市", "千葉県", "鍵開け", "鍵交換", "空き巣", "業者比較"]}
       lead={[
         <>野田市で鍵のトラブルが起きたときに頼める業者のうち、公式サイトで野田市（または全国）への対応を確認できたのは、出張型の3社でした。夜間の割増や出張料の扱いは業者ごとに異なるため、急な依頼に備えて比べておくと判断しやすくなります。</>,
@@ -197,6 +200,7 @@ export default function AreaNodaPage() {
           </p>
         </>
       }
+      local={{ facts, checked: "2026年12月30日" }}
       faqs={faqs}
       summary={[
         <>野田市への対応を公式に確認できた鍵業者は、カギ110番（鍵開け11,000円〜・野田市対応の加盟店79件を掲載）、鍵の生活救急車（鍵開け8,800円〜・20:00〜7:59は時間外料金8,800円）、鍵のレスキュー（鍵開け6,600円〜＋出張料4,400〜8,800円）の3社でした。</>,

@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import CityAreaArticle, { Ext, Hl, type CityAgent, type CityFaq } from "@/components/CityAreaArticle";
+import facts from "@/data/areaFacts/narashino.json";
 
 const SITE = "https://kagi-trouble-navi.com";
 const PATH = "/area/narashino/";
-const UPDATED = "2026年11月25日";
-const UPDATED_ISO = "2026-11-25";
+const UPDATED = "2026年12月30日";
+const UPDATED_ISO = "2026-12-30";
 const CHECKED = "2026年11月25日確認";
 
 const H1 = "【2026年最新】習志野市の鍵開け・鍵交換業者おすすめ3選｜千葉県警の統計で見る習志野市の空き巣・侵入盗の件数も解説する鍵屋比較";
@@ -150,6 +151,8 @@ export default function AreaNarashinoPage() {
       description={DESC}
       updated={UPDATED}
       updatedIso={UPDATED_ISO}
+      publishedIso="2026-11-25"
+      agentsChecked="2026年11月25日"
       tags={["習志野市", "千葉県", "鍵開け", "鍵交換", "空き巣", "業者比較"]}
       lead={[
         <>習志野市で家の鍵をなくした、マンションの玄関の鍵を替えたいといったときに、公式サイトで習志野市（または全国）への対応を確認できた鍵業者は3社でした。料金表の最低額と、夜間の時間外料金・出張料を比べています。</>,
@@ -200,6 +203,7 @@ export default function AreaNarashinoPage() {
           </p>
         </>
       }
+      local={{ facts, checked: "2026年12月30日" }}
       faqs={faqs}
       summary={[
         <>習志野市への対応を公式に確認できた鍵業者は、カギ110番（鍵開け11,000円〜・習志野市の一覧に76件を掲載）、鍵の生活救急車（鍵開け8,800円〜・20:00〜7:59は時間外料金8,800円）、鍵のレスキュー（鍵開け6,600円〜＋出張料4,400〜8,800円）の3社でした。</>,

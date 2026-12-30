@@ -2,12 +2,14 @@ import AgentIntro from "@/components/AgentIntro";
 import Link from "next/link";
 import Image from "next/image";
 import type { Metadata } from "next";
+import AreaLocalFacts from "@/components/AreaLocalFacts";
+import facts from "@/data/areaFacts/ichihara.json";
 import { AffBanner, AffText, hasAff } from "@/components/AffLink";
 
 const SITE = "https://kagi-trouble-navi.com";
 const PATH = "/area/ichihara/";
-const UPDATED = "2026年11月4日";
-const UPDATED_ISO = "2026-11-04";
+const UPDATED = "2026年12月30日";
+const UPDATED_ISO = "2026-12-30";
 
 export const metadata: Metadata = {
   title: {
@@ -335,9 +337,10 @@ export default function AreaPageIchihara() {
     { href: "#meikaku", label: "4｜料金を事前に確認したい場合" },
     { href: "#jisha", label: "5｜自社スタッフによる対応を希望する場合" },
     { href: "#ichihara-tips", label: "6｜市原市で鍵業者に依頼する前の確認事項（鍵とスマホを同時になくしたときの連絡手段の作り方）" },
-    { href: "#erabikata", label: "7｜鍵業者の選び方" },
-    { href: "#faq", label: "8｜市原市の鍵業者でよくある質問" },
-    { href: "#matome", label: "9｜まとめ" },
+    { href: "#chiiki", label: `7｜${facts.title}` },
+    { href: "#erabikata", label: "8｜鍵業者の選び方" },
+    { href: "#faq", label: "9｜市原市の鍵業者でよくある質問" },
+    { href: "#matome", label: "10｜まとめ" },
   ];
 
   return (
@@ -603,8 +606,11 @@ export default function AreaPageIchihara() {
             解錠後にも対応すべきことがあります。通信会社への連絡による回線の停止や、端末の位置検索・遠隔ロックの利用はスマホ側の対応ですが、鍵については<Hl>住所が分かるものと一緒に落としたかどうか</Hl>で判断が変わります。免許証や郵便物、定期券のように住所や最寄り駅が分かるものと同じ鞄に入っていた場合は、その鍵で開く錠の交換をご検討ください。交換するかどうかの判断基準は<Link href="/kagi-koukan-timing/" className="text-primary underline">鍵交換のタイミング</Link>、そのあとの合鍵の持ち方は<Link href="/aikagi/" className="text-primary underline">合鍵の作り方と考え方</Link>で整理しています。
           </p>
 
+          <H2 id="chiiki" num="7">{facts.title}</H2>
+          <AreaLocalFacts facts={facts} checked="2026年12月30日" />
+
           {/* 7｜選び方 */}
-          <H2 id="erabikata" num="7">市原市の鍵業者の選び方</H2>
+          <H2 id="erabikata" num="8">市原市の鍵業者の選び方</H2>
           <p className="leading-loose mb-6">
             鍵業者を選ぶ際は、次の4つの手順で確認することをおすすめします。連絡手段が限られている状況では、一度の電話で必要な情報をどれだけやりとりできるかが結果を左右します。
           </p>
@@ -622,7 +628,7 @@ export default function AreaPageIchihara() {
           </p>
 
           {/* 8｜FAQ */}
-          <H2 id="faq" num="8">市原市の鍵業者でよくある質問</H2>
+          <H2 id="faq" num="9">市原市の鍵業者でよくある質問</H2>
           <div className="space-y-4">
             {faqs.map((f) => (
               <div key={f.q} className="rounded-[2px] border border-border">
@@ -647,7 +653,7 @@ export default function AreaPageIchihara() {
           </div>
 
           {/* 9｜まとめ */}
-          <H2 id="matome" num="9">まとめ</H2>
+          <H2 id="matome" num="10">まとめ</H2>
           <p className="leading-loose mb-4">
             市原市で鍵開け・鍵交換を依頼できる主要4社を、一次確認した料金・受付時間・運営会社の情報で比較しました。到着の早さを重視する場合はカギ110番、深夜・早朝の受付にはカギ110番・鍵のレスキュー、料金の明確さを重視する場合は鍵のレスキューというように、目的によって適した業者は異なります。
           </p>

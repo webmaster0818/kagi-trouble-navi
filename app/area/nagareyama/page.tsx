@@ -2,12 +2,14 @@ import AgentIntro from "@/components/AgentIntro";
 import Link from "next/link";
 import Image from "next/image";
 import type { Metadata } from "next";
+import AreaLocalFacts from "@/components/AreaLocalFacts";
+import facts from "@/data/areaFacts/nagareyama.json";
 import { AffBanner, AffText, hasAff } from "@/components/AffLink";
 
 const SITE = "https://kagi-trouble-navi.com";
 const PATH = "/area/nagareyama/";
-const UPDATED = "2026年11月4日";
-const UPDATED_ISO = "2026-11-04";
+const UPDATED = "2026年12月30日";
+const UPDATED_ISO = "2026-12-30";
 
 export const metadata: Metadata = {
   title: {
@@ -335,9 +337,10 @@ export default function AreaPageNagareyama() {
     { href: "#meikaku", label: "4｜料金を事前に確認したい場合" },
     { href: "#jisha", label: "5｜自社スタッフによる対応を希望する場合" },
     { href: "#nagareyama-tips", label: "6｜流山市で鍵業者に依頼する前の確認事項（小さな子どもやペットがいる家で作業を依頼する日の、当日の居場所と段取り）" },
-    { href: "#erabikata", label: "7｜鍵業者の選び方" },
-    { href: "#faq", label: "8｜流山市の鍵業者でよくある質問" },
-    { href: "#matome", label: "9｜まとめ" },
+    { href: "#chiiki", label: `7｜${facts.title}` },
+    { href: "#erabikata", label: "8｜鍵業者の選び方" },
+    { href: "#faq", label: "9｜流山市の鍵業者でよくある質問" },
+    { href: "#matome", label: "10｜まとめ" },
   ];
 
   return (
@@ -603,8 +606,11 @@ export default function AreaPageNagareyama() {
             作業が終わったあとにも、確認すべきことがあります。<Hl>新しい鍵が何本渡されたか、その鍵を子どもの手が届く場所に置いていないか</Hl>です。玄関まわりの棚に置いた鍵は、小さな子どもが持ち出して外でなくすことがあります。ペットが咥えて運んでしまうこともあります。置き場所を1か所に決めて、家族で共有してください。鍵を子どもに持たせる段階になったら、持ち方の工夫も併せて考えることになります。保管の考え方は<Link href="/key-box-kanri/" className="text-primary underline">鍵の保管・キーボックス管理</Link>、後付けの錠を検討する場合は<Link href="/genkan-kagi-atozuke/" className="text-primary underline">玄関の鍵の後付け</Link>を参考にしてください。
           </p>
 
+          <H2 id="chiiki" num="7">{facts.title}</H2>
+          <AreaLocalFacts facts={facts} checked="2026年12月30日" />
+
           {/* 7｜選び方 */}
-          <H2 id="erabikata" num="7">流山市の鍵業者の選び方</H2>
+          <H2 id="erabikata" num="8">流山市の鍵業者の選び方</H2>
           <p className="leading-loose mb-6">
             鍵業者を選ぶ際は、次の4つの手順で確認することをおすすめします。子どもやペットがいる家では、当日の段取りまで含めて比較すると選びやすくなります。
           </p>
@@ -622,7 +628,7 @@ export default function AreaPageNagareyama() {
           </p>
 
           {/* 8｜FAQ */}
-          <H2 id="faq" num="8">流山市の鍵業者でよくある質問</H2>
+          <H2 id="faq" num="9">流山市の鍵業者でよくある質問</H2>
           <div className="space-y-4">
             {faqs.map((f) => (
               <div key={f.q} className="rounded-[2px] border border-border">
@@ -647,7 +653,7 @@ export default function AreaPageNagareyama() {
           </div>
 
           {/* 9｜まとめ */}
-          <H2 id="matome" num="9">まとめ</H2>
+          <H2 id="matome" num="10">まとめ</H2>
           <p className="leading-loose mb-4">
             流山市で鍵開け・鍵交換を依頼できる主要4社を、一次確認した料金・受付時間・運営会社の情報で比較しました。到着の早さを重視する場合はカギ110番、深夜・早朝の受付を重視する場合はカギ110番・鍵のレスキュー、料金の明確さを重視する場合は鍵のレスキューというように、目的によって適した業者は異なります。
           </p>

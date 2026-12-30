@@ -2,12 +2,14 @@ import AgentIntro from "@/components/AgentIntro";
 import Link from "next/link";
 import Image from "next/image";
 import type { Metadata } from "next";
+import AreaLocalFacts from "@/components/AreaLocalFacts";
+import facts from "@/data/areaFacts/ichikawa.json";
 import { AffBanner, AffText, hasAff } from "@/components/AffLink";
 
 const SITE = "https://kagi-trouble-navi.com";
 const PATH = "/area/ichikawa/";
-const UPDATED = "2026年11月4日";
-const UPDATED_ISO = "2026-11-04";
+const UPDATED = "2026年12月30日";
+const UPDATED_ISO = "2026-12-30";
 
 export const metadata: Metadata = {
   title: {
@@ -333,9 +335,10 @@ export default function AreaPageIchikawa() {
     { href: "#meikaku", label: "4｜料金を事前に確認したい場合" },
     { href: "#jisha", label: "5｜自社スタッフによる対応を希望する場合" },
     { href: "#tips", label: "6｜市川市で鍵業者に依頼する前の確認事項（深夜・早朝の「割増料金」と「受付の体制」）" },
-    { href: "#erabikata", label: "7｜鍵業者の選び方" },
-    { href: "#faq", label: "8｜市川市の鍵業者でよくある質問" },
-    { href: "#matome", label: "9｜まとめ" },
+    { href: "#chiiki", label: `7｜${facts.title}` },
+    { href: "#erabikata", label: "8｜鍵業者の選び方" },
+    { href: "#faq", label: "9｜市川市の鍵業者でよくある質問" },
+    { href: "#matome", label: "10｜まとめ" },
   ];
 
   return (
@@ -601,8 +604,11 @@ export default function AreaPageIchikawa() {
             もう一つ検討しておくべきなのが、<Hl>朝まで待つという選択肢</Hl>です。翌朝まで安全に過ごせる場所があり、翌日の予定に支障がなければ、明るくなってから通常の時間帯に複数社を比較して依頼するほうが、割増を避けられる可能性があります。ただし、屋外で長時間待つことは避け、安全を優先してください。なくした鍵から住所にたどり着けるかどうかで、解錠だけで済ませるか交換まで進めるかの判断も変わります。届け出までの流れは<Link href="/kagi-funshitsu/" className="text-primary underline">鍵をなくしたときの対処</Link>、判断材料は<Link href="/kagi-koukan-timing/" className="text-primary underline">鍵交換のタイミング</Link>で確認できます。解錠と交換を同じ夜に決める必要はありません。
           </p>
 
+          <H2 id="chiiki" num="7">{facts.title}</H2>
+          <AreaLocalFacts facts={facts} checked="2026年12月30日" />
+
           {/* 7｜選び方 */}
-          <H2 id="erabikata" num="7">市川市の鍵業者の選び方</H2>
+          <H2 id="erabikata" num="8">市川市の鍵業者の選び方</H2>
           <p className="leading-loose mb-6">
             鍵業者を選ぶ際は、次の4つの手順で確認することをおすすめします。深夜で気持ちが焦っているときほど確認を省きがちですが、確認すべき点は多くありません。
           </p>
@@ -620,7 +626,7 @@ export default function AreaPageIchikawa() {
           </p>
 
           {/* 8｜FAQ */}
-          <H2 id="faq" num="8">市川市の鍵業者でよくある質問</H2>
+          <H2 id="faq" num="9">市川市の鍵業者でよくある質問</H2>
           <div className="space-y-4">
             {faqs.map((f) => (
               <div key={f.q} className="rounded-[2px] border border-border">
@@ -645,7 +651,7 @@ export default function AreaPageIchikawa() {
           </div>
 
           {/* 9｜まとめ */}
-          <H2 id="matome" num="9">まとめ</H2>
+          <H2 id="matome" num="10">まとめ</H2>
           <p className="leading-loose mb-4">
             市川市で鍵開け・鍵交換を依頼できる主要4社を、一次確認した料金・受付時間・運営会社の情報で比較しました。スピードを重視する場合はカギ110番、深夜・早朝の受付を重視する場合はカギ110番・鍵のレスキュー、料金の明確さを重視する場合は鍵のレスキューというように、目的によって向いている業者は変わります。
           </p>

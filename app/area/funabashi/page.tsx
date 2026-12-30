@@ -2,12 +2,14 @@ import AgentIntro from "@/components/AgentIntro";
 import Link from "next/link";
 import Image from "next/image";
 import type { Metadata } from "next";
+import AreaLocalFacts from "@/components/AreaLocalFacts";
+import facts from "@/data/areaFacts/funabashi.json";
 import { AffBanner, AffText, hasAff } from "@/components/AffLink";
 
 const SITE = "https://kagi-trouble-navi.com";
 const PATH = "/area/funabashi/";
-const UPDATED = "2026年11月4日";
-const UPDATED_ISO = "2026-11-04";
+const UPDATED = "2026年12月30日";
+const UPDATED_ISO = "2026-12-30";
 
 export const metadata: Metadata = {
   title: {
@@ -334,9 +336,10 @@ export default function AreaPageFunabashi() {
     { href: "#meikaku", label: "4｜料金を事前に確認したい場合" },
     { href: "#jisha", label: "5｜自社スタッフによる対応を希望する場合" },
     { href: "#tips", label: "6｜船橋市で鍵業者に依頼する前の確認事項（オートロックは「共用部」と「専有部」で扱いが変わる）" },
-    { href: "#erabikata", label: "7｜鍵業者の選び方" },
-    { href: "#faq", label: "8｜船橋市の鍵業者でよくある質問" },
-    { href: "#matome", label: "9｜まとめ" },
+    { href: "#chiiki", label: `7｜${facts.title}` },
+    { href: "#erabikata", label: "8｜鍵業者の選び方" },
+    { href: "#faq", label: "9｜船橋市の鍵業者でよくある質問" },
+    { href: "#matome", label: "10｜まとめ" },
   ];
 
   return (
@@ -602,8 +605,11 @@ export default function AreaPageFunabashi() {
             鍵をなくしたことが原因の締め出しの場合は、解錠のあとに<Hl>交換まで進めるかどうか</Hl>の判断が続きます。目安になるのは、失われた鍵から住所にたどり着けるかどうかです。定期券や社員証、宛名の書かれた書類と同じケースに入れていた場合は、交換を前向きに検討することをおすすめします。賃貸の場合、交換の可否や費用の負担は管理会社・大家との相談事項です。初動は<Link href="/kagi-funshitsu/" className="text-primary underline">鍵をなくしたときの対処</Link>、費用の考え方は<Link href="/chintai-kagi-koukan-hiyou/" className="text-primary underline">賃貸の鍵交換費用</Link>で解説しています。
           </p>
 
+          <H2 id="chiiki" num="7">{facts.title}</H2>
+          <AreaLocalFacts facts={facts} checked="2026年12月30日" />
+
           {/* 7｜選び方 */}
-          <H2 id="erabikata" num="7">船橋市の鍵業者の選び方</H2>
+          <H2 id="erabikata" num="8">船橋市の鍵業者の選び方</H2>
           <p className="leading-loose mb-6">
             鍵業者を選ぶ際は、次の4つの手順で確認することをおすすめします。締め出しで気が急く場面ほど業者の説明のままに進めてしまいがちですが、確認すべき点は多くありません。
           </p>
@@ -621,7 +627,7 @@ export default function AreaPageFunabashi() {
           </p>
 
           {/* 8｜FAQ */}
-          <H2 id="faq" num="8">船橋市の鍵業者でよくある質問</H2>
+          <H2 id="faq" num="9">船橋市の鍵業者でよくある質問</H2>
           <div className="space-y-4">
             {faqs.map((f) => (
               <div key={f.q} className="rounded-[2px] border border-border">
@@ -646,7 +652,7 @@ export default function AreaPageFunabashi() {
           </div>
 
           {/* 9｜まとめ */}
-          <H2 id="matome" num="9">まとめ</H2>
+          <H2 id="matome" num="10">まとめ</H2>
           <p className="leading-loose mb-4">
             船橋市で鍵開け・鍵交換を依頼できる主要4社を、一次確認した料金・受付時間・運営会社の情報で比較しました。駆けつけの速さを重視する場合はカギ110番、深夜・早朝の受付を重視する場合はカギ110番・鍵のレスキュー、料金の明確さを重視する場合は鍵のレスキューというように、目的によって適した業者は異なります。
           </p>

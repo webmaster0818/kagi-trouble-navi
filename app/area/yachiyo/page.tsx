@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import CityAreaArticle, { Ext, Hl, type CityAgent, type CityFaq } from "@/components/CityAreaArticle";
+import facts from "@/data/areaFacts/yachiyo.json";
 
 const SITE = "https://kagi-trouble-navi.com";
 const PATH = "/area/yachiyo/";
-const UPDATED = "2026年11月21日";
-const UPDATED_ISO = "2026-11-21";
+const UPDATED = "2026年12月30日";
+const UPDATED_ISO = "2026-12-30";
 const CHECKED = "2026年11月21日確認";
 
 const H1 = "【2026年最新】八千代市の鍵開け・鍵交換業者おすすめ3選｜千葉県警の統計で見る八千代市の忍込みの増加も解説する鍵屋比較";
@@ -149,6 +150,8 @@ export default function AreaYachiyoPage() {
       description={DESC}
       updated={UPDATED}
       updatedIso={UPDATED_ISO}
+      publishedIso="2026-11-21"
+      agentsChecked="2026年11月21日"
       tags={["八千代市", "千葉県", "鍵開け", "鍵交換", "忍込み", "業者比較"]}
       lead={[
         <>八千代市で鍵のトラブルがあったときに、公式サイトで八千代市（または全国）への出張を確認できた鍵業者は3社でした。深夜・早朝の依頼では時間外料金や出張料で総額が変わるため、事前に比べておくと判断しやすくなります。</>,
@@ -197,6 +200,7 @@ export default function AreaYachiyoPage() {
           </p>
         </>
       }
+      local={{ facts, checked: "2026年12月30日" }}
       faqs={faqs}
       summary={[
         <>八千代市への対応を公式に確認できた鍵業者は、カギ110番（鍵開け11,000円〜・八千代市の一覧に74件）、鍵の生活救急車（鍵開け8,800円〜・20:00〜7:59は時間外料金8,800円）、鍵のレスキュー（鍵開け6,600円〜＋出張料4,400〜8,800円）の3社でした。</>,

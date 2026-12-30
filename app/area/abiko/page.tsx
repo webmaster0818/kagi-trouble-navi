@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import CityAreaArticle, { Ext, Hl, type CityAgent, type CityFaq } from "@/components/CityAreaArticle";
+import facts from "@/data/areaFacts/abiko.json";
 
 const SITE = "https://kagi-trouble-navi.com";
 const PATH = "/area/abiko/";
-const UPDATED = "2026年11月22日";
-const UPDATED_ISO = "2026-11-22";
+const UPDATED = "2026年12月30日";
+const UPDATED_ISO = "2026-12-30";
 const CHECKED = "2026年11月22日確認";
 
 const H1 = "【2026年最新】我孫子市の鍵開け・鍵交換業者おすすめ3選｜千葉県警の統計で見る我孫子市の空き巣・忍込みの件数も解説する鍵屋比較";
@@ -149,6 +150,8 @@ export default function AreaAbikoPage() {
       description={DESC}
       updated={UPDATED}
       updatedIso={UPDATED_ISO}
+      publishedIso="2026-11-22"
+      agentsChecked="2026年11月22日"
       tags={["我孫子市", "千葉県", "鍵開け", "鍵交換", "空き巣", "業者比較"]}
       lead={[
         <>千葉県我孫子市で鍵をなくしたときや、玄関の鍵を交換したいときに、公式サイトで我孫子市（または全国）への出張を確認できた鍵業者は3社でした。最低料金に加えて、夜間の時間外料金や出張料が加わる条件も並べています。</>,
@@ -197,6 +200,7 @@ export default function AreaAbikoPage() {
           </p>
         </>
       }
+      local={{ facts, checked: "2026年12月30日" }}
       faqs={faqs}
       summary={[
         <>我孫子市への対応を公式に確認できた鍵業者は、カギ110番（鍵開け11,000円〜・我孫子市の一覧に69件）、鍵の生活救急車（鍵開け8,800円〜・20:00〜7:59は時間外料金8,800円）、鍵のレスキュー（鍵開け6,600円〜＋出張料4,400〜8,800円）の3社でした。</>,

@@ -2,12 +2,14 @@ import AgentIntro from "@/components/AgentIntro";
 import Link from "next/link";
 import Image from "next/image";
 import type { Metadata } from "next";
+import AreaLocalFacts from "@/components/AreaLocalFacts";
+import facts from "@/data/areaFacts/matsudo.json";
 import { AffBanner, AffText, hasAff } from "@/components/AffLink";
 
 const SITE = "https://kagi-trouble-navi.com";
 const PATH = "/area/matsudo/";
-const UPDATED = "2026年11月4日";
-const UPDATED_ISO = "2026-11-04";
+const UPDATED = "2026年12月30日";
+const UPDATED_ISO = "2026-12-30";
 
 export const metadata: Metadata = {
   title: {
@@ -335,9 +337,10 @@ export default function AreaPageMatsudo() {
     { href: "#meikaku", label: "4｜料金を事前に確認したい場合" },
     { href: "#jisha", label: "5｜自社スタッフによる対応を希望する場合" },
     { href: "#tips", label: "6｜松戸市で鍵業者に依頼する前の確認事項（入居・退去時の鍵交換は契約書の確認から）" },
-    { href: "#erabikata", label: "7｜鍵業者の選び方" },
-    { href: "#faq", label: "8｜松戸市の鍵業者でよくある質問" },
-    { href: "#matome", label: "9｜まとめ" },
+    { href: "#chiiki", label: `7｜${facts.title}` },
+    { href: "#erabikata", label: "8｜鍵業者の選び方" },
+    { href: "#faq", label: "9｜松戸市の鍵業者でよくある質問" },
+    { href: "#matome", label: "10｜まとめ" },
   ];
 
   return (
@@ -603,8 +606,11 @@ export default function AreaPageMatsudo() {
             費用の負担は、<Hl>紛失によるものか、通常の入退去にともなうものか</Hl>で扱いが分かれるのが一般的な考え方です。入居者の紛失が原因の交換は入居者負担となることが多く、金額は錠前の種類によって幅があります。契約書に鍵の紛失時の取り決めが書かれていることもあるため、相談する前にご確認ください。費用の考え方は<Link href="/chintai-kagi-koukan-hiyou/" className="text-primary underline">賃貸の鍵交換費用</Link>、交換すべきタイミングは<Link href="/kagi-koukan-timing/" className="text-primary underline">鍵交換のタイミング</Link>にまとめています。
           </p>
 
+          <H2 id="chiiki" num="7">{facts.title}</H2>
+          <AreaLocalFacts facts={facts} checked="2026年12月30日" />
+
           {/* 7｜選び方 */}
-          <H2 id="erabikata" num="7">松戸市の鍵業者の選び方</H2>
+          <H2 id="erabikata" num="8">松戸市の鍵業者の選び方</H2>
           <p className="leading-loose mb-6">
             鍵業者を選ぶ際は、次の4つの手順で確認することをおすすめします。引っ越しの前後は決めることが多い時期ですが、鍵に関して確認すべき点は多くありません。
           </p>
@@ -622,7 +628,7 @@ export default function AreaPageMatsudo() {
           </p>
 
           {/* 8｜FAQ */}
-          <H2 id="faq" num="8">松戸市の鍵業者でよくある質問</H2>
+          <H2 id="faq" num="9">松戸市の鍵業者でよくある質問</H2>
           <div className="space-y-4">
             {faqs.map((f) => (
               <div key={f.q} className="rounded-[2px] border border-border">
@@ -647,7 +653,7 @@ export default function AreaPageMatsudo() {
           </div>
 
           {/* 9｜まとめ */}
-          <H2 id="matome" num="9">まとめ</H2>
+          <H2 id="matome" num="10">まとめ</H2>
           <p className="leading-loose mb-4">
             本記事では、松戸市で鍵開け・鍵交換を依頼できる主要4社を、一次確認した料金・受付時間・運営会社の情報で比較しました。駆けつけの速さを重視する場合はカギ110番、深夜・早朝の受付を重視する場合はカギ110番・鍵のレスキュー、料金の明確さを重視する場合は鍵のレスキューというように、目的によって適した業者は異なります。
           </p>
