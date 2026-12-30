@@ -3,11 +3,13 @@ import Link from "next/link";
 import Image from "next/image";
 import type { Metadata } from "next";
 import { AffBanner, AffText, hasAff } from "@/components/AffLink";
+import AreaLocalFacts from "@/components/AreaLocalFacts";
+import facts from "@/data/areaFacts/katsushika-ku.json";
 
 const SITE = "https://kagi-trouble-navi.com";
 const PATH = "/area/katsushika-ku/";
-const UPDATED = "2026年11月4日";
-const UPDATED_ISO = "2026-11-04";
+const UPDATED = "2026年12月30日";
+const UPDATED_ISO = "2026-12-30";
 
 export const metadata: Metadata = {
   title: {
@@ -333,9 +335,10 @@ export default function AreaKatsushikaKuPage() {
     { href: "#meikaku", label: "4｜料金を事前に確認したい場合" },
     { href: "#jisha", label: "5｜自社スタッフによる対応を希望する場合" },
     { href: "#tips", label: "6｜葛飾区で鍵業者に依頼する前の確認事項（戸建ての古い鍵・ドアノブ一体型の替えどき）" },
-    { href: "#erabikata", label: "7｜鍵業者の選び方" },
-    { href: "#faq", label: "8｜葛飾区の鍵業者でよくある質問" },
-    { href: "#matome", label: "9｜まとめ" },
+    { href: "#chiiki", label: `7｜${facts.title}` },
+    { href: "#erabikata", label: "8｜鍵業者の選び方" },
+    { href: "#faq", label: "9｜葛飾区の鍵業者でよくある質問" },
+    { href: "#matome", label: "10｜まとめ" },
   ];
 
   return (
@@ -598,8 +601,12 @@ export default function AreaKatsushikaKuPage() {
             連棟・長屋タイプの住まいでは、錠前そのものより扉や枠の建て付けが原因で鍵がかかりにくくなっているケースもあります。この場合は部品交換だけでは解決しないため、現地見積もりで原因の切り分けを依頼してください。引き戸の住まいには引き戸専用の錠があり、開き戸用とは選び方が異なります（<Link href="/hikido-kagi/" className="text-primary underline">引き戸の鍵</Link>）。ご自身で交換する場合は<Link href="/cylinder-koukan-diy/" className="text-primary underline">シリンダー交換DIY</Link>を参考に、型番と採寸の確認を必ず行ってください。
           </p>
 
-          {/* 7｜選び方 */}
-          <H2 id="erabikata" num="7">葛飾区の鍵業者の選び方</H2>
+          {/* 7｜市区の公式情報 */}
+          <H2 id="chiiki" num="7">{facts.title}</H2>
+          <AreaLocalFacts facts={facts} checked="2026年12月30日" />
+
+          {/* 8｜選び方 */}
+          <H2 id="erabikata" num="8">葛飾区の鍵業者の選び方</H2>
           <p className="leading-loose mb-6">
             鍵業者を選ぶ際は、次の4つの手順で確認することをおすすめします。緊急時は即決しがちですが、依頼前に数分の確認を行うことで、多くのトラブルを防ぐことができます。
           </p>
@@ -616,8 +623,8 @@ export default function AreaKatsushikaKuPage() {
             電話で確認する質問（総額・断った場合の費用・運営会社・到着時刻）と、作業前・支払い時の確認事項は、地域を問わない<Link href="/kagiya-erabikata/" className="text-primary underline">鍵屋・鍵業者の選び方チェックリスト</Link>にまとめています（国民生活センターの出張解錠の相談事例にもとづく）。
           </p>
 
-          {/* 8｜FAQ */}
-          <H2 id="faq" num="8">葛飾区の鍵業者でよくある質問</H2>
+          {/* 9｜FAQ */}
+          <H2 id="faq" num="9">葛飾区の鍵業者でよくある質問</H2>
           <div className="space-y-4">
             {faqs.map((f) => (
               <div key={f.q} className="rounded-[2px] border border-border">
@@ -641,8 +648,8 @@ export default function AreaKatsushikaKuPage() {
             ))}
           </div>
 
-          {/* 9｜まとめ */}
-          <H2 id="matome" num="9">まとめ</H2>
+          {/* 10｜まとめ */}
+          <H2 id="matome" num="10">まとめ</H2>
           <p className="leading-loose mb-4">
             葛飾区で鍵開け・鍵交換を依頼できる主要4社を、一次確認した料金・受付時間・運営会社の情報で比較しました。到着の早さを重視する場合はカギ110番、深夜・早朝のトラブルにはカギ110番・鍵のレスキュー、料金の明確さを重視する場合は鍵のレスキューというように、目的によって適した業者は異なります。
           </p>

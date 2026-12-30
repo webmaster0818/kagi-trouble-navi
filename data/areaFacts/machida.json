@@ -1,0 +1,107 @@
+{
+ "slug": "machida",
+ "title": "町田市の出店荒しは11月までで31件、前の年の19件を超えました：22件が原町田です",
+ "blocks": [
+  {
+   "h3": "原町田6丁目が12件、4丁目が9件",
+   "paras": [
+    "町田市の出店荒しは、令和8年の11月までで31件です。原町田は8件から22件に増え、森野1丁目も0件から5件になりました。令和7年に8件あった旭町では、11月まで認知されていません。",
+    "住宅の空き巣は56件から41件に減っています。多いのは本町田、南成瀬、高ヶ坂の3件ずつです。"
+   ],
+   "table": {
+    "head": [
+     "手口",
+     "令和7年（1年間）",
+     "令和8年（1〜11月）"
+    ],
+    "rows": [
+     [
+      "空き巣",
+      "56件",
+      "41件"
+     ],
+     [
+      "出店荒し",
+      "19件",
+      "31件"
+     ],
+     [
+      "事務所荒し",
+      "7件",
+      "7件"
+     ],
+     [
+      "忍込み",
+      "5件",
+      "3件"
+     ],
+     [
+      "居空き",
+      "1件",
+      "3件"
+     ],
+     [
+      "侵入窃盗の合計（表にない手口を含む）",
+      "144件",
+      "149件"
+     ]
+    ]
+   },
+   "sources": [
+    {
+     "label": "警視庁「区市町村の町丁別、罪種別及び手口別認知件数」（2026年12月15日更新）をもとに作成",
+     "url": "https://www.keishicho.metro.tokyo.lg.jp/about_mpd/jokyo_tokei/jokyo/ninchikensu.html"
+    }
+   ]
+  },
+  {
+   "h3": "オートバイ盗の約3割は森野1丁目",
+   "paras": [
+    "オートバイ盗は市全体で122件から107件に減りましたが、森野1丁目は3件から33件に増えました。次に多いのは山崎町の11件です。令和7年に最も多かった木曽東は、14件から5件に下がっています。"
+   ],
+   "sources": [
+    {
+     "label": "警視庁「区市町村の町丁別、罪種別及び手口別認知件数」（2026年12月15日更新）をもとに作成",
+     "url": "https://www.keishicho.metro.tokyo.lg.jp/about_mpd/jokyo_tokei/jokyo/ninchikensu.html"
+    }
+   ]
+  },
+  {
+   "h3": "自転車盗は森野1丁目が54件、鶴間3丁目は14件から18件",
+   "paras": [
+    "自転車盗は531件から429件になりました。森野1丁目は56件から54件とほとんど変わらず、市内で最も多い丁目です。能ヶ谷1丁目は21件から18件、原町田4丁目は7件から12件でした。"
+   ],
+   "sources": [
+    {
+     "label": "警視庁「区市町村の町丁別、罪種別及び手口別認知件数」（2026年12月15日更新）をもとに作成",
+     "url": "https://www.keishicho.metro.tokyo.lg.jp/about_mpd/jokyo_tokei/jokyo/ninchikensu.html"
+    }
+   ]
+  },
+  {
+   "h3": "相原町・小山町・小山ヶ丘は、八王子市にある南大沢署の担当",
+   "paras": [
+    "町田市の大部分は町田警察署（旭町3丁目1番3号、042-722-0110）が受け持ちます。相原町、小山町、小山ヶ丘だけは、南大沢警察署（八王子市南大沢1丁目8番地3、042-653-0110）の管轄です。相原駅前交番、小山駐在所、相原駐在所、大戸駐在所も南大沢署に属します。",
+    "町田署は町田駅から徒歩20分です。バスは神奈川中央交通の「町田郵便局前」が最寄りで、降りてから徒歩1分と案内されています。両署とも、落とし物の取扱いは平日の8時30分から16時30分です。"
+   ],
+   "sources": [
+    {
+     "label": "警視庁「町田市から探す」",
+     "url": "https://www.keishicho.metro.tokyo.lg.jp/about_mpd/shokai/ichiran/kensaku/machida.html"
+    },
+    {
+     "label": "警視庁「町田警察署 警察署の案内」",
+     "url": "https://www.keishicho.metro.tokyo.lg.jp/about_mpd/shokai/ichiran/kankatsu/machida/ps_info.html"
+    },
+    {
+     "label": "警視庁「南大沢警察署 警察署の案内」",
+     "url": "https://www.keishicho.metro.tokyo.lg.jp/about_mpd/shokai/ichiran/kankatsu/minamiosawa/ps_info.html"
+    },
+    {
+     "label": "警視庁「南大沢警察署 交番案内」",
+     "url": "https://www.keishicho.metro.tokyo.lg.jp/about_mpd/shokai/ichiran/kankatsu/minamiosawa/koban/index.html"
+    }
+   ]
+  }
+ ]
+}
