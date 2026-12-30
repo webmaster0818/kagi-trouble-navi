@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import CityAreaArticle, { Ext, Hl, type CityAgent, type CityFaq } from "@/components/CityAreaArticle";
+import facts from "@/data/areaFacts/hamura.json";
 
 const SITE = "https://kagi-trouble-navi.com";
 const PATH = "/area/hamura/";
-const UPDATED = "2026年11月25日";
-const UPDATED_ISO = "2026-11-25";
+const UPDATED = "2026年12月30日";
+const UPDATED_ISO = "2026-12-30";
 const CHECKED = "2026年11月25日確認";
 
 const H1 = "【2026年最新】羽村市の鍵開け・鍵交換業者おすすめ3選｜警視庁の町丁別統計で見る羽村市の侵入窃盗の件数も解説する鍵屋比較";
@@ -117,7 +118,7 @@ const faqs: CityFaq[] = [
   },
   {
     q: "羽村市では侵入窃盗が増えていますか？",
-    a: "警視庁の町丁別認知件数では、羽村市の侵入窃盗は令和6年の3件から令和7年は12件に増えました。空き巣は0件から4件、忍込みは0件から1件、出店荒しは0件から2件です。刑法犯の総数は392件から421件でした。",
+    a: "警視庁の町丁別認知件数では、羽村市の侵入窃盗は令和6年の3件から令和7年は12件に増えました。空き巣は0件から4件、忍込みは0件から1件、出店荒しは0件から2件です。刑法犯の総数は392件から421件でした。令和8年は11月までで侵入窃盗の全体が8件、空き巣が3件です（2026年12月30日確認）。",
   },
   {
     q: "侵入窃盗があったのはどの町丁ですか？",
@@ -156,6 +157,8 @@ export default function AreaHamuraPage() {
       description={DESC}
       updated={UPDATED}
       updatedIso={UPDATED_ISO}
+      publishedIso="2026-11-25"
+      agentsChecked="2026年11月25日"
       tags={["羽村市", "東京都", "鍵開け", "鍵交換", "侵入窃盗", "業者比較"]}
       lead={[
         <>羽村市で鍵をなくして家に入れない、店舗や事務所の鍵を替えたいといったときに、公式サイトで羽村市（または全国）への対応を確認できた鍵業者は3社でした。各社の料金表の最低額と、夜間の時間外料金・出張料をまとめています。</>,
@@ -206,6 +209,7 @@ export default function AreaHamuraPage() {
           </p>
         </>
       }
+      local={{ facts, checked: "2026年12月30日" }}
       faqs={faqs}
       summary={[
         <>羽村市への対応を公式に確認できた鍵業者は、カギ110番（鍵開け11,000円〜・羽村市の一覧に50件を掲載）、鍵の生活救急車（鍵開け8,800円〜・20:00〜7:59は時間外料金8,800円）、鍵のレスキュー（鍵開け6,600円〜＋出張料4,400〜8,800円）の3社でした。</>,

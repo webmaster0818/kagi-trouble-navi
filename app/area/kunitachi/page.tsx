@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import CityAreaArticle, { Ext, Hl, type CityAgent, type CityFaq } from "@/components/CityAreaArticle";
+import facts from "@/data/areaFacts/kunitachi.json";
 
 const SITE = "https://kagi-trouble-navi.com";
 const PATH = "/area/kunitachi/";
-const UPDATED = "2026年11月21日";
-const UPDATED_ISO = "2026-11-21";
+const UPDATED = "2026年12月30日";
+const UPDATED_ISO = "2026-12-30";
 const CHECKED = "2026年11月21日確認";
 
 const H1 = "【2026年最新】国立市の鍵開け・鍵交換業者おすすめ3選｜警視庁の町丁別統計で見る国立市の侵入窃盗の件数も解説する鍵屋比較";
@@ -117,7 +118,7 @@ const faqs: CityFaq[] = [
   },
   {
     q: "国立市では空き巣などの侵入窃盗が増えていますか？",
-    a: "警視庁の区市町村の町丁別認知件数では、国立市の侵入窃盗は令和6年の13件から令和7年は19件に増えました。内訳は空き巣3件（前年2件）、忍込み1件（前年1件）、居空き2件（前年0件）などです。件数は多くないため、1年ごとの増減は大きく出やすい点にご注意ください。",
+    a: "警視庁の区市町村の町丁別認知件数では、国立市の侵入窃盗は令和6年の13件から令和7年は19件に増えました。内訳は空き巣3件（前年2件）、忍込み1件（前年1件）、居空き2件（前年0件）などです。件数は多くないため、1年ごとの増減は大きく出やすい点にご注意ください。令和8年は11月までで侵入窃盗の全体が11件、空き巣が3件です（2026年12月30日確認）。",
   },
   {
     q: "市内で侵入窃盗が多い町丁はありますか？",
@@ -149,6 +150,8 @@ export default function AreaKunitachiPage() {
       description={DESC}
       updated={UPDATED}
       updatedIso={UPDATED_ISO}
+      publishedIso="2026-11-21"
+      agentsChecked="2026年11月21日"
       tags={["国立市", "東京都", "鍵開け", "鍵交換", "侵入窃盗", "業者比較"]}
       lead={[
         <>国立市で鍵をなくしたときや、玄関の鍵が開かなくなったときに、公式サイトで国立市（または全国）への対応を確認できた鍵業者は3社でした。夜間の時間外料金や出張料が別にかかるかどうかで、同じ作業でも総額が変わります。</>,
@@ -199,6 +202,7 @@ export default function AreaKunitachiPage() {
           </p>
         </>
       }
+      local={{ facts, checked: "2026年12月30日" }}
       faqs={faqs}
       summary={[
         <>国立市への対応を公式に確認できた鍵業者は、カギ110番（鍵開け11,000円〜・国立市の一覧に58件）、鍵の生活救急車（鍵開け8,800円〜・20:00〜7:59は時間外料金8,800円）、鍵のレスキュー（鍵開け6,600円〜＋出張料4,400〜8,800円）の3社でした。</>,
