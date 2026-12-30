@@ -5,8 +5,8 @@ import facts from "@/data/areaFacts/fukuroi.json";
 
 const SITE = "https://kagi-trouble-navi.com";
 const PATH = "/area/fukuroi/";
-const UPDATED = "2026年12月29日";
-const UPDATED_ISO = "2026-12-29";
+const UPDATED = "2026年12月30日";
+const UPDATED_ISO = "2026-12-30";
 const CHECKED = "2026年12月15日確認";
 
 const H1 = "【2026年最新】袋井市の鍵開け・鍵交換業者おすすめ3選｜静岡県警の統計で見る袋井市の空き巣・自動車盗の件数も解説する鍵屋比較";
@@ -151,6 +151,8 @@ export default function AreaFukuroiPage() {
       description={DESC}
       updated={UPDATED}
       updatedIso={UPDATED_ISO}
+      publishedIso="2026-12-15"
+      agentsChecked="2026年12月15日"
       tags={["袋井市", "静岡県", "鍵開け", "鍵交換", "空き巣", "業者比較"]}
       lead={[
         <>袋井市で家の鍵をなくした、玄関の鍵が回らなくなったといったときに、公式サイトで袋井市（または全国）への対応を確認できた鍵業者は3社でした。料金表の最低額と、受付時間・出張料・夜間の扱いを比べています。</>,

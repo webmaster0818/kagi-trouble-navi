@@ -5,8 +5,8 @@ import facts from "@/data/areaFacts/nagahama.json";
 
 const SITE = "https://kagi-trouble-navi.com";
 const PATH = "/area/nagahama/";
-const UPDATED = "2026年12月29日";
-const UPDATED_ISO = "2026-12-29";
+const UPDATED = "2026年12月30日";
+const UPDATED_ISO = "2026-12-30";
 const CHECKED = "2026年11月25日確認";
 
 const H1 = "【2026年最新】長浜市の鍵開け・鍵交換業者おすすめ2選｜滋賀県の統計で見る長浜市の侵入盗の件数も解説する鍵屋比較";
@@ -126,6 +126,8 @@ export default function AreaNagahamaPage() {
       description={DESC}
       updated={UPDATED}
       updatedIso={UPDATED_ISO}
+      publishedIso="2026-11-25"
+      agentsChecked="2026年11月25日"
       tags={["長浜市", "滋賀県", "鍵開け", "鍵交換", "侵入盗", "業者比較"]}
       lead={[
         <>長浜市で家の鍵をなくした、玄関や勝手口の鍵を替えたいといったときに、公式サイトで長浜市（または全国）への対応を確認できた鍵業者は2社でした。滋賀県の南部の市だけを対応エリアに挙げる業者もあるため、県北部の長浜市では依頼の前に対応できるかを確かめておくと安心です。</>,

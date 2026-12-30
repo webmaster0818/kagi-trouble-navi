@@ -5,8 +5,8 @@ import facts from "@/data/areaFacts/kokubunji.json";
 
 const SITE = "https://kagi-trouble-navi.com";
 const PATH = "/area/kokubunji/";
-const UPDATED = "2026年12月29日";
-const UPDATED_ISO = "2026-12-29";
+const UPDATED = "2026年12月30日";
+const UPDATED_ISO = "2026-12-30";
 const CHECKED = "2026年11月23日確認";
 
 const H1 = "【2026年最新】国分寺市の鍵開け・鍵交換業者おすすめ3選｜警視庁の統計で見る国分寺市の空き巣・侵入窃盗の件数も解説する鍵屋比較";
@@ -150,6 +150,8 @@ export default function AreaKokubunjiPage() {
       description={DESC}
       updated={UPDATED}
       updatedIso={UPDATED_ISO}
+      publishedIso="2026-11-23"
+      agentsChecked="2026年11月23日"
       tags={["国分寺市", "東京都", "鍵開け", "鍵交換", "空き巣", "業者比較"]}
       lead={[
         <>東京都国分寺市で鍵を紛失した、玄関の鍵が回らないといったときに、公式サイトで国分寺市（または全国）への対応を確認できた出張型の鍵業者は3社でした。最低料金の差に加え、夜間の時間外料金や出張料が別にかかるかどうかも比べています。</>,

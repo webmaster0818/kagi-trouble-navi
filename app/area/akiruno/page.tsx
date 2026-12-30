@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import CityAreaArticle, { Ext, Hl, type CityAgent, type CityFaq } from "@/components/CityAreaArticle";
+import facts from "@/data/areaFacts/akiruno.json";
 
 const SITE = "https://kagi-trouble-navi.com";
 const PATH = "/area/akiruno/";
-const UPDATED = "2026年11月22日";
-const UPDATED_ISO = "2026-11-22";
+const UPDATED = "2026年12月30日";
+const UPDATED_ISO = "2026-12-30";
 const CHECKED = "2026年11月22日確認";
 
 const H1 = "【2026年最新】あきる野市の鍵開け・鍵交換業者おすすめ3選｜警視庁の統計で見るあきる野市の忍込みの件数も解説する鍵屋比較";
@@ -117,7 +118,7 @@ const faqs: CityFaq[] = [
   },
   {
     q: "あきる野市の忍込みは増えていますか？",
-    a: "警視庁の町丁別認知件数では、あきる野市の忍込みは令和6年の18件から令和7年は1件に減りました。空き巣は1件から0件、居空きは2年とも1件です。",
+    a: "警視庁の町丁別認知件数では、あきる野市の忍込みは令和6年の18件から令和7年は1件に減りました。空き巣は1件から0件、居空きは2年とも1件です。令和8年は11月までで空き巣が2件、忍込みと居空きが1件ずつです（2026年12月30日確認）。",
   },
   {
     q: "青梅市・八王子市と比べるとどうですか？",
@@ -149,6 +150,8 @@ export default function AreaAkirunoPage() {
       description={DESC}
       updated={UPDATED}
       updatedIso={UPDATED_ISO}
+      publishedIso="2026-11-22"
+      agentsChecked="2026年11月22日"
       tags={["あきる野市", "東京都", "鍵開け", "鍵交換", "忍込み", "業者比較"]}
       lead={[
         <>東京都あきる野市で、公式サイトからあきる野市（または全国）への対応を確認できた出張型の鍵業者は3社でした。夜に鍵をなくした場合は時間外料金が加わる業者もあるため、最低額とあわせて受付時間・追加料金の条件を並べています。</>,
@@ -199,6 +202,7 @@ export default function AreaAkirunoPage() {
           </p>
         </>
       }
+      local={{ facts, checked: "2026年12月30日" }}
       faqs={faqs}
       summary={[
         <>あきる野市への対応を公式に確認できた鍵業者は、カギ110番（鍵開け11,000円〜・あきる野市の一覧に49件を掲載）、鍵の生活救急車（鍵開け8,800円〜・20:00〜7:59は時間外料金8,800円）、鍵のレスキュー（鍵開け6,600円〜＋出張料4,400〜8,800円）の3社でした。</>,

@@ -5,8 +5,8 @@ import facts from "@/data/areaFacts/kodaira.json";
 
 const SITE = "https://kagi-trouble-navi.com";
 const PATH = "/area/kodaira/";
-const UPDATED = "2026年12月29日";
-const UPDATED_ISO = "2026-12-29";
+const UPDATED = "2026年12月30日";
+const UPDATED_ISO = "2026-12-30";
 const CHECKED = "2026年11月22日確認";
 
 const H1 = "【2026年最新】小平市の鍵開け・鍵交換業者おすすめ3選｜警視庁の町丁別統計で見る小平市の侵入窃盗の件数も解説する鍵屋比較";
@@ -150,6 +150,8 @@ export default function AreaKodairaPage() {
       description={DESC}
       updated={UPDATED}
       updatedIso={UPDATED_ISO}
+      publishedIso="2026-11-22"
+      agentsChecked="2026年11月22日"
       tags={["小平市", "東京都", "鍵開け", "鍵交換", "侵入窃盗", "業者比較"]}
       lead={[
         <>小平市で鍵のトラブルが起きたときに、公式サイトで小平市（または全国）への対応を確認できた鍵業者は3社です。料金の表示は、出張料を含むかどうかや、夜間の時間外料金の扱いが業者ごとに異なります。</>,

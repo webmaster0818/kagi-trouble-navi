@@ -5,8 +5,8 @@ import facts from "@/data/areaFacts/higashiomi.json";
 
 const SITE = "https://kagi-trouble-navi.com";
 const PATH = "/area/higashiomi/";
-const UPDATED = "2026年12月29日";
-const UPDATED_ISO = "2026-12-29";
+const UPDATED = "2026年12月30日";
+const UPDATED_ISO = "2026-12-30";
 const CHECKED = "2026年11月24日確認";
 
 const H1 = "【2026年最新】東近江市の鍵開け・鍵交換業者おすすめ2選｜滋賀県の統計で見る東近江市の侵入盗の件数も解説する鍵屋比較";
@@ -123,6 +123,8 @@ export default function AreaHigashiomiPage() {
       description={DESC}
       updated={UPDATED}
       updatedIso={UPDATED_ISO}
+      publishedIso="2026-11-24"
+      agentsChecked="2026年11月24日"
       tags={["東近江市", "滋賀県", "鍵開け", "鍵交換", "侵入盗", "業者比較"]}
       lead={[
         <>東近江市で鍵をなくした、玄関の鍵を交換したいといったときに、公式サイトで東近江市（または全国）への対応を確認できた鍵業者は2社でした。出張料は出張先の地域により異なるため、依頼の前に総額と対応の可否を確かめてください。</>,

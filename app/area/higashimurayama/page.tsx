@@ -5,8 +5,8 @@ import facts from "@/data/areaFacts/higashimurayama.json";
 
 const SITE = "https://kagi-trouble-navi.com";
 const PATH = "/area/higashimurayama/";
-const UPDATED = "2026年12月29日";
-const UPDATED_ISO = "2026-12-29";
+const UPDATED = "2026年12月30日";
+const UPDATED_ISO = "2026-12-30";
 const CHECKED = "2026年11月24日確認";
 
 const H1 = "【2026年最新】東村山市の鍵開け・鍵交換業者おすすめ3選｜警視庁の統計で見る東村山市の空き巣の件数も解説する鍵屋比較";
@@ -151,6 +151,8 @@ export default function AreaHigashimurayamaPage() {
       description={DESC}
       updated={UPDATED}
       updatedIso={UPDATED_ISO}
+      publishedIso="2026-11-24"
+      agentsChecked="2026年11月24日"
       tags={["東村山市", "東京都", "鍵開け", "鍵交換", "空き巣", "業者比較"]}
       lead={[
         <>東村山市で鍵をなくして家に入れない、鍵穴の調子が悪いといったときに、公式サイトで東村山市（または全国）への対応を確認できた鍵業者は3社でした。料金表の最低額と、夜間・出張にかかる費用をまとめています。</>,

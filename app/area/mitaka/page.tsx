@@ -5,8 +5,8 @@ import facts from "@/data/areaFacts/mitaka.json";
 
 const SITE = "https://kagi-trouble-navi.com";
 const PATH = "/area/mitaka/";
-const UPDATED = "2026年12月29日";
-const UPDATED_ISO = "2026-12-29";
+const UPDATED = "2026年12月30日";
+const UPDATED_ISO = "2026-12-30";
 const CHECKED = "2026年11月20日確認";
 
 const H1 = "【2026年最新】三鷹市の鍵開け・鍵交換業者おすすめ4選｜警視庁の町丁別統計で見る三鷹市の空き巣の件数も解説する鍵屋比較";
@@ -169,6 +169,8 @@ export default function AreaMitakaPage() {
       description={DESC}
       updated={UPDATED}
       updatedIso={UPDATED_ISO}
+      publishedIso="2026-11-20"
+      agentsChecked="2026年11月20日"
       tags={["三鷹市", "東京都", "鍵開け", "鍵交換", "空き巣", "業者比較"]}
       lead={[
         <>三鷹市には、カギの救急車の「武蔵野店」が上連雀に店舗を構えています。店名に「武蔵野」と付いていますが、公式の店舗案内での所在地は三鷹市です。ほかに、出張型の受付サービス3社が三鷹市（または全国）への対応を公式に掲載しています。</>,

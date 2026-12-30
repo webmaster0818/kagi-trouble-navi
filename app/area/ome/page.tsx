@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import CityAreaArticle, { Ext, Hl, type CityAgent, type CityFaq } from "@/components/CityAreaArticle";
+import facts from "@/data/areaFacts/ome.json";
 
 const SITE = "https://kagi-trouble-navi.com";
 const PATH = "/area/ome/";
-const UPDATED = "2026年11月22日";
-const UPDATED_ISO = "2026-11-22";
+const UPDATED = "2026年12月30日";
+const UPDATED_ISO = "2026-12-30";
 const CHECKED = "2026年11月22日確認";
 
 const H1 = "【2026年最新】青梅市の鍵開け・鍵交換業者おすすめ3選｜警視庁の統計で見る青梅市の侵入窃盗の件数も解説する鍵屋比較";
@@ -117,7 +118,7 @@ const faqs: CityFaq[] = [
   },
   {
     q: "青梅市の空き巣は増えていますか？",
-    a: "警視庁の町丁別認知件数では、青梅市の空き巣は令和6年の9件から令和7年は7件に減りました。忍込みは0件から2件に増え、居空きは2年とも0件です。侵入窃盗の全体は68件から29件に減っています。",
+    a: "警視庁の町丁別認知件数では、青梅市の空き巣は令和6年の9件から令和7年は7件に減りました。忍込みは0件から2件に増え、居空きは2年とも0件です。侵入窃盗の全体は68件から29件に減っています。令和8年は11月までで空き巣が4件、忍込みが4件、侵入窃盗の全体が22件です（2026年12月30日確認）。",
   },
   {
     q: "青梅市で侵入窃盗が多い地区はありますか？",
@@ -148,6 +149,8 @@ export default function AreaOmePage() {
       description={DESC}
       updated={UPDATED}
       updatedIso={UPDATED_ISO}
+      publishedIso="2026-11-22"
+      agentsChecked="2026年11月22日"
       tags={["青梅市", "東京都", "鍵開け", "鍵交換", "侵入窃盗", "業者比較"]}
       lead={[
         <>東京都青梅市は市域が広く、山あいの地区もあります。鍵のトラブルで出張を頼む前に、公式サイトで青梅市（または全国）への対応を確認できた鍵業者3社の料金と受付時間を比べておくと、夜間や休日でも判断しやすくなります。</>,
@@ -198,6 +201,7 @@ export default function AreaOmePage() {
           </p>
         </>
       }
+      local={{ facts, checked: "2026年12月30日" }}
       faqs={faqs}
       summary={[
         <>青梅市への対応を公式に確認できた鍵業者は、カギ110番（鍵開け11,000円〜・青梅市の一覧に53件を掲載）、鍵の生活救急車（鍵開け8,800円〜・20:00〜7:59は時間外料金8,800円）、鍵のレスキュー（鍵開け6,600円〜＋出張料4,400〜8,800円）の3社でした。</>,

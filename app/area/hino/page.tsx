@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import CityAreaArticle, { Ext, Hl, type CityAgent, type CityFaq } from "@/components/CityAreaArticle";
+import facts from "@/data/areaFacts/hino.json";
 
 const SITE = "https://kagi-trouble-navi.com";
 const PATH = "/area/hino/";
-const UPDATED = "2026年11月19日";
-const UPDATED_ISO = "2026-11-19";
+const UPDATED = "2026年12月30日";
+const UPDATED_ISO = "2026-12-30";
 const CHECKED = "2026年11月19日確認";
 
 const H1 = "【2026年最新】日野市の鍵開け・鍵交換業者おすすめ5選｜警視庁の町丁別統計で見る日野市の空き巣・忍込みの件数も解説する鍵屋比較";
@@ -164,7 +165,7 @@ const faqs: CityFaq[] = [
   },
   {
     q: "日野市では空き巣の被害は増えていますか？",
-    a: "警視庁の「区市町村の町丁別、罪種別及び手口別認知件数」によると、日野市の空き巣は令和7年8件（令和6年13件）、忍込みは6件（同1件）、居空きは1件（同1件）でした。3つの合計は両年とも15件ですが、事務所荒しなども含む侵入窃盗全体では令和7年44件（令和6年24件）に増えています。",
+    a: "警視庁の「区市町村の町丁別、罪種別及び手口別認知件数」によると、日野市の空き巣は令和7年8件（令和6年13件）、忍込みは6件（同1件）、居空きは1件（同1件）でした。3つの合計は両年とも15件ですが、事務所荒しなども含む侵入窃盗全体では令和7年44件（令和6年24件）に増えています。令和8年は11月までで空き巣が12件、忍込みが0件、侵入窃盗全体が26件です（2026年12月30日確認）。",
   },
   {
     q: "賃貸住宅で鍵をなくした場合は、すぐに業者を呼んでよいですか？",
@@ -191,6 +192,8 @@ export default function AreaHinoPage() {
       description={DESC}
       updated={UPDATED}
       updatedIso={UPDATED_ISO}
+      publishedIso="2026-11-19"
+      agentsChecked="2026年11月19日"
       tags={["日野市", "東京都", "鍵開け", "鍵交換", "空き巣", "業者比較"]}
       lead={[
         <>日野市には、カギの救急車の受付センターが市名を冠して2か所あります。ただし対象地域（市全域か豊田エリアか）と電話の受付時間（24時間か8:00〜22:00か）が異なり、料金の掲載の有無も分かれています。</>,
@@ -235,10 +238,11 @@ export default function AreaHinoPage() {
             日野市の空き巣・忍込み・居空きの合計は<Hl>令和6年・令和7年とも15件</Hl>でしたが、内訳は変わり、空き巣が13件から8件へ減る一方、忍込み（夜間、住人が寝ている間の侵入）が1件から6件へ増えました。当サイトが同じCSVの町丁別の行を数えたところ、令和7年の15件は11の町丁にまたがり、最も多い町丁でも2件（栄町2丁目・日野本町5丁目・平山2丁目・大字新井）でした。なお、日野市の刑法犯の総数は令和7年942件（令和6年816件）でした。
           </p>
           <p className="leading-loose mb-4">
-            忍込みが増えているため、外出時だけでなく就寝前にも玄関と窓の施錠を確かめることが大切です。玄関に補助錠を加える方法は<Link href="/hojo-jou/" className="text-primary underline">補助錠の選び方</Link>に、侵入の手口と対策は<Link href="/akisu-shinnyu-teguchi/" className="text-primary underline">空き巣の侵入手口</Link>にまとめています。
+            令和7年は忍込みが増えました。外出時だけでなく、就寝前にも玄関と窓の施錠を確かめることが大切です。玄関に補助錠を加える方法は<Link href="/hojo-jou/" className="text-primary underline">補助錠の選び方</Link>に、侵入の手口と対策は<Link href="/akisu-shinnyu-teguchi/" className="text-primary underline">空き巣の侵入手口</Link>にまとめています。
           </p>
         </>
       }
+      local={{ facts, checked: "2026年12月30日" }}
       faqs={faqs}
       summary={[
         <>日野市への対応を公式に確認できた鍵業者は、カギ110番（鍵開け11,000円〜）、鍵の生活救急車（鍵開け8,800円〜・20:00〜7:59は時間外料金8,800円）、鍵のレスキュー（鍵開け6,600円〜＋出張料4,400〜8,800円）、カギの救急車 日野市多摩平受付センター（鍵交換17,600円〜・税と出張費込み・24時間受付）、同 日野市豊田受付センター（8:00〜22:00受付・金額は電話で案内）の5社でした。</>,

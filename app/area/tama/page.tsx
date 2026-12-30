@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import CityAreaArticle, { Ext, Hl, type CityAgent, type CityFaq } from "@/components/CityAreaArticle";
+import facts from "@/data/areaFacts/tama.json";
 
 const SITE = "https://kagi-trouble-navi.com";
 const PATH = "/area/tama/";
-const UPDATED = "2026年11月22日";
-const UPDATED_ISO = "2026-11-22";
+const UPDATED = "2026年12月30日";
+const UPDATED_ISO = "2026-12-30";
 const CHECKED = "2026年11月22日確認";
 
 const H1 = "【2026年最新】多摩市の鍵開け・鍵交換業者おすすめ3選｜警視庁の町丁別統計で見る多摩市の空き巣・侵入窃盗の件数も解説する鍵屋比較";
@@ -117,7 +118,7 @@ const faqs: CityFaq[] = [
   },
   {
     q: "多摩市で空き巣は増えていますか？",
-    a: "警視庁の町丁別認知件数では、多摩市の空き巣は令和6年が11件、令和7年が12件でほぼ同じ水準でした。侵入窃盗の全体は39件から35件に減っています。件数が少ないため、1年ごとの増減は大きく出やすい点にご注意ください。",
+    a: "警視庁の町丁別認知件数では、多摩市の空き巣は令和6年が11件、令和7年が12件でほぼ同じ水準でした。侵入窃盗の全体は39件から35件に減っています。件数が少ないため、1年ごとの増減は大きく出やすい点にご注意ください。令和8年は11月までで空き巣が5件、侵入窃盗の全体が11件です（2026年12月30日確認）。",
   },
   {
     q: "侵入窃盗が多かった町丁はどこですか？",
@@ -150,6 +151,8 @@ export default function AreaTamaPage() {
       description={DESC}
       updated={UPDATED}
       updatedIso={UPDATED_ISO}
+      publishedIso="2026-11-22"
+      agentsChecked="2026年11月22日"
       tags={["多摩市", "東京都", "鍵開け", "鍵交換", "空き巣", "業者比較"]}
       lead={[
         <>多摩市で鍵を落とした、玄関の鍵が開かないといったときに、公式サイトで多摩市（または全国）への対応を確かめられた鍵業者は3社でした。料金表の最低額が低くても、出張料や夜間の割増を足すと順番が入れ替わることがあります。</>,
@@ -200,6 +203,7 @@ export default function AreaTamaPage() {
           </p>
         </>
       }
+      local={{ facts, checked: "2026年12月30日" }}
       faqs={faqs}
       summary={[
         <>多摩市への対応を公式に確認できた鍵業者は、カギ110番（鍵開け11,000円〜・多摩市の一覧に61件）、鍵の生活救急車（鍵開け8,800円〜・20:00〜7:59は時間外料金8,800円）、鍵のレスキュー（鍵開け6,600円〜＋出張料4,400〜8,800円）の3社でした。</>,

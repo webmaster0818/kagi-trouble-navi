@@ -5,8 +5,8 @@ import facts from "@/data/areaFacts/koganei.json";
 
 const SITE = "https://kagi-trouble-navi.com";
 const PATH = "/area/koganei/";
-const UPDATED = "2026年12月29日";
-const UPDATED_ISO = "2026-12-29";
+const UPDATED = "2026年12月30日";
+const UPDATED_ISO = "2026-12-30";
 const CHECKED = "2026年11月22日確認";
 
 const H1 = "【2026年最新】小金井市の鍵開け・鍵交換業者おすすめ3選｜警視庁の町丁別統計で見る小金井市の侵入窃盗と自転車盗の件数も解説する鍵屋比較";
@@ -150,6 +150,8 @@ export default function AreaKoganeiPage() {
       description={DESC}
       updated={UPDATED}
       updatedIso={UPDATED_ISO}
+      publishedIso="2026-11-22"
+      agentsChecked="2026年11月22日"
       tags={["小金井市", "東京都", "鍵開け", "鍵交換", "自転車盗", "業者比較"]}
       lead={[
         <>小金井市で玄関の鍵や自転車の鍵をなくしたときに、公式サイトで小金井市（または全国）への対応を確かめられた鍵業者は3社でした。どの業者も料金は「〜円から」の表示のため、出張料や時間外料金を含めた総額で比べる必要があります。</>,

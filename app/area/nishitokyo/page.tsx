@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import CityAreaArticle, { Ext, Hl, type CityAgent, type CityFaq } from "@/components/CityAreaArticle";
+import facts from "@/data/areaFacts/nishitokyo.json";
 
 const SITE = "https://kagi-trouble-navi.com";
 const PATH = "/area/nishitokyo/";
-const UPDATED = "2026年11月19日";
-const UPDATED_ISO = "2026-11-19";
+const UPDATED = "2026年12月30日";
+const UPDATED_ISO = "2026-12-30";
 const CHECKED = "2026年11月19日確認";
 
 const H1 = "【2026年最新】西東京市の鍵開け・鍵交換業者おすすめ5選｜警視庁の町丁別統計で見る西東京市の空き巣・忍込みの件数も解説する鍵屋比較";
@@ -163,7 +164,7 @@ const faqs: CityFaq[] = [
   },
   {
     q: "西東京市では空き巣の被害は増えていますか？",
-    a: "警視庁の「区市町村の町丁別、罪種別及び手口別認知件数」によると、西東京市の空き巣は令和7年10件（令和6年7件）、忍込みは1件（同1件）、居空きは1件（同0件）でした。事務所荒しなども含む侵入窃盗全体では、令和7年41件（令和6年13件）です。",
+    a: "警視庁の「区市町村の町丁別、罪種別及び手口別認知件数」によると、西東京市の空き巣は令和7年10件（令和6年7件）、忍込みは1件（同1件）、居空きは1件（同0件）でした。事務所荒しなども含む侵入窃盗全体では、令和7年41件（令和6年13件）です。令和8年は11月までで空き巣が17件、侵入窃盗全体が35件です（2026年12月30日確認）。",
   },
   {
     q: "賃貸住宅で鍵をなくした場合は、すぐに業者を呼んでよいですか？",
@@ -190,6 +191,8 @@ export default function AreaNishitokyoPage() {
       description={DESC}
       updated={UPDATED}
       updatedIso={UPDATED_ISO}
+      publishedIso="2026-11-19"
+      agentsChecked="2026年11月19日"
       tags={["西東京市", "東京都", "鍵開け", "鍵交換", "空き巣", "業者比較"]}
       lead={[
         <>西東京市には、カギの救急車の受付センターが市名を冠して2か所あり、どちらも電話受付を24時間としています。一方で、料金を「税・出張費込み」で掲載する業者、出張料を別に示す業者、金額を電話で案内する業者があり、表示の基準はそろっていません。</>,
@@ -238,6 +241,7 @@ export default function AreaNishitokyoPage() {
           </p>
         </>
       }
+      local={{ facts, checked: "2026年12月30日" }}
       faqs={faqs}
       summary={[
         <>西東京市への対応を公式に確認できた鍵業者は、カギ110番（鍵開け11,000円〜）、鍵の生活救急車（鍵開け8,800円〜・20:00〜7:59は時間外料金8,800円）、鍵のレスキュー（鍵開け6,600円〜＋出張料4,400〜8,800円）、カギの救急車 西東京市田無駅前受付センター（鍵交換16,500円〜・税と出張費込み）、同 西東京市ひばりが丘受付センター（金額は電話で案内）の5社でした。</>,

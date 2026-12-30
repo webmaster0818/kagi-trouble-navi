@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import CityAreaArticle, { Ext, Hl, type CityAgent, type CityFaq } from "@/components/CityAreaArticle";
+import facts from "@/data/areaFacts/higashiyamato.json";
 
 const SITE = "https://kagi-trouble-navi.com";
 const PATH = "/area/higashiyamato/";
-const UPDATED = "2026年11月24日";
-const UPDATED_ISO = "2026-11-24";
+const UPDATED = "2026年12月30日";
+const UPDATED_ISO = "2026-12-30";
 const CHECKED = "2026年11月24日確認";
 
 const H1 = "【2026年最新】東大和市の鍵開け・鍵交換業者おすすめ3選｜警視庁の統計で見る東大和市の侵入窃盗と自転車盗の件数も解説する鍵屋比較";
@@ -117,7 +118,7 @@ const faqs: CityFaq[] = [
   },
   {
     q: "東大和市の侵入窃盗はどのくらい起きていますか？",
-    a: "警視庁の統計では、東大和市の侵入窃盗は令和7年に18件（令和6年は14件）でした。内訳は空き巣6件、忍込み1件、事務所荒し1件、出店荒し2件などです。刑法犯の総数は560件で、前年の559件とほぼ同じでした。",
+    a: "警視庁の統計では、東大和市の侵入窃盗は令和7年に18件（令和6年は14件）でした。内訳は空き巣6件、忍込み1件、事務所荒し1件、出店荒し2件などです。刑法犯の総数は560件で、前年の559件とほぼ同じでした。令和8年は11月までの侵入窃盗が15件で、うち空き巣は3件、忍込みは2件です（2026年12月30日確認）。",
   },
   {
     q: "東村山市・武蔵村山市と比べるとどうですか？",
@@ -150,6 +151,8 @@ export default function AreaHigashiyamatoPage() {
       description={DESC}
       updated={UPDATED}
       updatedIso={UPDATED_ISO}
+      publishedIso="2026-11-24"
+      agentsChecked="2026年11月24日"
       tags={["東大和市", "東京都", "鍵開け", "鍵交換", "自転車盗", "業者比較"]}
       lead={[
         <>東大和市で家の鍵を落とした、玄関の鍵を新しくしたいといったときに、公式サイトで東大和市（または全国）への対応を確認できた鍵業者は3社でした。料金表の最低額と、夜間の時間外料金・出張料を比べています。</>,
@@ -200,6 +203,7 @@ export default function AreaHigashiyamatoPage() {
           </p>
         </>
       }
+      local={{ facts, checked: "2026年12月30日" }}
       faqs={faqs}
       summary={[
         <>東大和市への対応を公式に確認できた鍵業者は、カギ110番（鍵開け11,000円〜・東大和市の一覧に56件を掲載）、鍵の生活救急車（鍵開け8,800円〜・20:00〜7:59は時間外料金8,800円）、鍵のレスキュー（鍵開け6,600円〜＋出張料4,400〜8,800円）の3社でした。</>,
