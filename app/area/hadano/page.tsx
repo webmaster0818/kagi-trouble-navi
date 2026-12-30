@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import CityAreaArticle, { Ext, Hl, type CityAgent, type CityFaq } from "@/components/CityAreaArticle";
+import facts from "@/data/areaFacts/hadano.json";
 
 const SITE = "https://kagi-trouble-navi.com";
 const PATH = "/area/hadano/";
-const UPDATED = "2026年11月20日";
-const UPDATED_ISO = "2026-11-20";
+const UPDATED = "2026年12月30日";
+const UPDATED_ISO = "2026-12-30";
 const CHECKED = "2026年11月20日確認";
 
 const H1 = "【2026年最新】秦野市の鍵開け・鍵交換業者おすすめ3選｜神奈川県警の統計で見る秦野市の空き巣・忍込みの件数も解説する鍵屋比較";
@@ -147,6 +148,8 @@ export default function AreaHadanoPage() {
       description={DESC}
       updated={UPDATED}
       updatedIso={UPDATED_ISO}
+      publishedIso="2026-11-20"
+      agentsChecked="2026年11月20日"
       tags={["秦野市", "神奈川県", "鍵開け", "鍵交換", "空き巣", "業者比較"]}
       lead={[
         <>秦野市で鍵のトラブルに対応する業者を、各社の公式サイトで秦野市（または全国）への対応を確かめたうえで掲載しています。料金の表示は、出張料を含むかどうかや夜間の扱いが業者ごとに異なります。</>,
@@ -193,6 +196,7 @@ export default function AreaHadanoPage() {
           </p>
         </>
       }
+      local={{ facts, checked: "2026年12月30日" }}
       faqs={faqs}
       summary={[
         <>秦野市への対応を公式に確認できた鍵業者は、カギ110番（鍵開け11,000円〜・24時間365日受付）、鍵の生活救急車（鍵開け8,800円〜・20:00〜7:59は時間外料金8,800円）、鍵のレスキュー（鍵開け6,600円〜＋出張料4,400〜8,800円）の3社でした。</>,

@@ -2,12 +2,13 @@ import AgentIntro from "@/components/AgentIntro";
 import Link from "next/link";
 import Image from "next/image";
 import type { Metadata } from "next";
+import burglary from "@/data/tokyoBurglary.json";
 import { AffBanner, AffText, hasAff } from "@/components/AffLink";
 
 const SITE = "https://kagi-trouble-navi.com";
 const PATH = "/area/tokyo/";
-const UPDATED = "2026年11月4日";
-const UPDATED_ISO = "2026-11-04";
+const UPDATED = "2026年12月30日";
+const UPDATED_ISO = "2026-12-30";
 
 export const metadata: Metadata = {
   title: {
@@ -228,6 +229,10 @@ const faqs = [
     a: "東京都の「防犯機器等購入緊急補助事業」は、区市町村が住民向けに行う防犯機器等の購入・設置費の助成を都が支援する制度で、申請先はお住まいの区市町村です。対象となる機器や補助率・上限額・申請期間は区市町村ごとに定められているため、鍵の交換が対象になるかどうかは区市町村の公式ページでご確認ください。たとえば目黒区は購入・施工費用の4分の3（上限3万円）で対象に「錠（補助錠も含む）」を含み、文京区は補助率4分の3・上限30,000円で「防犯性能の高い錠・シリンダー又はサムターン（CP製品に限る）」を対象としています（いずれも2026年10月23日確認）。",
   },
   {
+    q: "東京で空き巣が多いのはどの区ですか？",
+    a: "警視庁の統計では、令和8年1〜11月の空き巣は練馬区が57件で23区で最も多く、江東区53件、世田谷区37件、新宿区と中野区が35件で続きます。世帯数や面積が違うため、件数だけで地域の安全性を比べることはできません（2026年12月30日確認）。",
+  },
+  {
     q: "深夜や早朝でも東京に来てくれますか？",
     a: "カギ110番・鍵のレスキューは24時間365日受付を掲げています。ただし、深夜帯は割増料金や到着時間の変動が生じる場合があるため、電話の際に深夜料金の有無と到着目安を確認してから依頼することをおすすめします。",
   },
@@ -332,10 +337,11 @@ export default function AreaTokyoPage() {
     { href: "#shinya", label: "4｜深夜・早朝のトラブルの場合" },
     { href: "#meikaku", label: "5｜料金を事前に確認したい場合" },
     { href: "#jisha", label: "6｜自社スタッフによる対応を希望する場合" },
-    { href: "#tokyo-tips", label: "7｜東京で鍵業者に依頼する前の確認事項" },
-    { href: "#erabikata", label: "8｜鍵業者の選び方" },
-    { href: "#faq", label: "9｜東京の鍵業者でよくある質問" },
-    { href: "#matome", label: "10｜まとめ" },
+    { href: "#tokei", label: "7｜23区・市ごとの空き巣と侵入窃盗の件数（警視庁）" },
+    { href: "#tokyo-tips", label: "8｜東京で鍵業者に依頼する前の確認事項" },
+    { href: "#erabikata", label: "9｜鍵業者の選び方" },
+    { href: "#faq", label: "10｜東京の鍵業者でよくある質問" },
+    { href: "#matome", label: "11｜まとめ" },
   ];
 
   return (
@@ -706,7 +712,52 @@ export default function AreaTokyoPage() {
           </p>
 
           {/* 6｜東京特有 */}
-          <H2 id="tokyo-tips" num="7">東京で鍵業者に依頼する前の確認事項</H2>
+          <H2 id="tokei" num="7">23区・市ごとの空き巣と侵入窃盗の件数（警視庁）</H2>
+          <p className="leading-loose mb-4">
+            警視庁の町丁別の統計から、区と市ごとの件数を抜き出しました。都内の空き巣は、令和7年の1年間が820件、令和8年は11月までで745件です。家の人が寝ている間に入る忍込みは158件から109件、侵入窃盗の全体は2,698件から2,332件でした。令和8年は11か月分のため、1年分の令和7年とそのまま比べることはできません。
+          </p>
+          <p className="leading-loose mb-4">
+            11月までの時点で、空き巣が令和7年の1年間より多くなっているのは9区9市です。差が最も大きいのは<Hl>江東区（8件から53件）で、うち42件が東砂8丁目</Hl>です。多摩地区では<Hl>小平市（6件から32件）で、うち20件が花小金井1丁目</Hl>でした。区や市の合計が増えていても、一部の丁目に集中している場合があります。
+          </p>
+          {[
+            { cap: "23区", rows: burglary.ku },
+            { cap: "市（26市）", rows: burglary.shi },
+          ].map((g) => (
+            <div key={g.cap} className="mb-6 overflow-x-auto">
+              <table className="w-full text-sm border-collapse">
+                <caption className="mb-2 text-left font-bold text-foreground">{g.cap}</caption>
+                <thead>
+                  <tr className="bg-primary text-white">
+                    <th rowSpan={2} scope="col" className="border border-border px-3 py-2 text-left whitespace-nowrap">区市</th>
+                    <th colSpan={2} scope="colgroup" className="border border-border px-3 py-2 text-left whitespace-nowrap">空き巣（件）</th>
+                    <th colSpan={2} scope="colgroup" className="border border-border px-3 py-2 text-left whitespace-nowrap">侵入窃盗の合計（件）</th>
+                  </tr>
+                  <tr className="bg-[#EAF1F8]">
+                    {["令和7年", "令和8年1〜11月", "令和7年", "令和8年1〜11月"].map((h, i) => (
+                      <th key={i} scope="col" className="border border-border px-3 py-2 text-left font-bold">{h}</th>
+                    ))}
+                  </tr>
+                </thead>
+                <tbody>
+                  {g.rows.map((r, i) => (
+                    <tr key={r.name} className={i % 2 === 1 ? "bg-[#F5F8FC]" : "bg-white"}>
+                      <th scope="row" className="border border-border px-3 py-2 text-left font-bold whitespace-nowrap">
+                        {r.slug ? <Link href={`/area/${r.slug}/`} className="text-primary underline">{r.name}</Link> : r.name}
+                      </th>
+                      {[...r.aki, ...r.shin].map((v, j) => (
+                        <td key={j} className="border border-border px-3 py-2">{v}</td>
+                      ))}
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          ))}
+          <p className="text-xs text-text-muted mb-10">
+            出典：<a href="https://www.keishicho.metro.tokyo.lg.jp/about_mpd/jokyo_tokei/jokyo/ninchikensu.html" target="_blank" rel="noopener noreferrer" className="text-primary underline">警視庁「区市町村の町丁別、罪種別及び手口別認知件数」</a>（2026年12月15日更新）をもとに作成（2026年12月30日確認）。侵入窃盗の合計には、店や事務所を狙った手口を含みます。都内の合計には町村部も含みます。区市名のリンクから、それぞれの地域ページに移れます。
+          </p>
+
+          <H2 id="tokyo-tips" num="8">東京で鍵業者に依頼する前の確認事項</H2>
           <p className="leading-loose mb-4">
             東京は賃貸住宅の割合が高く、マンション・アパート住まいの方が多いエリアです。賃貸の鍵は大家・管理会社の管理物にあたるため、<Hl>締め出しや紛失のときは、鍵業者より先に管理会社・大家へ連絡するのが基本</Hl>です。合鍵やマスターキーで開けてもらえれば費用がかからずに済む場合があり、無断で鍵を開けたり交換したりすると契約上のトラブルになる恐れもあります。詳しい手順は<Link href="/shimedashi/" className="text-primary underline">鍵の閉じ込め・締め出しの対処法</Link>で解説しています。
           </p>
@@ -718,7 +769,7 @@ export default function AreaTokyoPage() {
           </p>
 
           {/* 7｜選び方 */}
-          <H2 id="erabikata" num="8">東京の鍵業者の選び方</H2>
+          <H2 id="erabikata" num="9">東京の鍵業者の選び方</H2>
           <p className="leading-loose mb-6">
             鍵業者を選ぶ際は、次の4つの手順で確認することをおすすめします。緊急時は即決しがちですが、依頼前に数分の確認を行うことで、多くのトラブルを防ぐことができます。
           </p>
@@ -736,7 +787,7 @@ export default function AreaTokyoPage() {
           </p>
 
           {/* 8｜FAQ */}
-          <H2 id="faq" num="9">東京の鍵業者でよくある質問</H2>
+          <H2 id="faq" num="10">東京の鍵業者でよくある質問</H2>
           <div className="space-y-4">
             {faqs.map((f) => (
               <div key={f.q} className="rounded-[2px] border border-border">
@@ -767,7 +818,7 @@ export default function AreaTokyoPage() {
           </div>
 
           {/* 9｜まとめ */}
-          <H2 id="matome" num="10">まとめ</H2>
+          <H2 id="matome" num="11">まとめ</H2>
           <p className="leading-loose mb-4">
             本記事では、東京で鍵開け・鍵交換を依頼できる主要4社を、一次確認した料金・受付時間・運営会社の情報で比較しました。駆けつけの速さを重視する場合はカギ110番、深夜・早朝の受付を重視する場合はカギ110番・鍵のレスキュー、料金の明確さを重視する場合は鍵のレスキューというように、目的によって適した業者は異なります。
           </p>

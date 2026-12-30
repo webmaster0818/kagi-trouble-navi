@@ -1,0 +1,594 @@
+{
+ "ku": [
+  {
+   "name": "千代田区",
+   "slug": "chiyoda-ku",
+   "aki": [
+    1,
+    2
+   ],
+   "shin": [
+    57,
+    76
+   ]
+  },
+  {
+   "name": "中央区",
+   "slug": "chuo-ku",
+   "aki": [
+    5,
+    2
+   ],
+   "shin": [
+    103,
+    37
+   ]
+  },
+  {
+   "name": "港区",
+   "slug": "minato-ku",
+   "aki": [
+    14,
+    17
+   ],
+   "shin": [
+    83,
+    74
+   ]
+  },
+  {
+   "name": "新宿区",
+   "slug": "shinjuku-ku",
+   "aki": [
+    39,
+    35
+   ],
+   "shin": [
+    184,
+    164
+   ]
+  },
+  {
+   "name": "文京区",
+   "slug": "bunkyo-ku",
+   "aki": [
+    3,
+    21
+   ],
+   "shin": [
+    26,
+    39
+   ]
+  },
+  {
+   "name": "台東区",
+   "slug": "taito-ku",
+   "aki": [
+    13,
+    8
+   ],
+   "shin": [
+    64,
+    51
+   ]
+  },
+  {
+   "name": "墨田区",
+   "slug": "sumida-ku",
+   "aki": [
+    16,
+    7
+   ],
+   "shin": [
+    48,
+    36
+   ]
+  },
+  {
+   "name": "江東区",
+   "slug": "koto-ku",
+   "aki": [
+    8,
+    53
+   ],
+   "shin": [
+    45,
+    78
+   ]
+  },
+  {
+   "name": "品川区",
+   "slug": "shinagawa-ku",
+   "aki": [
+    24,
+    14
+   ],
+   "shin": [
+    61,
+    36
+   ]
+  },
+  {
+   "name": "目黒区",
+   "slug": "meguro-ku",
+   "aki": [
+    14,
+    12
+   ],
+   "shin": [
+    42,
+    29
+   ]
+  },
+  {
+   "name": "大田区",
+   "slug": "ota-ku",
+   "aki": [
+    68,
+    33
+   ],
+   "shin": [
+    144,
+    86
+   ]
+  },
+  {
+   "name": "世田谷区",
+   "slug": "setagaya-ku",
+   "aki": [
+    30,
+    37
+   ],
+   "shin": [
+    82,
+    118
+   ]
+  },
+  {
+   "name": "渋谷区",
+   "slug": "shibuya-ku",
+   "aki": [
+    21,
+    15
+   ],
+   "shin": [
+    99,
+    61
+   ]
+  },
+  {
+   "name": "中野区",
+   "slug": "nakano-ku",
+   "aki": [
+    32,
+    35
+   ],
+   "shin": [
+    73,
+    76
+   ]
+  },
+  {
+   "name": "杉並区",
+   "slug": "suginami-ku",
+   "aki": [
+    22,
+    25
+   ],
+   "shin": [
+    60,
+    64
+   ]
+  },
+  {
+   "name": "豊島区",
+   "slug": "toshima-ku",
+   "aki": [
+    14,
+    20
+   ],
+   "shin": [
+    94,
+    86
+   ]
+  },
+  {
+   "name": "北区",
+   "slug": "kita-ku",
+   "aki": [
+    24,
+    16
+   ],
+   "shin": [
+    57,
+    40
+   ]
+  },
+  {
+   "name": "荒川区",
+   "slug": "arakawa-ku",
+   "aki": [
+    9,
+    7
+   ],
+   "shin": [
+    26,
+    26
+   ]
+  },
+  {
+   "name": "板橋区",
+   "slug": "itabashi-ku",
+   "aki": [
+    33,
+    30
+   ],
+   "shin": [
+    83,
+    57
+   ]
+  },
+  {
+   "name": "練馬区",
+   "slug": "nerima-ku",
+   "aki": [
+    51,
+    57
+   ],
+   "shin": [
+    106,
+    116
+   ]
+  },
+  {
+   "name": "足立区",
+   "slug": "adachi-ku",
+   "aki": [
+    44,
+    22
+   ],
+   "shin": [
+    136,
+    90
+   ]
+  },
+  {
+   "name": "葛飾区",
+   "slug": "katsushika-ku",
+   "aki": [
+    27,
+    8
+   ],
+   "shin": [
+    66,
+    57
+   ]
+  },
+  {
+   "name": "江戸川区",
+   "slug": "edogawa-ku",
+   "aki": [
+    39,
+    25
+   ],
+   "shin": [
+    105,
+    80
+   ]
+  }
+ ],
+ "shi": [
+  {
+   "name": "八王子市",
+   "slug": "hachioji",
+   "aki": [
+    35,
+    17
+   ],
+   "shin": [
+    109,
+    79
+   ]
+  },
+  {
+   "name": "立川市",
+   "slug": "tachikawa",
+   "aki": [
+    9,
+    4
+   ],
+   "shin": [
+    33,
+    33
+   ]
+  },
+  {
+   "name": "武蔵野市",
+   "slug": "musashino",
+   "aki": [
+    17,
+    6
+   ],
+   "shin": [
+    26,
+    21
+   ]
+  },
+  {
+   "name": "三鷹市",
+   "slug": "mitaka",
+   "aki": [
+    5,
+    10
+   ],
+   "shin": [
+    20,
+    20
+   ]
+  },
+  {
+   "name": "青梅市",
+   "slug": "ome",
+   "aki": [
+    7,
+    4
+   ],
+   "shin": [
+    29,
+    22
+   ]
+  },
+  {
+   "name": "府中市",
+   "slug": "fuchu",
+   "aki": [
+    8,
+    5
+   ],
+   "shin": [
+    32,
+    22
+   ]
+  },
+  {
+   "name": "昭島市",
+   "slug": "akishima",
+   "aki": [
+    14,
+    6
+   ],
+   "shin": [
+    29,
+    32
+   ]
+  },
+  {
+   "name": "調布市",
+   "slug": "chofu",
+   "aki": [
+    10,
+    9
+   ],
+   "shin": [
+    31,
+    23
+   ]
+  },
+  {
+   "name": "町田市",
+   "slug": "machida",
+   "aki": [
+    56,
+    41
+   ],
+   "shin": [
+    144,
+    149
+   ]
+  },
+  {
+   "name": "小金井市",
+   "slug": "koganei",
+   "aki": [
+    2,
+    4
+   ],
+   "shin": [
+    11,
+    26
+   ]
+  },
+  {
+   "name": "小平市",
+   "slug": "kodaira",
+   "aki": [
+    6,
+    32
+   ],
+   "shin": [
+    28,
+    44
+   ]
+  },
+  {
+   "name": "日野市",
+   "slug": "hino",
+   "aki": [
+    8,
+    12
+   ],
+   "shin": [
+    44,
+    26
+   ]
+  },
+  {
+   "name": "東村山市",
+   "slug": "higashimurayama",
+   "aki": [
+    12,
+    16
+   ],
+   "shin": [
+    27,
+    25
+   ]
+  },
+  {
+   "name": "国分寺市",
+   "slug": "kokubunji",
+   "aki": [
+    9,
+    9
+   ],
+   "shin": [
+    25,
+    32
+   ]
+  },
+  {
+   "name": "国立市",
+   "slug": "kunitachi",
+   "aki": [
+    3,
+    3
+   ],
+   "shin": [
+    19,
+    11
+   ]
+  },
+  {
+   "name": "福生市",
+   "slug": "",
+   "aki": [
+    9,
+    6
+   ],
+   "shin": [
+    25,
+    15
+   ]
+  },
+  {
+   "name": "狛江市",
+   "slug": "",
+   "aki": [
+    6,
+    2
+   ],
+   "shin": [
+    9,
+    3
+   ]
+  },
+  {
+   "name": "東大和市",
+   "slug": "higashiyamato",
+   "aki": [
+    6,
+    3
+   ],
+   "shin": [
+    18,
+    15
+   ]
+  },
+  {
+   "name": "清瀬市",
+   "slug": "",
+   "aki": [
+    3,
+    3
+   ],
+   "shin": [
+    9,
+    10
+   ]
+  },
+  {
+   "name": "東久留米市",
+   "slug": "",
+   "aki": [
+    9,
+    10
+   ],
+   "shin": [
+    32,
+    24
+   ]
+  },
+  {
+   "name": "武蔵村山市",
+   "slug": "",
+   "aki": [
+    0,
+    5
+   ],
+   "shin": [
+    26,
+    14
+   ]
+  },
+  {
+   "name": "多摩市",
+   "slug": "tama",
+   "aki": [
+    12,
+    5
+   ],
+   "shin": [
+    35,
+    11
+   ]
+  },
+  {
+   "name": "稲城市",
+   "slug": "inagi",
+   "aki": [
+    8,
+    2
+   ],
+   "shin": [
+    15,
+    19
+   ]
+  },
+  {
+   "name": "羽村市",
+   "slug": "hamura",
+   "aki": [
+    4,
+    3
+   ],
+   "shin": [
+    12,
+    8
+   ]
+  },
+  {
+   "name": "あきる野市",
+   "slug": "akiruno",
+   "aki": [
+    0,
+    2
+   ],
+   "shin": [
+    15,
+    9
+   ]
+  },
+  {
+   "name": "西東京市",
+   "slug": "nishitokyo",
+   "aki": [
+    10,
+    17
+   ],
+   "shin": [
+    41,
+    35
+   ]
+  }
+ ]
+}
