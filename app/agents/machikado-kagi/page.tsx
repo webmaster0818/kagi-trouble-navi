@@ -174,7 +174,7 @@ export default function MachikadoKagiPage() {
             <div className="mt-6 rounded-2xl border-2 border-amber-300 bg-amber-50 p-5" id="company">
               <p className="font-bold text-slate-800 mb-2">運営会社について</p>
               <p className="leading-loose text-slate-700 text-sm mb-2">
-                鍵の公式ページ（lp.machikado-sodan.com）には、運営会社名・所在地・特定商取引法に基づく表記が見当たりませんでした。同じドメインの「街角相談所」総合サイト（machikado-sodan.com）はサービス一覧に害獣・水道・給湯器などを並べていますが、鍵は一覧に載っていません。総合サイトは自らを「あなたにピッタリの業者を紹介できるサービス」と説明し、運営会社をトラベルブック株式会社（東京都千代田区九段南2-4-11）と表示しています。ただし鍵の公式ページには社名がなく、総合サイトの一覧にも鍵がないため、当サイトでは街角鍵相談所の運営会社を確認できていません。比較記事には同社の所在地を別の住所で書いたものもあります。依頼の前に、電話で運営会社名と作業する事業者名を確かめてください（{UPDATED}確認）。
+                鍵の公式ページ（lp.machikado-sodan.com）には、運営会社名・所在地・特定商取引法に基づく表記が見当たりませんでした。同じドメインの「街角相談所」総合サイト（machikado-sodan.com）はサービス一覧に害獣・水道・給湯器などを挙げていますが、鍵は一覧に載っていません。総合サイトは自らを「あなたにピッタリの業者を紹介できるサービス」と説明し、運営会社をトラベルブック株式会社（東京都千代田区九段南2-4-11）と表示しています。ただし鍵の公式ページには社名がなく、総合サイトの一覧にも鍵がないため、当サイトでは街角鍵相談所の運営会社を確認できていません。比較記事には同社の所在地を別の住所で書いたものもあります。依頼の前に、電話で運営会社名と作業する事業者名を確かめてください（{UPDATED}確認）。
               </p>
               <p className="text-sm">
                 <Link href="/agents/nitamei-kagiya/" className="text-amber-800 underline font-semibold">名前が似た鍵屋の見分け方（運営会社の一覧）</Link>
@@ -280,7 +280,7 @@ export default function MachikadoKagiPage() {
             <h2 className={h2}>口コミ・評判を調べるときは</h2>
             <div className="rounded-2xl bg-amber-50 border border-amber-200 p-6 mb-4">
               <p className="text-slate-700 text-sm leading-relaxed">
-                公式ページには「お客様の声」が3件掲載されていますが、業者自身が掲載しているもので、日付・地域は書かれていません。当サイトでは、件数や評点のまとまった第三者の口コミ評価を確認できていないため、第三者の口コミの要約は載せていません。
+                公式ページには「お客様の声」が3件掲載されていますが、業者自身が掲載しているもので、日付・地域は書かれていません。件数や評点のまとまった第三者の口コミ評価は、当サイトでは確認できていません。
               </p>
               <p className="text-slate-700 text-sm leading-relaxed mt-3 font-bold">公式ページの「お客様の声」3件の内容（要約）</p>
               <ul className="list-disc pl-5 text-slate-700 text-sm leading-relaxed mt-1 space-y-1">

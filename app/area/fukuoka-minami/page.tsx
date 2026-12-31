@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import CityAreaArticle, { Ext, Hl, type CityAgent, type CityFaq } from "@/components/CityAreaArticle";
+import facts from "@/data/areaFacts/fukuoka-minami.json";
 
 const SITE = "https://kagi-trouble-navi.com";
 const PATH = "/area/fukuoka-minami/";
-const UPDATED = "2026年12月15日";
-const UPDATED_ISO = "2026-12-15";
+const UPDATED = "2026年12月31日";
+const UPDATED_ISO = "2026-12-31";
 const CHECKED = "2026年12月15日確認";
 
 const H1 = "【2026年最新】福岡市南区の鍵開け・鍵交換業者おすすめ3選｜福岡県警の統計で見る福岡市南区の空き巣・忍込みの件数も解説する鍵屋比較";
@@ -133,6 +134,8 @@ export default function AreaFukuokaMinamiPage() {
       description={DESC}
       updated={UPDATED}
       updatedIso={UPDATED_ISO}
+      publishedIso="2026-12-15"
+      agentsChecked="2026年12月15日"
       tags={["福岡市南区", "福岡県", "鍵開け", "鍵交換", "空き巣", "業者比較"]}
       lead={[
         <>福岡市南区（大橋・井尻・高宮など）で鍵が開かない、鍵をなくしたといったときに、公式サイトで福岡市南区（または全国）への対応を確かめた鍵業者3社を掲載しています。最低料金だけでなく、出張料と夜間の扱いを含めた総額で比べることが大切です。</>,
@@ -183,6 +186,7 @@ export default function AreaFukuokaMinamiPage() {
           </p>
         </>
       }
+      local={{ facts, checked: "2026年12月31日" }}
       faqs={faqs}
       summary={[
         <>福岡市南区への対応を公式に確認できた鍵業者は、カギ110番（鍵開け11,000円〜・福岡市南区の一覧に25件）、鍵の生活救急車（鍵開け8,800円〜・20:00〜7:59は時間外料金8,800円）、鍵のレスキュー（鍵開け6,600円〜＋出張料4,400〜8,800円）の3社でした。</>,

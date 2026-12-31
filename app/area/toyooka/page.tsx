@@ -172,7 +172,7 @@ export default function AreaToyookaPage() {
             </table>
           </div>
           <p className="text-xs text-text-muted mb-6 leading-relaxed">
-            出典：<Ext href={SRC.police}>兵庫県警察「地域の犯罪情勢（市区町別刑法犯認知状況）」</Ext>の<Ext href={SRC.policePdf}>但馬地域（市・町別）</Ext>、兵庫県の値は<Ext href={SRC.policeAll}>兵庫県下</Ext>（令和8年9月末・暫定値、{CHECKED}）。件数は1月からの累計です。この資料には居空きの欄がないため、表にも載せていません。
+            出典：<Ext href={SRC.police}>兵庫県警察「地域の犯罪情勢（市区町別刑法犯認知状況）」</Ext>の<Ext href={SRC.policePdf}>但馬地域（市・町別）</Ext>、兵庫県の値は<Ext href={SRC.policeAll}>兵庫県下</Ext>（令和8年9月末・暫定値、{CHECKED}）。件数は1月からの累計です。この資料には居空きの欄がないため、表に居空きの行はありません。
           </p>
           <p className="leading-loose mb-4">
             豊岡市の刑法犯の総数は、令和8年9月末で251件と<Hl>前年同期（246件）とほぼ同じ</Hl>でした。住宅をねらう空き巣は<Hl>7件から0件</Hl>に減り、忍込みは2年とも1件です。その一方で、車上ねらいは5件から8件、自転車盗は13件から19件に増えています。暫定値のため、年末の累計や確定値では数字が変わる可能性があります。全国では、警察庁によると住宅を対象とした侵入窃盗は令和7年に1万7,152件（前年比7.2%増）で、侵入窃盗の発生場所は一戸建住宅が29.1%と最も多くなっています（<Ext href={SRC.npa}>警察庁「住まいる防犯110番」侵入犯罪の現状</Ext>、{CHECKED}）。

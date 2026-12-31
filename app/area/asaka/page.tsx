@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import CityAreaArticle, { Ext, Hl, type CityAgent, type CityFaq } from "@/components/CityAreaArticle";
+import facts from "@/data/areaFacts/asaka.json";
 
 const SITE = "https://kagi-trouble-navi.com";
 const PATH = "/area/asaka/";
-const UPDATED = "2026年11月22日";
-const UPDATED_ISO = "2026-11-22";
+const UPDATED = "2026年12月31日";
+const UPDATED_ISO = "2026-12-31";
 const CHECKED = "2026年11月22日確認";
 
 const H1 = "【2026年最新】朝霞市の鍵開け・鍵交換業者おすすめ3選｜埼玉県警の統計で見る朝霞市の空き巣・忍込みの件数も解説する鍵屋比較";
@@ -147,10 +148,12 @@ export default function AreaAsakaPage() {
       description={DESC}
       updated={UPDATED}
       updatedIso={UPDATED_ISO}
+      publishedIso="2026-11-22"
+      agentsChecked="2026年11月22日"
       tags={["朝霞市", "埼玉県", "鍵開け", "鍵交換", "空き巣", "業者比較"]}
       lead={[
         <>埼玉県朝霞市で鍵開けや鍵交換を頼める業者のうち、公式サイトで朝霞市（または全国）への対応を確認できたのは出張型の3社です。料金表の最低額に加え、夜間料金や出張料の扱いを比べておくと、急な依頼でも判断しやすくなります。</>,
-        <>各社の料金・受付時間は、公式ページを2026年11月22日に確認しました。後半では、埼玉県警察の市町村別の刑法犯認知件数（令和7年・確定値）から朝霞市の空き巣・忍込み・居空きの件数を前年と比べ、隣接する和光市・志木市と並べています。</>,
+        <>各社の料金・受付時間は、公式ページを2026年11月22日に確認しました。後半では、埼玉県警察の市町村別の刑法犯認知件数（令和7年・確定値）から朝霞市の空き巣・忍込み・居空きの件数を前年と比べ、隣接する和光市・志木市とも比較しています。</>,
       ]}
       agents={agents}
       themeId="toukei"
@@ -196,6 +199,7 @@ export default function AreaAsakaPage() {
           </p>
         </>
       }
+      local={{ facts, checked: "2026年12月31日" }}
       faqs={faqs}
       summary={[
         <>朝霞市への対応を公式に確認できた鍵業者は、カギ110番（鍵開け11,000円〜・朝霞市の一覧に74件を掲載）、鍵の生活救急車（鍵開け8,800円〜・20:00〜7:59は時間外料金8,800円）、鍵のレスキュー（鍵開け6,600円〜＋出張料4,400〜8,800円）の3社でした。</>,

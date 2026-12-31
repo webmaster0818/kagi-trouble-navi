@@ -338,7 +338,7 @@ export default function SeikatsuKyukyushaPage() {
             <div className="rounded-2xl border border-slate-200 bg-slate-50 p-5 mt-6">
               <p className="font-bold text-slate-800 mb-2">関連ページ</p>
               <ul className="space-y-1 text-sm list-disc pl-5">
-                <li><Link href="/ryokin-index/" className="text-amber-700 underline">鍵業者の公式料金一覧（確認日つき）</Link></li>
+                <li><Link href="/ryokin-index/" className="text-amber-700 underline">鍵業者の公式料金一覧（確認日も記載）</Link></li>
                 <li><Link href="/agents/kagizaru/" className="text-amber-700 underline">鍵猿の口コミ・評判</Link>／<Link href="/agents/kagi110ban/" className="text-amber-700 underline">カギ110番の口コミ・評判</Link></li>
                 <li><Link href="/shimedashi/" className="text-amber-700 underline">鍵を閉め出されたときの対処</Link>／<Link href="/car-inlock/" className="text-amber-700 underline">車のインロック</Link>／<Link href="/kinko-kaijo/" className="text-amber-700 underline">金庫が開かないとき</Link></li>
                 <li><Link href="/kagiya-kougaku-seikyuu/" className="text-amber-700 underline">鍵屋の高額請求を避けるには</Link></li>

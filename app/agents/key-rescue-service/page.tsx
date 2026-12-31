@@ -190,7 +190,7 @@ export default function KeyRescueServicePage() {
           <section id="reviews" className="scroll-mt-20 mb-14">
             <h2 className={h2}>口コミ・評判を調べるときは</h2>
             <div className="rounded-2xl bg-amber-50 border border-amber-200 p-6">
-              <p className="text-slate-700 text-sm leading-relaxed">当サイトでは、件数や評点のまとまった第三者の口コミ評価を確認できていないため、口コミの要約は載せていません。名前の似た「鍵のレスキュー」や、横浜市戸塚区の同じ名前の鍵屋の口コミが混ざっていることがあるため、口コミを読むときは公式サイト（kagiyakeyrescue.com）と電話番号（0120-201-545）が同じかを確かめてください。</p>
+              <p className="text-slate-700 text-sm leading-relaxed">件数や評点のまとまった第三者の口コミ評価は、当サイトでは確認できていません。名前の似た「鍵のレスキュー」や、横浜市戸塚区の同じ名前の鍵屋の口コミが混ざっていることがあるため、口コミを読むときは公式サイト（kagiyakeyrescue.com）と電話番号（0120-201-545）が同じかを確かめてください。</p>
             </div>
             <h3 className="font-bold text-lg mt-6 mb-3">公式サイトに載っている作業後アンケートの集計</h3>
             <p className="leading-loose mb-3 text-slate-700 text-sm">公式トップには「作業後のお客様アンケートより」として次の集計が載っています。業者自身が集めて掲載しているもので、第三者の口コミサイトの評価ではありません。</p>
