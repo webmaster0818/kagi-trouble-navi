@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import CityAreaArticle, { Ext, Hl, type CityAgent, type CityFaq } from "@/components/CityAreaArticle";
+import facts from "@/data/areaFacts/saitama-midori.json";
 
 const SITE = "https://kagi-trouble-navi.com";
 const PATH = "/area/saitama-midori/";
-const UPDATED = "2026年12月15日";
-const UPDATED_ISO = "2026-12-15";
+const UPDATED = "2026年12月31日";
+const UPDATED_ISO = "2026-12-31";
 const CHECKED = "2026年12月15日確認";
 
 const H1 = "【2026年最新】さいたま市緑区の鍵開け・鍵交換業者おすすめ3選｜埼玉県警の統計で見るさいたま市緑区の空き巣・忍込みの件数も解説する鍵屋比較";
@@ -145,6 +146,8 @@ export default function AreaSaitamaMidoriPage() {
       description={DESC}
       updated={UPDATED}
       updatedIso={UPDATED_ISO}
+      publishedIso="2026-12-15"
+      agentsChecked="2026年12月15日"
       tags={["さいたま市緑区", "埼玉県", "鍵開け", "鍵交換", "空き巣", "業者比較"]}
       lead={[
         <>さいたま市緑区で鍵が開かない、鍵をなくしたといったときに、公式サイトでさいたま市緑区（または全国）への対応を確かめた鍵業者3社を掲載しています。最低料金だけでなく、出張料と夜間の扱いを含めた総額で比べることが大切です。</>,
@@ -197,6 +200,7 @@ export default function AreaSaitamaMidoriPage() {
           </p>
         </>
       }
+      local={{ facts, checked: "2026年12月31日" }}
       faqs={faqs}
       summary={[
         <>さいたま市緑区への対応を公式に確認できた鍵業者は、カギ110番（鍵開け11,000円〜・さいたま市緑区の一覧に77件）、鍵の生活救急車（鍵開け8,800円〜・20:00〜7:59は時間外料金8,800円）、鍵のレスキュー（鍵開け6,600円〜＋出張料4,400〜8,800円）の3社でした。</>,

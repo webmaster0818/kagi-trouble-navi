@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import CityAreaArticle, { Ext, Hl, type CityAgent, type CityFaq } from "@/components/CityAreaArticle";
+import facts from "@/data/areaFacts/kitamoto.json";
 
 const SITE = "https://kagi-trouble-navi.com";
 const PATH = "/area/kitamoto/";
-const UPDATED = "2026年11月17日";
-const UPDATED_ISO = "2026-11-17";
+const UPDATED = "2026年12月31日";
+const UPDATED_ISO = "2026-12-31";
 const CHECKED = "2026年11月17日確認";
 
 const H1 = "【2026年最新】北本市の鍵開け・鍵交換業者おすすめ3選｜埼玉県警の統計で見る北本市の空き巣・忍込みの急増も解説する鍵屋比較";
@@ -145,6 +146,8 @@ export default function AreaKitamotoPage() {
       description={DESC}
       updated={UPDATED}
       updatedIso={UPDATED_ISO}
+      publishedIso="2026-11-17"
+      agentsChecked="2026年11月17日"
       tags={["北本市", "埼玉県", "鍵開け", "鍵交換", "空き巣", "業者比較"]}
       lead={[
         <>北本市で鍵のトラブルに対応する業者を、各社の公式サイトで北本市（または全国）への対応を確かめたうえで掲載しています。受付時間や夜間の割増の有無は業者ごとに異なるため、急な依頼に備えて比較しておくと判断しやすくなります。</>,
@@ -193,6 +196,7 @@ export default function AreaKitamotoPage() {
           </p>
         </>
       }
+      local={{ facts, checked: "2026年12月31日" }}
       faqs={faqs}
       summary={[
         <>北本市への対応を公式に確認できた鍵業者は、カギ110番（鍵開け11,000円〜・24時間365日受付）、鍵の生活救急車（鍵開け8,800円〜・20:00〜7:59は時間外料金8,800円）、鍵のレスキュー（鍵開け6,600円〜＋出張料4,400〜8,800円・24時間365日体制）の3社でした。</>,

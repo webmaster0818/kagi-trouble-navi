@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import CityAreaArticle, { Ext, Hl, type CityAgent, type CityFaq } from "@/components/CityAreaArticle";
+import facts from "@/data/areaFacts/warabi.json";
 
 const SITE = "https://kagi-trouble-navi.com";
 const PATH = "/area/warabi/";
-const UPDATED = "2026年11月25日";
-const UPDATED_ISO = "2026-11-25";
+const UPDATED = "2026年12月31日";
+const UPDATED_ISO = "2026-12-31";
 const CHECKED = "2026年11月25日確認";
 
 const H1 = "【2026年最新】蕨市の鍵開け・鍵交換業者おすすめ3選｜埼玉県警の統計で見る蕨市の空き巣・自転車盗の件数も解説する鍵屋比較";
@@ -148,6 +149,8 @@ export default function AreaWarabiPage() {
       description={DESC}
       updated={UPDATED}
       updatedIso={UPDATED_ISO}
+      publishedIso="2026-11-25"
+      agentsChecked="2026年11月25日"
       tags={["蕨市", "埼玉県", "鍵開け", "鍵交換", "自転車盗", "業者比較"]}
       lead={[
         <>蕨市で家の鍵をなくした、マンションや戸建ての玄関の鍵を替えたいといったときに、公式サイトで蕨市（または全国）への対応を確認できた鍵業者は3社でした。料金表の最低額と、夜間の時間外料金・出張料を比べています。</>,
@@ -198,6 +201,7 @@ export default function AreaWarabiPage() {
           </p>
         </>
       }
+      local={{ facts, checked: "2026年12月31日" }}
       faqs={faqs}
       summary={[
         <>蕨市への対応を公式に確認できた鍵業者は、カギ110番（鍵開け11,000円〜・蕨市の一覧に82件を掲載）、鍵の生活救急車（鍵開け8,800円〜・20:00〜7:59は時間外料金8,800円）、鍵のレスキュー（鍵開け6,600円〜＋出張料4,400〜8,800円）の3社でした。</>,

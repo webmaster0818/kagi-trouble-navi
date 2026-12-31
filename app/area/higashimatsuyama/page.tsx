@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import CityAreaArticle, { Ext, Hl, type CityAgent, type CityFaq } from "@/components/CityAreaArticle";
+import facts from "@/data/areaFacts/higashimatsuyama.json";
 
 const SITE = "https://kagi-trouble-navi.com";
 const PATH = "/area/higashimatsuyama/";
-const UPDATED = "2026年11月24日";
-const UPDATED_ISO = "2026-11-24";
+const UPDATED = "2026年12月31日";
+const UPDATED_ISO = "2026-12-31";
 const CHECKED = "2026年11月24日確認";
 
 const H1 = "【2026年最新】東松山市の鍵開け・鍵交換業者おすすめ3選｜埼玉県警の統計で見る東松山市の忍込みの増加も解説する鍵屋比較";
@@ -147,6 +148,8 @@ export default function AreaHigashimatsuyamaPage() {
       description={DESC}
       updated={UPDATED}
       updatedIso={UPDATED_ISO}
+      publishedIso="2026-11-24"
+      agentsChecked="2026年11月24日"
       tags={["東松山市", "埼玉県", "鍵開け", "鍵交換", "忍込み", "業者比較"]}
       lead={[
         <>東松山市で家の鍵をなくした、夜間に締め出されたといったときに、公式サイトで東松山市（または全国）への対応を確認できた鍵業者は3社でした。料金表の最低額と、夜間の時間外料金・出張料をまとめています。</>,
@@ -197,6 +200,7 @@ export default function AreaHigashimatsuyamaPage() {
           </p>
         </>
       }
+      local={{ facts, checked: "2026年12月31日" }}
       faqs={faqs}
       summary={[
         <>東松山市への対応を公式に確認できた鍵業者は、カギ110番（鍵開け11,000円〜・東松山市の一覧に67件を掲載）、鍵の生活救急車（鍵開け8,800円〜・20:00〜7:59は時間外料金8,800円）、鍵のレスキュー（鍵開け6,600円〜＋出張料4,400〜8,800円）の3社でした。</>,
