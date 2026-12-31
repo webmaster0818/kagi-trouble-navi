@@ -3,11 +3,13 @@ import Link from "next/link";
 import Image from "next/image";
 import type { Metadata } from "next";
 import { AffBanner, AffText, hasAff } from "@/components/AffLink";
+import AreaLocalFacts from "@/components/AreaLocalFacts";
+import facts from "@/data/areaFacts/okayama.json";
 
 const SITE = "https://kagi-trouble-navi.com";
 const PATH = "/area/okayama/";
-const UPDATED = "2026年11月4日";
-const UPDATED_ISO = "2026-11-04";
+const UPDATED = "2026年12月31日";
+const UPDATED_ISO = "2026-12-31";
 
 export const metadata: Metadata = {
   title: {
@@ -323,9 +325,10 @@ export default function AreaOkayamaPage() {
     { href: "#meikaku", label: "4｜料金を事前に確認したい場合" },
     { href: "#jisha", label: "5｜自社スタッフによる対応を希望する場合" },
     { href: "#okayama-tips", label: "6｜岡山で鍵業者に依頼する前の確認事項（自転車・原付の鍵、子どもの鍵）" },
-    { href: "#erabikata", label: "7｜鍵業者の選び方" },
-    { href: "#faq", label: "8｜岡山の鍵業者でよくある質問" },
-    { href: "#matome", label: "9｜まとめ" },
+    { href: "#chiiki", label: `7｜${facts.title}` },
+    { href: "#erabikata", label: "8｜鍵業者の選び方" },
+    { href: "#faq", label: "9｜岡山の鍵業者でよくある質問" },
+    { href: "#matome", label: "10｜まとめ" },
   ];
 
   return (
@@ -588,8 +591,12 @@ export default function AreaOkayamaPage() {
             通学する子どもに家の鍵を持たせるなら、<Hl>ランドセルや通学カバンの内側にリール式キーホルダーで固定し、鍵を外から見せない</Hl>のが基本です。首から下げると外から見えて防犯上のリスクになるうえ、遊具などに引っかかる危険もあります。なくしたときに親へすぐ伝えるルールを決めておくことも大切です。持たせ方の工夫は<Link href="/kodomo-pet-kagi-taisaku/" className="text-primary underline">子ども・ペットの鍵対策</Link>、なくしたときの手順は<Link href="/kagi-funshitsu/" className="text-primary underline">鍵をなくしたときの対処法</Link>で解説しています。
           </p>
 
-          {/* 7｜選び方 */}
-          <H2 id="erabikata" num="7">岡山の鍵業者の選び方</H2>
+          {/* 7｜地域の公的な事実 */}
+          <H2 id="chiiki" num="7">{facts.title}</H2>
+          <AreaLocalFacts facts={facts} checked="2026年12月31日" />
+
+          {/* 8｜選び方 */}
+          <H2 id="erabikata" num="8">岡山の鍵業者の選び方</H2>
           <p className="leading-loose mb-6">
             鍵業者を選ぶ際は、次の4つの手順で確認することをおすすめします。緊急時は即決しがちですが、依頼前に数分の確認を行うことで、多くのトラブルを防ぐことができます。
           </p>
@@ -606,8 +613,8 @@ export default function AreaOkayamaPage() {
             電話で確認する質問（総額・断った場合の費用・運営会社・到着時刻）と、作業前・支払い時の確認事項は、地域を問わない<Link href="/kagiya-erabikata/" className="text-primary underline">鍵屋・鍵業者の選び方チェックリスト</Link>にまとめています（国民生活センターの出張解錠の相談事例にもとづく）。
           </p>
 
-          {/* 8｜FAQ */}
-          <H2 id="faq" num="8">岡山の鍵業者でよくある質問</H2>
+          {/* 9｜FAQ */}
+          <H2 id="faq" num="9">岡山の鍵業者でよくある質問</H2>
           <div className="space-y-4">
             {faqs.map((f) => (
               <div key={f.q} className="rounded-[2px] border border-border">
@@ -649,8 +656,8 @@ export default function AreaOkayamaPage() {
             ))}
           </div>
 
-          {/* 9｜まとめ */}
-          <H2 id="matome" num="9">まとめ</H2>
+          {/* 10｜まとめ */}
+          <H2 id="matome" num="10">まとめ</H2>
           <p className="leading-loose mb-4">
             本記事では、岡山で鍵開け・鍵交換を依頼できる主要4社を、一次確認した料金・受付時間・運営会社の情報で比較しました。駆けつけの速さを重視する場合はカギ110番、深夜・早朝のトラブルにはカギ110番・鍵のレスキュー、料金の明確さを重視する場合は鍵のレスキューというように、目的によって適した業者は異なります。
           </p>

@@ -3,11 +3,13 @@ import Link from "next/link";
 import Image from "next/image";
 import type { Metadata } from "next";
 import { AffBanner, AffText, hasAff } from "@/components/AffLink";
+import AreaLocalFacts from "@/components/AreaLocalFacts";
+import facts from "@/data/areaFacts/nagoya-chikusa.json";
 
 const SITE = "https://kagi-trouble-navi.com";
 const PATH = "/area/nagoya-chikusa/";
-const UPDATED = "2026年11月4日";
-const UPDATED_ISO = "2026-11-04";
+const UPDATED = "2026年12月31日";
+const UPDATED_ISO = "2026-12-31";
 
 export const metadata: Metadata = {
   title: {
@@ -334,9 +336,10 @@ export default function AreaNagoyaChikusaPage() {
     { href: "#meikaku", label: "4｜料金を事前に確認したい場合" },
     { href: "#jisha", label: "5｜自社スタッフによる対応を希望する場合" },
     { href: "#tips", label: "6｜千種区で鍵業者に依頼する前の確認事項（連絡先は契約書で確認する）" },
-    { href: "#erabikata", label: "7｜鍵業者の選び方" },
-    { href: "#faq", label: "8｜千種区の鍵業者でよくある質問" },
-    { href: "#matome", label: "9｜まとめ" },
+    { href: "#chiiki", label: `7｜${facts.title}` },
+    { href: "#erabikata", label: "8｜鍵業者の選び方" },
+    { href: "#faq", label: "9｜千種区の鍵業者でよくある質問" },
+    { href: "#matome", label: "10｜まとめ" },
   ];
 
   return (
@@ -606,8 +609,12 @@ export default function AreaNagoyaChikusaPage() {
             深夜で管理会社につながらない場合は、自分で鍵業者に依頼することになります。その際も、<Hl>翌営業日に「いつ・どこの業者に・何をしてもらったか」を管理会社へ報告する</Hl>ところまでが一連の対応です。作業内容が分かる書面や領収書は必ず受け取ってください。特に鍵の交換を伴う場合は、退去時の原状回復や鍵の返却本数に関わるため、報告しないまま交換すると後で問題になりやすくなります。締め出しの初動は<Link href="/shimedashi/" className="text-primary underline">鍵の閉じ込め・締め出しの対処法</Link>、紛失時は<Link href="/kagi-funshitsu/" className="text-primary underline">鍵をなくしたときの対処</Link>、退去時の扱いは<Link href="/taikyo-kagi-trouble/" className="text-primary underline">退去時の鍵トラブル</Link>で解説しています。
           </p>
 
-          {/* 7｜選び方 */}
-          <H2 id="erabikata" num="7">千種区の鍵業者の選び方</H2>
+          {/* 7｜地域の公的な事実 */}
+          <H2 id="chiiki" num="7">{facts.title}</H2>
+          <AreaLocalFacts facts={facts} checked="2026年12月31日" />
+
+          {/* 8｜選び方 */}
+          <H2 id="erabikata" num="8">千種区の鍵業者の選び方</H2>
           <p className="leading-loose mb-6">
             鍵業者を選ぶ際は、次の4つの手順で確認することをおすすめします。初めてのトラブルほど業者の説明のまま進めてしまいがちですが、数分間の確認でトラブルの多くは防げます。
           </p>
@@ -624,8 +631,8 @@ export default function AreaNagoyaChikusaPage() {
             電話で確認する質問（総額・断った場合の費用・運営会社・到着時刻）と、作業前・支払い時の確認事項は、地域を問わない<Link href="/kagiya-erabikata/" className="text-primary underline">鍵屋・鍵業者の選び方チェックリスト</Link>にまとめています（国民生活センターの出張解錠の相談事例にもとづく）。
           </p>
 
-          {/* 8｜FAQ */}
-          <H2 id="faq" num="8">千種区の鍵業者でよくある質問</H2>
+          {/* 9｜FAQ */}
+          <H2 id="faq" num="9">千種区の鍵業者でよくある質問</H2>
           <div className="space-y-4">
             {faqs.map((f) => (
               <div key={f.q} className="rounded-[2px] border border-border">
@@ -649,8 +656,8 @@ export default function AreaNagoyaChikusaPage() {
             ))}
           </div>
 
-          {/* 9｜まとめ */}
-          <H2 id="matome" num="9">まとめ</H2>
+          {/* 10｜まとめ */}
+          <H2 id="matome" num="10">まとめ</H2>
           <p className="leading-loose mb-4">
             本記事では、名古屋市千種区で鍵開け・鍵交換を依頼できる主要4社を、一次確認した料金・受付時間・運営会社の情報で比較しました。駆けつけの速さを重視する場合はカギ110番、深夜・早朝の受付を重視する場合はカギ110番・鍵のレスキュー、料金の明確さを重視する場合は鍵のレスキューというように、目的によって適した業者は異なります。
           </p>
