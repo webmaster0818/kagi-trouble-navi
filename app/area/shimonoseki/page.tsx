@@ -3,11 +3,13 @@ import Link from "next/link";
 import Image from "next/image";
 import type { Metadata } from "next";
 import { AffBanner, AffText, hasAff } from "@/components/AffLink";
+import AreaLocalFacts from "@/components/AreaLocalFacts";
+import facts from "@/data/areaFacts/shimonoseki.json";
 
 const SITE = "https://kagi-trouble-navi.com";
 const PATH = "/area/shimonoseki/";
-const UPDATED = "2026年11月4日";
-const UPDATED_ISO = "2026-11-04";
+const UPDATED = "2027年1月1日";
+const UPDATED_ISO = "2027-01-01";
 
 export const metadata: Metadata = {
   title: {
@@ -335,9 +337,10 @@ export default function AreaPageShimonoseki() {
     { href: "#meikaku", label: "4｜料金を事前に確認したい場合" },
     { href: "#jisha", label: "5｜自社スタッフによる対応を希望する場合" },
     { href: "#tips", label: "6｜下関市で鍵業者に依頼する前の確認事項（移動の途中でなくした鍵の探し方と問い合わせの順番）" },
-    { href: "#erabikata", label: "7｜鍵業者の選び方" },
-    { href: "#faq", label: "8｜下関市の鍵業者でよくある質問" },
-    { href: "#matome", label: "9｜まとめ" },
+    { href: "#chiiki", label: `7｜${facts.title}` },
+    { href: "#erabikata", label: "8｜鍵業者の選び方" },
+    { href: "#faq", label: "9｜下関市の鍵業者でよくある質問" },
+    { href: "#matome", label: "10｜まとめ" },
   ];
 
   return (
@@ -603,8 +606,12 @@ export default function AreaPageShimonoseki() {
             見つからないまま帰宅した場合、<Hl>すぐに鍵を交換するかどうかの判断基準は「鍵から住所がたどれる状態だったか」</Hl>です。住所の分かるものと一緒に落としていた場合は交換を優先し、鍵だけを単独で落として落とした場所の見当も付いている場合は、数日間は届け出の連絡を待つという選択もあります。あわせて、鍵に刻印された番号が見える状態だったかどうかもご確認ください。番号から鍵を作れる仕組みがあるためです。考え方は<Link href="/key-number-aikagi/" className="text-primary underline">キーナンバーと合鍵の基礎知識</Link>と<Link href="/kagi-koukan-timing/" className="text-primary underline">鍵交換のタイミング</Link>で扱っています。日ごろの備えとしては、鍵に住所や氏名が分かるものを付けないこと、家族や近くに住む方と合鍵の預け先を決めておくことが有効です。<Link href="/aikagi/" className="text-primary underline">合鍵の作り方と考え方</Link>もあわせてご覧ください。
           </p>
 
-          {/* 7｜選び方 */}
-          <H2 id="erabikata" num="7">下関市の鍵業者の選び方</H2>
+          {/* 7｜地域の公的な事実 */}
+          <H2 id="chiiki" num="7">{facts.title}</H2>
+          <AreaLocalFacts facts={facts} checked="2027年1月1日" />
+
+          {/* 8｜選び方 */}
+          <H2 id="erabikata" num="8">下関市の鍵業者の選び方</H2>
           <p className="leading-loose mb-6">
             鍵業者を選ぶ際は、次の4つの手順で確認することをおすすめします。緊急時は即決しがちですが、依頼前に数分の確認を行うことで、多くのトラブルを防ぐことができます。
           </p>
@@ -621,8 +628,8 @@ export default function AreaPageShimonoseki() {
             電話で確認する質問（総額・断った場合の費用・運営会社・到着時刻）と、作業前・支払い時の確認事項は、地域を問わない<Link href="/kagiya-erabikata/" className="text-primary underline">鍵屋・鍵業者の選び方チェックリスト</Link>にまとめています（国民生活センターの出張解錠の相談事例にもとづく）。
           </p>
 
-          {/* 8｜FAQ */}
-          <H2 id="faq" num="8">下関市の鍵業者でよくある質問</H2>
+          {/* 9｜FAQ */}
+          <H2 id="faq" num="9">下関市の鍵業者でよくある質問</H2>
           <div className="space-y-4">
             {faqs.map((f) => (
               <div key={f.q} className="rounded-[2px] border border-border">
@@ -646,8 +653,8 @@ export default function AreaPageShimonoseki() {
             ))}
           </div>
 
-          {/* 9｜まとめ */}
-          <H2 id="matome" num="9">まとめ</H2>
+          {/* 10｜まとめ */}
+          <H2 id="matome" num="10">まとめ</H2>
           <p className="leading-loose mb-4">
             下関市で鍵開け・鍵交換を依頼できる主要4社を、一次確認した料金・受付時間・運営会社の情報で比較しました。到着の早さを重視する場合はカギ110番、深夜・早朝の受付を重視する場合はカギ110番・鍵のレスキュー、料金の明確さを重視する場合は鍵のレスキューというように、目的によって適した業者は異なります。
           </p>
