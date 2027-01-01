@@ -5,8 +5,8 @@ import facts from "@/data/areaFacts/hanno.json";
 
 const SITE = "https://kagi-trouble-navi.com";
 const PATH = "/area/hanno/";
-const UPDATED = "2026年12月31日";
-const UPDATED_ISO = "2026-12-31";
+const UPDATED = "2027年1月1日";
+const UPDATED_ISO = "2027-01-01";
 const CHECKED = "2026年11月25日確認";
 
 const H1 = "【2026年最新】飯能市の鍵開け・鍵交換業者おすすめ3選｜埼玉県警の統計で見る飯能市の空き巣・車上ねらいの件数も解説する鍵屋比較";

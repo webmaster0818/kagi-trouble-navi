@@ -8,8 +8,8 @@ import facts from "@/data/areaFacts/tokushima.json";
 
 const SITE = "https://kagi-trouble-navi.com";
 const PATH = "/area/tokushima/";
-const UPDATED = "2026年12月22日";
-const UPDATED_ISO = "2026-12-22";
+const UPDATED = "2027年1月1日";
+const UPDATED_ISO = "2027-01-01";
 
 export const metadata: Metadata = {
   title: {

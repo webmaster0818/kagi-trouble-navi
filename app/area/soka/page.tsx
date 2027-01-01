@@ -8,8 +8,8 @@ import facts from "@/data/areaFacts/soka.json";
 
 const SITE = "https://kagi-trouble-navi.com";
 const PATH = "/area/soka/";
-const UPDATED = "2026年12月25日";
-const UPDATED_ISO = "2026-12-25";
+const UPDATED = "2027年1月1日";
+const UPDATED_ISO = "2027-01-01";
 
 export const metadata: Metadata = {
   title: {
