@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import CityAreaArticle, { Ext, Hl, type CityAgent, type CityFaq } from "@/components/CityAreaArticle";
+import facts from "@/data/areaFacts/shiga.json";
 
 const SITE = "https://kagi-trouble-navi.com";
 const PATH = "/area/shiga/";
-const UPDATED = "2026年11月20日";
-const UPDATED_ISO = "2026-11-20";
+const UPDATED = "2027年1月2日";
+const UPDATED_ISO = "2027-01-02";
 const CHECKED = "2026年11月20日確認";
 
 const H1 = "【2026年最新】滋賀県の鍵開け・鍵交換業者おすすめ3選｜各社の滋賀県内の対応市町と、県警の統計で見る市町別の侵入盗・無施錠率も解説する鍵屋比較";
@@ -153,6 +154,8 @@ export default function AreaShigaPage() {
       description={DESC}
       updated={UPDATED}
       updatedIso={UPDATED_ISO}
+      publishedIso="2026-11-20"
+      agentsChecked="2026年11月20日"
       tags={["滋賀県", "大津市", "彦根市", "鍵開け", "鍵交換", "空き巣", "業者比較"]}
       lead={[
         <>滋賀県で鍵のトラブルが起きたときに頼める業者は、県内のどの市町まで対応しているかが業者ごとに異なります。大津市や草津市など県南部は複数の業者が対応エリアに掲載している一方、彦根市・長浜市・高島市など北部・西部は、掲載している業者が限られます。</>,
@@ -199,6 +202,7 @@ export default function AreaShigaPage() {
           </p>
         </>
       }
+      local={{ facts, checked: "2027年1月2日" }}
       faqs={faqs}
       summary={[
         <>滋賀県への対応を公式に確認できた鍵業者は、カギ110番（鍵開け11,000円〜・県内13市と3郡を掲載）、鍵の生活救急車（鍵開け8,800円〜・大津市など県南部の6市町を掲載）、鍵のレスキュー（鍵開け6,600円〜＋出張料4,400〜8,800円・全国出張）の3社でした。県北部・西部では、依頼前に対応できるかを確認してください。</>,

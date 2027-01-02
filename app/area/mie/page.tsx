@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import CityAreaArticle, { Ext, Hl, type CityAgent, type CityFaq } from "@/components/CityAreaArticle";
+import facts from "@/data/areaFacts/mie.json";
 
 const SITE = "https://kagi-trouble-navi.com";
 const PATH = "/area/mie/";
-const UPDATED = "2026年11月21日";
-const UPDATED_ISO = "2026-11-21";
+const UPDATED = "2027年1月2日";
+const UPDATED_ISO = "2027-01-02";
 const CHECKED = "2026年11月21日確認";
 
 const H1 = "【2026年最新】三重県の鍵開け・鍵交換業者おすすめ3選｜各社の県内の対応市町と、県警の資料で見る侵入窃盗を含む重要窃盗犯の推移も解説する鍵屋比較";
@@ -148,6 +149,8 @@ export default function AreaMiePage() {
       description={DESC}
       updated={UPDATED}
       updatedIso={UPDATED_ISO}
+      publishedIso="2026-11-21"
+      agentsChecked="2026年11月21日"
       tags={["三重県", "津市", "四日市市", "鈴鹿市", "鍵開け", "鍵交換", "空き巣", "業者比較"]}
       lead={[
         <>三重県は南北に長く、鍵業者が対応エリアに挙げている市町は業者ごとに異なります。津市・四日市市・鈴鹿市など北中部の市は複数の業者が掲載している一方、尾鷲市・熊野市などの東紀州は、掲載している業者が限られます。</>,
@@ -190,10 +193,11 @@ export default function AreaMiePage() {
             重要窃盗犯は<Hl>令和3年の750件から令和5年には1,329件</Hl>まで増え、令和6年も1,291件と高い水準のままでした。令和6年の検挙率は38.7%で、前年から18.7ポイント下がっています。刑法犯全体も令和6年は10,933件（前年比978件増）で、県警だよりでは「令和4年から3年連続で増加」とし、窃盗では自転車盗や金属類をねらう非侵入窃盗が特に増えたと説明しています。全国では、警察庁によると住宅を対象とした侵入窃盗が令和7年に1万7,152件（前年比7.2%増）で、侵入窃盗の発生場所は一戸建住宅が29.1%と最も多くなっています（<Ext href={SRC.npa}>警察庁「住まいる防犯110番」侵入犯罪の現状</Ext>、{CHECKED}）。
           </p>
           <p className="leading-loose mb-4">
-            県単位の統計からは、住んでいる市町の傾向までは分かりません。市ごとの業者は<Link href="/area/tsu/" className="text-primary underline">津市</Link>・<Link href="/area/yokkaichi/" className="text-primary underline">四日市市</Link>・<Link href="/area/suzuka/" className="text-primary underline">鈴鹿市</Link>のページで紹介しています。玄関の錠を1つ増やす方法は<Link href="/hojo-jou/" className="text-primary underline">補助錠の選び方</Link>に、侵入の手口と対策は<Link href="/akisu-shinnyu-teguchi/" className="text-primary underline">空き巣の侵入手口</Link>にまとめています。
+            上の表は県単位の件数です。市町別の自動車盗・車上ねらいの件数は、次の章にまとめています。市ごとの業者は<Link href="/area/tsu/" className="text-primary underline">津市</Link>・<Link href="/area/yokkaichi/" className="text-primary underline">四日市市</Link>・<Link href="/area/suzuka/" className="text-primary underline">鈴鹿市</Link>のページで紹介しています。玄関の錠を1つ増やす方法は<Link href="/hojo-jou/" className="text-primary underline">補助錠の選び方</Link>に、侵入の手口と対策は<Link href="/akisu-shinnyu-teguchi/" className="text-primary underline">空き巣の侵入手口</Link>にまとめています。
           </p>
         </>
       }
+      local={{ facts, checked: "2027年1月2日" }}
       faqs={faqs}
       summary={[
         <>三重県への対応を公式に確認できた鍵業者は、カギ110番（鍵開け11,000円〜・県内14市＋7郡）、鍵の生活救急車（鍵開け8,800円〜・12市＋8町、尾鷲市・熊野市は掲載なし）、鍵のレスキュー（鍵開け6,600円〜＋出張料4,400〜8,800円・全国出張）の3社でした。</>,
