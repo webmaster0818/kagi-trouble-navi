@@ -3,11 +3,13 @@ import Link from "next/link";
 import Image from "next/image";
 import type { Metadata } from "next";
 import { AffBanner, AffText, hasAff } from "@/components/AffLink";
+import AreaLocalFacts from "@/components/AreaLocalFacts";
+import facts from "@/data/areaFacts/yokkaichi.json";
 
 const SITE = "https://kagi-trouble-navi.com";
 const PATH = "/area/yokkaichi/";
-const UPDATED = "2026年11月4日";
-const UPDATED_ISO = "2026-11-04";
+const UPDATED = "2027年1月2日";
+const UPDATED_ISO = "2027-01-02";
 
 export const metadata: Metadata = {
   title: {
@@ -333,9 +335,10 @@ export default function AreaPageYokkaichi() {
     { href: "#meikaku", label: "4｜料金を事前に確認したい場合" },
     { href: "#jisha", label: "5｜自社スタッフによる対応を希望する場合" },
     { href: "#tips", label: "6｜四日市市で鍵業者に依頼する前の確認事項（夜勤明けの早朝は「割増の終了時刻」と「家族を起こすルール」を事前に確認・決定する）" },
-    { href: "#erabikata", label: "7｜鍵業者の選び方" },
-    { href: "#faq", label: "8｜四日市市の鍵業者でよくある質問" },
-    { href: "#matome", label: "9｜まとめ" },
+    { href: "#chiiki", label: `7｜${facts.title}` },
+    { href: "#erabikata", label: "8｜鍵業者の選び方" },
+    { href: "#faq", label: "9｜四日市市の鍵業者でよくある質問" },
+    { href: "#matome", label: "10｜まとめ" },
   ];
 
   return (
@@ -601,8 +604,12 @@ export default function AreaPageYokkaichi() {
             眠気の残る状態で判断を迫られる点が、この時間帯のトラブルの難しさです。そのため、<Hl>「割増の3点を確認する」「家族を起こすルールに従う」「出勤前は家族か別の出入口で施錠する」</Hl>という順番を、平時に決めておくことをおすすめします。なくした鍵に住所の分かるものが付いていた場合は、解錠だけで済ませるか交換まで進めるかの判断も加わります。届け出までの流れは<Link href="/kagi-funshitsu/" className="text-primary underline">鍵をなくしたときの対処</Link>、交換の判断材料は<Link href="/kagi-koukan-timing/" className="text-primary underline">鍵交換のタイミング</Link>で確認できます。
           </p>
 
-          {/* 7｜選び方 */}
-          <H2 id="erabikata" num="7">四日市市の鍵業者の選び方</H2>
+          {/* 7｜地域の公的な事実 */}
+          <H2 id="chiiki" num="7">{facts.title}</H2>
+          <AreaLocalFacts facts={facts} checked="2027年1月2日" />
+
+          {/* 8｜選び方 */}
+          <H2 id="erabikata" num="8">四日市市の鍵業者の選び方</H2>
           <p className="leading-loose mb-6">
             鍵業者を選ぶ際は、次の4つの手順で確認することをおすすめします。勤務明けほど早く休みたいという理由で即決しがちですが、数分の確認でトラブルの多くを防ぐことができます。
           </p>
@@ -619,8 +626,8 @@ export default function AreaPageYokkaichi() {
             電話で確認する質問（総額・断った場合の費用・運営会社・到着時刻）と、作業前・支払い時の確認事項は、地域を問わない<Link href="/kagiya-erabikata/" className="text-primary underline">鍵屋・鍵業者の選び方チェックリスト</Link>にまとめています（国民生活センターの出張解錠の相談事例にもとづく）。
           </p>
 
-          {/* 8｜FAQ */}
-          <H2 id="faq" num="8">四日市市の鍵業者でよくある質問</H2>
+          {/* 9｜FAQ */}
+          <H2 id="faq" num="9">四日市市の鍵業者でよくある質問</H2>
           <div className="space-y-4">
             {faqs.map((f) => (
               <div key={f.q} className="rounded-[2px] border border-border">
@@ -644,8 +651,8 @@ export default function AreaPageYokkaichi() {
             ))}
           </div>
 
-          {/* 9｜まとめ */}
-          <H2 id="matome" num="9">まとめ</H2>
+          {/* 10｜まとめ */}
+          <H2 id="matome" num="10">まとめ</H2>
           <p className="leading-loose mb-4">
             四日市市で鍵開け・鍵交換を依頼できる主要4社を、一次確認した料金・受付時間・運営会社の情報で比較しました。到着の早さを重視する場合はカギ110番、深夜・早朝のトラブルにはカギ110番・鍵のレスキュー、料金の明確さを重視する場合は鍵のレスキューというように、目的によって適した業者は異なります。
           </p>

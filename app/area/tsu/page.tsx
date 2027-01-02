@@ -3,11 +3,13 @@ import Link from "next/link";
 import Image from "next/image";
 import type { Metadata } from "next";
 import { AffBanner, AffText, hasAff } from "@/components/AffLink";
+import AreaLocalFacts from "@/components/AreaLocalFacts";
+import facts from "@/data/areaFacts/tsu.json";
 
 const SITE = "https://kagi-trouble-navi.com";
 const PATH = "/area/tsu/";
-const UPDATED = "2026年11月4日";
-const UPDATED_ISO = "2026-11-04";
+const UPDATED = "2027年1月2日";
+const UPDATED_ISO = "2027-01-02";
 
 export const metadata: Metadata = {
   title: {
@@ -333,9 +335,10 @@ export default function AreaTsuPage() {
     { href: "#meikaku", label: "4｜料金を事前に確認したい場合" },
     { href: "#jisha", label: "5｜自社スタッフによる対応を希望する場合" },
     { href: "#tsu-tips", label: "6｜津で鍵業者に依頼する前の確認事項（車通勤のインロック予防とスペアキーの持ち方）" },
-    { href: "#erabikata", label: "7｜鍵業者の選び方" },
-    { href: "#faq", label: "8｜津の鍵業者でよくある質問" },
-    { href: "#matome", label: "9｜まとめ" },
+    { href: "#chiiki", label: `7｜${facts.title}` },
+    { href: "#erabikata", label: "8｜鍵業者の選び方" },
+    { href: "#faq", label: "9｜津の鍵業者でよくある質問" },
+    { href: "#matome", label: "10｜まとめ" },
   ];
 
   return (
@@ -598,8 +601,12 @@ export default function AreaTsuPage() {
             それでもインロックが起きたときは、<Hl>家族のスペア搬送→自動車保険付帯のロードサービスやJAF→鍵業者</Hl>という順で検討すると、費用と時間のバランスを取りやすくなります。それぞれ到着目安と費用の条件（会員か否か・無料範囲）が異なるため、電話で確認してから依頼してください。子どもやペットが車内に残っている場合や、炎天下である場合は、費用の比較よりも安全を優先し、ためらわず救助を要請してください。手順の全体像は<Link href="/car-inlock/" className="text-primary underline">車のインロックの対処記事</Link>で説明しています。
           </p>
 
-          {/* 7｜選び方 */}
-          <H2 id="erabikata" num="7">津の鍵業者の選び方</H2>
+          {/* 7｜地域の公的な事実 */}
+          <H2 id="chiiki" num="7">{facts.title}</H2>
+          <AreaLocalFacts facts={facts} checked="2027年1月2日" />
+
+          {/* 8｜選び方 */}
+          <H2 id="erabikata" num="8">津の鍵業者の選び方</H2>
           <p className="leading-loose mb-6">
             鍵業者を選ぶ際は、次の4つの手順で確認することをおすすめします。緊急時は即決しがちですが、依頼前に数分の確認を行うことで、多くのトラブルを防ぐことができます。
           </p>
@@ -616,8 +623,8 @@ export default function AreaTsuPage() {
             電話で確認する質問（総額・断った場合の費用・運営会社・到着時刻）と、作業前・支払い時の確認事項は、地域を問わない<Link href="/kagiya-erabikata/" className="text-primary underline">鍵屋・鍵業者の選び方チェックリスト</Link>にまとめています（国民生活センターの出張解錠の相談事例にもとづく）。
           </p>
 
-          {/* 8｜FAQ */}
-          <H2 id="faq" num="8">津の鍵業者でよくある質問</H2>
+          {/* 9｜FAQ */}
+          <H2 id="faq" num="9">津の鍵業者でよくある質問</H2>
           <div className="space-y-4">
             {faqs.map((f) => (
               <div key={f.q} className="rounded-[2px] border border-border">
@@ -641,8 +648,8 @@ export default function AreaTsuPage() {
             ))}
           </div>
 
-          {/* 9｜まとめ */}
-          <H2 id="matome" num="9">まとめ</H2>
+          {/* 10｜まとめ */}
+          <H2 id="matome" num="10">まとめ</H2>
           <p className="leading-loose mb-4">
             本記事では、津で鍵開け・鍵交換を依頼できる主要4社を、一次確認した料金・受付時間・運営会社の情報で比較しました。駆けつけの速さを重視する場合はカギ110番、深夜・早朝のトラブルにはカギ110番・鍵のレスキュー、料金の明確さを重視する場合は鍵のレスキューというように、目的によって適した業者は異なります。
           </p>

@@ -67,6 +67,8 @@ export default function AreaLocalFacts({ facts, checked }: { facts: AreaFacts; c
                   <a href={s.url} className="underline" target="_blank" rel="noopener noreferrer">
                     {s.label}
                   </a>
+                ) : s.label.includes("https://") ? (
+                  <span className="break-all">{s.label}</span>
                 ) : (
                   s.label
                 )}
